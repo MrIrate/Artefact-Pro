@@ -1,0 +1,21 @@
+# Assigns every new issue to the owner, so nothing opened here sits unowned.
+# Uses the gh CLI that ships on the runner, so there is no third-party action to pin.
+name: Auto-assign
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  assign:
+    name: Assign new issue
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Assign to the owner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue edit "$ISSUE_NUMBER" --add-assignee Chethan616 --repo "$GITHUB_REPOSITORY"

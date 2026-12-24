@@ -1,0 +1,2041 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Artefact's text, in Turkish. The English original is values/strings.xml.
+-->
+<resources>
+    <string name="open_with">Artefact\'ta aç</string>
+
+    <!-- Shared: buttons and words used on many screens -->
+    <string name="common_ok">Tamam</string>
+    <string name="common_cancel">İptal</string>
+    <string name="common_done">Bitti</string>
+    <string name="common_save">Kaydet</string>
+    <string name="common_save_copy">Kopyasını kaydet</string>
+    <string name="common_delete">Sil</string>
+    <string name="common_back">Geri</string>
+    <string name="common_share">Paylaş</string>
+    <string name="common_open">Aç</string>
+    <string name="common_create">Oluştur</string>
+    <string name="common_clear">Temizle</string>
+    <string name="common_rename">Yeniden adlandır</string>
+    <string name="common_undo">Geri al</string>
+    <string name="common_redo">Yinele</string>
+    <string name="common_play">Oynat</string>
+    <string name="common_pause">Duraklat</string>
+    <string name="common_sign">İmzala</string>
+    <string name="common_post">Gönder</string>
+    <string name="common_more_options">Diğer seçenekler</string>
+    <string name="common_password">Şifre</string>
+    <string name="common_your_name">Adınız</string>
+    <string name="common_file_name">Dosya adı</string>
+    <string name="common_today">Bugün</string>
+    <string name="common_yesterday">Dün</string>
+
+    <!-- Shared: tool names -->
+    <string name="common_tool_edit_pdf">PDF\'i düzenle</string>
+    <string name="common_tool_read_aloud">Sesli oku</string>
+    <string name="common_tool_combine">Dosyaları birleştir</string>
+    <string name="common_tool_set_password">Şifre belirle</string>
+    <string name="common_tool_organize">Sayfaları düzenle</string>
+    <string name="common_tool_create_pdf">PDF oluştur</string>
+    <string name="common_tool_compress">PDF\'i sıkıştır</string>
+    <string name="common_tool_export">PDF\'i dışa aktar</string>
+    <string name="common_tool_crop">Sayfaları kırp</string>
+    <string name="common_tool_fill_sign">Doldur ve İmzala</string>
+    <string name="common_tool_scan">Tara</string>
+    <string name="common_tool_recognize_text">Metni tanı</string>
+    <string name="common_tool_comment">Yorum</string>
+    <string name="common_tool_highlight">Vurgula</string>
+    <string name="common_tool_underline">Altını çiz</string>
+    <string name="common_tool_draw">Çiz</string>
+    <string name="common_tool_sign_digital_id">Dijital kimlikle imzala</string>
+
+    <!-- Shared: messages -->
+    <string name="common_file_unreadable">Dosya okunamadı.</string>
+    <string name="common_wrong_password">Şifre yanlış.</string>
+
+    <!-- ================================================================== -->
+    <!-- Home, Files, Tools and Search, the tool screens, settings and shared dialogs -->
+    <!-- ================================================================== -->
+    <!-- Home: the bottom bar's tabs (also the Files and Tools screens' titles) -->
+    <string name="home_tab_files">Dosyalar</string>
+    <string name="home_tab_tools">Araçlar</string>
+
+    <!-- Home: header, welcome and the file lists -->
+    <string name="home_settings">Ayarlar</string>
+    <!-- Tabs over Home's file list -->
+    <string name="home_list_recent">Son kullanılanlar</string>
+    <string name="home_list_starred">Yıldızlı</string>
+    <string name="home_list_on_device">Cihazda</string>
+    <string name="home_clear_recent">Son kullanılanları temizle</string>
+    <string name="home_sort_by_name">Ada göre sırala</string>
+    <string name="home_sort_by_date">Tarihe göre sırala</string>
+    <string name="home_open_file">Dosya aç</string>
+    <string name="home_new_scan">Yeni tarama</string>
+
+    <!-- Home: empty lists -->
+    <string name="home_no_recent_title">Son kullanılan dosya yok</string>
+    <string name="home_no_recent_body">Açtığınız dosyalar burada görünür.</string>
+    <string name="home_device_files_title">Cihazınızdaki dosyalar</string>
+    <!-- On this device, before any folder is added: the longer explanation -->
+    <string name="home_device_files_body_long">PDF\'lerin listeleneceği klasörleri seçin; örneğin Belgeler ya da İndirilenler içindeki bir klasör (Android, uygulamaların İndirilenler klasörünün tamamını listelemesine izin vermez). Artefact yalnızca seçtiğiniz klasörleri görür; başka bir yerden açtığınız dosyalar da Son kullanılanlar\'da kalır.</string>
+    <string name="home_no_pdfs_title">Klasörlerinizde PDF yok</string>
+    <string name="home_no_pdfs_body">Eklediğiniz klasörlerdeki PDF\'ler burada görünür.</string>
+    <string name="home_add_folder">Klasör ekle</string>
+
+    <!-- Home: a file's row, and when it was last opened -->
+    <string name="home_just_now">Az önce</string>
+    <!-- Accessibility label of the star icon on a starred file -->
+    <string name="home_starred_description">Yıldızlı</string>
+    <!-- Accessibility label of the location icon; %1$s is the folder the file is in -->
+    <!-- Accessibility label of a file's menu button; %1$s is the file name -->
+    <string name="home_more_options_for">%1$s için diğer seçenekler</string>
+
+    <!-- Home: ticked files -->
+    <string name="home_clear_selection">Seçimi temizle</string>
+    <plurals name="home_files_selected">
+        <item quantity="one">%d dosya seçildi</item>
+        <item quantity="other">%d dosya seçildi</item>
+    </plurals>
+    <string name="home_remove_from_recent">Son kullanılanlardan kaldır</string>
+    <plurals name="home_delete_files_title">
+        <item quantity="one">%d dosya silinsin mi?</item>
+        <item quantity="other">%d dosya silinsin mi?</item>
+    </plurals>
+    <string name="home_delete_files_body">Bu telefondan kaldırılır.</string>
+    <string name="home_clear_recent_title">Son kullanılan dosyalar temizlensin mi?</string>
+    <string name="home_clear_recent_body">Son kullanılan dosyalar listesi temizlenir. Dosyaların kendisi yerinde kalır.</string>
+
+    <!-- A file's menu sheet -->
+    <!-- Opens Export PDF for this file; the three dots mean more choices follow -->
+    <string name="home_export_as">Farklı dışa aktar...</string>
+    <string name="home_print">Yazdır</string>
+    <string name="home_open_with">Birlikte aç</string>
+    <!-- Verb: add the file to Starred -->
+    <string name="home_star">Yıldızla</string>
+    <!-- Verb: take the file off Starred -->
+    <string name="home_unstar">Yıldızı kaldır</string>
+    <!-- Verb: make a copy of the file next to it -->
+    <string name="home_duplicate">Çoğalt</string>
+    <string name="home_enter_name">Ad girin</string>
+    <string name="home_delete_file_title">Dosya silinsin mi?</string>
+    <!-- %1$s is the file name -->
+    <string name="home_delete_file_body">\'%1$s\' kalıcı olarak silinsin mi?</string>
+
+    <!-- Files tab -->
+    <string name="home_on_this_device">Bu cihazda</string>
+    <string name="home_photos">Fotoğraflar</string>
+    <string name="home_look_in_other_folders">Başka klasörlere bak</string>
+    <!-- Verb: look for PDFs again -->
+    <string name="home_refresh">Yenile</string>
+    <!-- %1$s is the name of a folder the user added -->
+    <string name="home_stop_listing">%1$s klasörünü listelemeyi durdur</string>
+    <string name="home_looking_for_pdfs">PDF\'ler aranıyor…</string>
+    <!-- Heading over files at the top of the phone's storage, in capitals like the folder headings -->
+    <string name="home_internal_storage">DAHİLİ DEPOLAMA</string>
+
+    <!-- Tools tab: categories -->
+    <string name="home_category_all">Tümü</string>
+    <!-- Category of tools for reading PDFs -->
+    <string name="home_category_read">Oku</string>
+    <!-- Category of tools that make new PDFs -->
+    <string name="home_category_create">Oluştur</string>
+    <!-- Category of tools that change PDFs -->
+    <string name="home_category_edit">Düzenle</string>
+    <!-- Category of tools that turn PDFs into other files -->
+    <string name="home_category_convert">Dönüştür</string>
+
+    <!-- Tools tab: tool names and one line about each -->
+    <string name="home_tool_add_comment">Yorum ekle</string>
+    <string name="home_about_fill_sign">Formları doldurun ve imzalayın</string>
+    <string name="home_about_comment">Yorum ekleyin, vurgulayın ve çizin</string>
+    <string name="home_about_read_aloud">PDF\'i dinleyin</string>
+    <string name="home_about_create">Görüntüleri ve metinleri PDF\'e dönüştürün</string>
+    <string name="home_about_scan">Kâğıtları kamerayla tarayın</string>
+    <string name="home_about_combine">Birden çok dosyayı tek PDF\'te birleştirin</string>
+    <string name="home_about_organize">Sayfaları sıralayın, döndürün, silin ve ekleyin</string>
+    <string name="home_about_crop">Kenar boşluklarını kırpın veya sayfa boyutunu değiştirin</string>
+    <string name="home_about_edit">Metni ve resimleri değiştirin</string>
+    <string name="home_about_compress">PDF\'i küçültün</string>
+    <string name="home_about_export">PDF\'i belge, tablo, slayt veya görüntü olarak kaydedin</string>
+    <string name="home_about_protect">PDF\'i şifreyle koruyun</string>
+    <string name="tool_encryption">Şifreleme</string>
+    <string name="home_about_encryption">PDF\'in şifresini belirleyin ya da tamamen kaldırın</string>
+    <string name="tools_set_password_body">Açılmadan önce şifre soran bir kopya kaydedin</string>
+    <string name="msg_no_password_yet">Bu PDF\'in şifresi yok</string>
+    <string name="tool_edit_photo">Fotoğrafı düzenle</string>
+    <string name="home_about_edit_photo">Bir resmi kırpın, düzeltin ve ayarlayın</string>
+    <string name="photo_texture">Yumuşatma / Doku</string>
+    <string name="tool_text_to_pdf">Metinden PDF\'e</string>
+    <string name="home_about_text_to_pdf">Metin yazın veya yapıştırın ve PDF olarak kaydedin</string>
+    <string name="tool_pdf_to_text">PDF\'ten metne</string>
+    <string name="home_about_pdf_to_text">PDF\'in metnini düz metin dosyası olarak kaydedin</string>
+    <string name="home_about_find_fields">Çizilmiş bir formdaki boşlukları doldurulabilir alanlara dönüştürün</string>
+    <string name="home_about_unlock">Korumalı bir PDF\'in şifresiz açılan bir kopyasını kaydedin</string>
+    <string name="msg_no_password">Bu PDF\'in kaldırılacak bir şifresi yok</string>
+
+    <!-- Search tab -->
+    <string name="home_search_your_files">Dosyalarınızda arayın</string>
+    <!-- Accessibility label; %1$s is a past search -->
+    <plurals name="home_search_results">
+        <item quantity="one">Bu cihazda %d sonuç</item>
+        <item quantity="other">Bu cihazda %d sonuç</item>
+    </plurals>
+    <!-- Search result order -->
+    <string name="home_no_results">Sonuç yok</string>
+    <string name="home_no_results_body">Yazımı kontrol edin veya daha kısa bir ad deneyin.</string>
+
+    <!-- Settings -->
+    <string name="home_report_problem">Sorun bildirin veya özellik isteyin</string>
+    <string name="home_leaving_title">Artefact\'tan çıkılıyor</string>
+    <string name="home_continue">Devam</string>
+    <string name="home_leaving_body">Bu işlem tarayıcınızda bir web sayfası açar.</string>
+
+    <!-- Settings: Preferences -->
+    <string name="home_offer_suggestions">Form doldururken daha önce kullandığınız kelimeleri öner</string>
+    <string name="home_clear_suggestions">Önerileri temizle</string>
+    <!-- Section heading and dialog title (also asked the first time a comment is made) -->
+    <string name="home_author_title">Yorumlardaki adınız</string>
+    <string name="home_author_hint">Yorumlarınızda görünecek adınızı girmek için dokunun</string>
+    <string name="home_keep_screen_on">Ekranı açık tut</string>
+    <string name="home_keep_screen_on_body">Okurken, dokunulmadan 30 dakikaya kadar ekranı açık tutar.</string>
+    <string name="home_keyboard_shortcuts">Klavye kısayolları</string>
+    <!-- N, P, Page Down, Page Up, Ctrl+P, Ctrl, + and − are keys on the keyboard -->
+    <string name="home_keyboard_shortcuts_body">Klavye bağlıyken: sonraki sayfa için N veya Page Down, önceki sayfa için P veya Page Up, kaydırmak için ok tuşları, yazdırmak için Ctrl+P, yakınlaştırıp uzaklaştırmak için Ctrl ile + veya −.</string>
+    <string name="home_status_bar_in_documents">Belgelerde durum çubuğunu göster</string>
+    <string name="home_status_bar_in_documents_body">Durum çubuğu araç çubuklarıyla birlikte görünür. Onları gizlemek için dokunduğunuzda sayfa, kameranın çevresi de dahil olmak üzere tüm ekranı kullanır.</string>
+    <string name="home_search_count">Arama sonuçlarının sayısını göster</string>
+    <string name="home_search_count_body">Belgede bul, kaçıncı sonuçta olduğunuzu ve toplam kaç sonuç olduğunu gösterir; örneğin 3/12.</string>
+
+    <!-- Settings: About Artefact -->
+    <!-- %1$s is the app's version, %2$s the engine's version -->
+    <string name="home_version">Sürüm %1$s (motor %2$s)</string>
+    <string name="home_version_copied">Sürüm kopyalandı</string>
+    <!-- Also the title of the licences screen -->
+    <string name="home_licences">Açık kaynak lisansları</string>
+    <string name="home_source_code">Kaynak kodu</string>
+    <string name="home_engine">PdfCraft motoru</string>
+    <!-- Keep the licence names (MIT, Apache-2.0) and the trademark notice -->
+    <string name="home_legal_notice">Artefact, storytold\'un geliştirdiği PdfCraft\'ın Rust motoru ve ArtCraft Ekibi\'nin geliştirdiği PdfCraft for Android üzerine kurulmuştur. MIT VEYA Apache-2.0. Artefact\'ın Adobe ile bir bağlantısı yoktur; Acrobat, Adobe Inc.\'in ticari markasıdır.</string>
+
+    <!-- Tool screens: Compress PDF -->
+    <string name="tools_compress_action">Sıkıştır</string>
+    <string name="tools_compression_level">Sıkıştırma düzeyi:</string>
+    <string name="tools_compress_high">Yüksek sıkıştırma</string>
+    <string name="tools_compress_high_desc">En küçük dosya, daha düşük görüntü netliği</string>
+    <string name="tools_compress_medium">Orta sıkıştırma</string>
+    <string name="tools_compress_medium_desc">Dengeli dosya boyutu ve kalite</string>
+    <string name="tools_compress_low">Düşük sıkıştırma</string>
+    <string name="tools_compress_low_desc">Daha büyük dosya, görüntüler en net</string>
+
+    <!-- Tool screens: Set password -->
+    <string name="tools_about_passwords">Şifreler hakkında</string>
+    <string name="tools_protect_intro">Bu dosyanın korumalı bir kopyası kaydedilir.</string>
+    <string name="tools_unlock_title">Bu PDF şifreyle korunuyor</string>
+    <string name="tools_unlock_body">Şifresiz açılan bir kopyasını kalıcı olarak kaydedin. Yazdırma, kopyalama ve düzenleme kısıtlamaları da kaldırılır.</string>
+    <string name="tools_unlock_action">Şifreyi kaldır</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_new_password">Yeni şifre *</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_repeat_password">Şifreyi tekrarlayın *</string>
+    <string name="tools_password_rule">6 ile 128 karakter arasında harf, rakam ve sembol kullanın; boşluk kullanmayın.</string>
+    <string name="tools_password_mismatch">Şifreler eşleşmiyor.</string>
+    <!-- "Remove password" is the name of a command in the viewer -->
+    <string name="tools_about_passwords_body">Kopya AES-256 ile şifrelenir. Şifreyi güvenli bir yerde saklayın: kurtarılamaz. Şifreyi daha sonra kaldırmak için kopyayı şifresiyle açın ve Şifreyi kaldır\'ı seçin.</string>
+
+    <!-- Tool screens: Export PDF -->
+    <string name="tools_export_action">Dışa aktar</string>
+    <!-- Tab: export as an office document -->
+    <string name="tools_export_document">Belge</string>
+    <!-- Tab: export each page as a picture -->
+    <string name="tools_export_image">Görüntü</string>
+    <string name="tools_export_not_allowed">Bu belgenin güvenlik ayarları metninin dışa aktarılmasına izin vermiyor. Bunun yerine sayfalarının görüntülerini dışa aktarın.</string>
+    <!-- File formats: product and format names, usually left as they are -->
+    <string name="tools_format_word">Word (docx)</string>
+    <string name="tools_format_rtf">Zengin Metin Biçimi (rtf)</string>
+    <string name="tools_format_excel">Excel (xlsx)</string>
+    <string name="tools_format_powerpoint">PowerPoint (pptx)</string>
+    <string name="tools_format_text">Düz metin (txt)</string>
+    <string name="msg_no_text_to_export">Bu PDF\'te dışa aktarılacak metin yok. Önce metin tanıma uygulayın.</string>
+    <string name="tools_format_jpeg">JPEG (jpeg)</string>
+    <string name="tools_format_png">PNG (png)</string>
+
+    <!-- Tool screens: Create PDF -->
+    <string name="tools_create_title">PDF oluşturmak için dosya seçin</string>
+    <string name="tools_browse_files">Dosyalara göz at</string>
+    <string name="tools_or_make_new">Ya da yeni bir tane oluşturun</string>
+    <string name="tools_scan_document">Belge tara</string>
+    <string name="tools_create_from_text">Metin yazın veya yapıştırın</string>
+    <string name="tools_create_action">PDF oluştur</string>
+    <string name="tools_text_name">Ad (isteğe bağlı)</string>
+    <string name="tools_text_hint">Metni buraya yazın veya yapıştırın</string>
+
+    <!-- Tool screens: Combine files -->
+    <!-- Title once two or more files are chosen -->
+    <plurals name="tools_file_count">
+        <item quantity="one">%d dosya</item>
+        <item quantity="other">%d dosya</item>
+    </plurals>
+    <string name="tools_add_files">Dosya ekle</string>
+    <string name="tools_combine_too_many">Bazı dosyaları kaldırın: en fazla 12 dosya birleştirilebilir.</string>
+    <string name="tools_drag_to_reorder">Sıralamak için sürükleyin</string>
+    <!-- Accessibility label; %1$s is the file name -->
+    <string name="tools_remove_file">%1$s dosyasını kaldır</string>
+    <string name="tools_file_removed">Dosya kaldırıldı</string>
+    <string name="tools_combine_as_pdf">PDF olarak birleştir</string>
+    <string name="tools_combine_name_title">Birleştirilen dosyayı adlandırın</string>
+
+    <!-- Tool screens: Crop pages and the scan's crop -->
+    <string name="tools_all_pages">Tüm sayfalar</string>
+    <string name="tools_current_page">Geçerli sayfa</string>
+    <string name="tools_previous_page">Önceki sayfa</string>
+    <string name="tools_next_page">Sonraki sayfa</string>
+    <!-- %1$d is the page number -->
+    <string name="tools_page_number">Sayfa %1$d</string>
+    <!-- Verb: put the crop back to the whole page -->
+    <string name="tools_reset">Sıfırla</string>
+    <!-- Verb (button) and the title of the scan's crop screen -->
+    <string name="tools_crop">Kırp</string>
+    <string name="tools_auto_detect">Otomatik algıla</string>
+    <string name="tools_no_crop">Kırpma yok</string>
+
+    <!-- Tool screens: Scan -->
+    <!-- %1$d is the page shown, %2$d the number of pages -->
+    <string name="tools_page_of">Sayfa %1$d/%2$d</string>
+    <string name="tools_save_pdf">PDF\'i kaydet</string>
+    <!-- Accessibility label of the new file's name; %1$s is the name -->
+    <string name="tools_scan_name_description">Dosya adı: %1$s. Değiştir</string>
+    <string name="tools_scan_empty">Her sayfanın fotoğrafını çekin</string>
+    <string name="tools_add_page">Sayfa ekle</string>
+    <!-- Verb: take this page's photo again -->
+    <string name="tools_retake">Yeniden çek</string>
+    <!-- Looks a scanned page can have -->
+    <string name="tools_filter_original">Orijinal</string>
+    <string name="tools_filter_auto_colour">Otomatik renk</string>
+    <string name="tools_filter_grayscale">Gri tonlamalı</string>
+    <string name="tools_filter_whiteboard">Beyaz tahta</string>
+    <string name="tools_filter_light_text">Açık renkli metin</string>
+
+    <!-- App dialogs: the first comment's name prompt -->
+    <!-- Verb: go on without entering a name -->
+    <string name="root_skip">Atla</string>
+    <string name="root_author_prompt_body">Her yorumu kimin yaptığını göstermek için bir ad ekleyin. Bunu daha sonra Tercihler\'den değiştirebilirsiniz.</string>
+
+    <!-- App dialogs: a file that can't be written back -->
+    <string name="root_read_only_title">Dosya salt okunur</string>
+    <!-- Verb: throw the changes away -->
+    <string name="root_discard">Vazgeç</string>
+    <!-- %1$s is the file name -->
+    <string name="root_read_only_body">%1$s üzerinde yaptığınız değişiklikler dosyanın bulunduğu yere kaydedilemiyor. Değişiklikleri korumak için bir kopya kaydedin.</string>
+
+    <!-- App dialogs: a link in a document -->
+    <string name="root_open_link_title">Web sayfasını aç</string>
+    <!-- %1$s is the web site's address -->
+    <string name="root_open_link_body">%1$s adresindeki sayfa açılsın mı?</string>
+
+    <!-- App dialogs: bookmarks and Reading Mode -->
+    <string name="root_delete_bookmarks_title">Tüm yer işaretleri silinsin mi?</string>
+    <string name="root_delete_all">Tümünü sil</string>
+    <string name="root_delete_bookmarks_body">Bu belgenin tüm yer işaretleri kaldırılır.</string>
+    <string name="root_reading_mode_title">Okuma modu</string>
+    <!-- "Continuous", "Single page" and "View settings" are names shown in the viewer -->
+    <string name="root_reading_mode_body">Araçlar sayfanın kendisi üzerinde çalışır. Bu aracı kullanmak için Görünüm ayarlarından Sürekli veya Tek sayfa\'yı seçin.</string>
+
+    <!-- App dialogs: a password-protected file -->
+    <string name="root_enter_password">Şifreyi girin</string>
+    <!-- %1$s is the file name (shown in italics) -->
+    <string name="root_password_body">%1$s korunuyor. Belgeyi açmak için lütfen şifreyi girin.</string>
+
+    <!-- Open-source licences: the parts that are not names -->
+    <string name="root_licence_pdfcraft">PdfCraft (motor ve uygulama)</string>
+    <string name="root_licence_pdfcraft_terms">MIT VEYA Apache-2.0; storytold, ArtCraft Ekibi ve katkıda bulunanlar</string>
+    <string name="root_licence_wordcraft">WordCraft (Word motoru)</string>
+    <string name="root_licence_deckcraft">DeckCraft (slayt motoru)</string>
+    <string name="root_licence_gridcraft">GridCraft (tablo motoru)</string>
+    <string name="root_licence_lightcraft">LightCraft (fotoğraf motoru)</string>
+    <string name="root_licence_wordcraft_terms">MIT VEYA Apache-2.0; storytold ve katkıda bulunanlar</string>
+    <string name="root_licence_lucide">Lucide simgeleri</string>
+    <string name="root_licence_dancing_script">Dancing Script yazı tipi (yazılı imzalar)</string>
+    <string name="root_licence_foxit">Foxit yazı tipleri (standart yazı tiplerini içermeyen PDF\'ler için)</string>
+    <string name="root_licence_cmaps">Adobe CMap kaynakları (Çince, Japonca ve Korece PDF\'leri okumak için)</string>
+    <string name="root_licence_ocrs">Metin tanıma modelleri (ocrs)</string>
+    <string name="root_licence_ocrs_terms">CC-BY-SA-4.0, Robert Knight; HierText ile eğitilmiştir</string>
+    <string name="root_licence_rust">hayro, lopdf, boa ve motorun diğer Rust bağımlılıkları</string>
+    <string name="root_licence_rust_terms">MIT, Apache-2.0 ve uyumlu lisanslar; ayrıntılar için kaynak koddaki NOTICE dosyasına bakın</string>
+
+    <!-- Shared controls -->
+    <!-- Accessibility label of the area behind a bottom sheet -->
+    <string name="ui_close_sheet">Paneli kapat</string>
+    <string name="ui_show_password">Şifreyi göster</string>
+    <string name="ui_hide_password">Şifreyi gizle</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer: bars, page overlays, Read aloud, voice comments, Organize pages -->
+    <!-- ================================================================== -->
+    <!-- Viewer: the bottom quick toolbar's shortcut chips -->
+
+    <!-- Viewer: the top bar and its Undo menu -->
+    <!-- Translator note: what Undo and Redo would take back while drawing; shown after "Undo" / "Redo" (viewer_undo_named). -->
+    <string name="viewer_undo_drawing">Çizim</string>
+    <!-- Translator note: accessibility label of the Undo button that opens a small Undo / Redo menu. -->
+    <string name="viewer_undo_or_redo">Geri al veya yinele</string>
+    <!-- Translator note: %1$s is what would be undone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_undo_named">Geri al: %1$s</string>
+    <!-- Translator note: %1$s is what would be redone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_redo_named">Yinele: %1$s</string>
+    <string name="viewer_find_in_document">Belgede bul</string>
+
+    <!-- Viewer: Find in the top bar -->
+    <!-- Translator note: accessibility label of the arrow that closes Find. -->
+    <string name="viewer_collapse">Daralt</string>
+    <!-- Translator note: go to the previous search result. -->
+    <string name="viewer_find_previous">Önceki</string>
+    <!-- Translator note: go to the next search result. -->
+    <string name="viewer_find_next">Sonraki</string>
+
+    <!-- Viewer: the quick toolbar's handle and the tool sub-toolbars -->
+    <!-- Translator note: accessibility label of the button that picks a tool's colour. -->
+    <string name="viewer_colour">Renk</string>
+
+    <!-- Viewer: the hint a tool shows when it starts -->
+    <string name="viewer_hint_highlight">Vurgulamak için metnin üzerinde sürükleyin</string>
+    <string name="viewer_hint_underline">Altını çizmek için metnin üzerinde sürükleyin</string>
+    <string name="viewer_hint_strikethrough">Üstünü çizmek için metnin üzerinde sürükleyin</string>
+    <string name="viewer_hint_draw">Tek parmakla çizin, iki parmakla kaydırın</string>
+    <string name="viewer_hint_comment">Yorum eklemek istediğiniz yere dokunun</string>
+    <string name="viewer_hint_text">Metin eklemek için dokunun</string>
+    <string name="viewer_hint_fill_sign">Metin doldurmak istediğiniz yere dokunun</string>
+
+    <!-- Viewer: Add image sheet -->
+    <string name="viewer_add_image">Görüntü ekle</string>
+    <string name="viewer_image_from_photos">Fotoğraflardan</string>
+    <string name="viewer_image_from_camera">Kameradan</string>
+
+    <!-- Viewer: the green banner a finished job leaves -->
+    <!-- Translator note: accessibility label of the X that closes the banner. -->
+    <string name="viewer_close">Kapat</string>
+
+    <!-- Viewer: the scrubber and Go to page -->
+    <!-- Translator note: %1$d is the current page number, %2$d the number of pages. -->
+    <string name="viewer_page_of">Sayfa %1$d/%2$d</string>
+    <string name="viewer_go_to_page">Sayfaya git</string>
+    <!-- Translator note: the range of page numbers that can be entered; %1$d is the last page. -->
+    <string name="viewer_go_to_page_range">1 - %1$d</string>
+    <string name="viewer_enter_page_number">Sayfa numarasını girin</string>
+    <!-- Translator note: link back to the page the last jump came from; %1$d is its number. -->
+    <string name="viewer_back_to_page">%1$d. sayfaya dön</string>
+
+    <!-- Viewer: the menu by selected text -->
+    <string name="viewer_add_comment">Yorum ekle</string>
+    <string name="viewer_strikethrough">Üstü çizili</string>
+    <string name="viewer_edit_text">Metni düzenle</string>
+    <string name="viewer_zoom_in">Yakınlaştır</string>
+    <string name="viewer_zoom_out">Uzaklaştır</string>
+    <string name="viewer_search_count">%1$d/%2$d</string>
+    <string name="viewer_read_from_here">Buradan oku</string>
+    <string name="viewer_copy_text">Metni kopyala</string>
+    <string name="viewer_translate">Çevir</string>
+    <string name="sheet_open_link">Bağlantıyı aç</string>
+    <string name="msg_link_not_followed">Bu bağlantı, Artefact\'ın buradan açamadığı bir dosyaya gidiyor</string>
+    <!-- Translator note: accessibility labels of the two handles at the ends of selected text. -->
+    <string name="viewer_selection_start">Seçim başlangıcı</string>
+    <string name="viewer_selection_end">Seçim sonu</string>
+
+    <!-- Viewer: typing a note, a reply or free text -->
+    <string name="viewer_write_note">Not yazın</string>
+    <string name="viewer_write_reply">Yanıt yazın</string>
+    <!-- Translator note: placeholder in the box where text is typed onto the page. -->
+    <string name="viewer_add_text">Metin ekle</string>
+
+    <!-- Viewer: Reading Mode -->
+    <string name="viewer_reading_hint">Metni büyütmek için iki parmakla yakınlaştırın veya iki kez dokunun.</string>
+    <string name="viewer_reading_no_text">Bu sayfada okuma moduna uyarlanacak metin yok.</string>
+
+    <!-- Read Aloud: the player -->
+    <string name="read_aloud_no_voice">Sesli okuma için bu telefonda bir metin okuma sesi gerekiyor.</string>
+    <string name="read_aloud_read_again">Yeniden oku</string>
+    <string name="read_aloud_back_15">15 saniye geri</string>
+    <string name="read_aloud_forward_15">15 saniye ileri</string>
+    <string name="read_aloud_stop_reading">Okumayı durdur</string>
+    <string name="read_aloud_system_default">Sistem varsayılanı (%1$s)</string>
+    <string name="read_aloud_language_selected">Seçili</string>
+    <string name="read_aloud_languages_loading">Kullanılabilir diller yükleniyor…</string>
+    <string name="settings_read_aloud_language">Sesli okuma dili</string>
+    <string name="settings_read_aloud_language_body">Belgeleri sesli okurken kullanılacak dili seçin.</string>
+    <string name="settings_language">Uygulama dili</string>
+    
+    <string name="settings_language_body">Artefact genelinde kullanılacak dili seçin.</string>
+    <string name="settings_language_system">Sistem varsayılanı (%1$s)</string>
+    <string name="settings_open_in_night_mode">PDF\'leri ve belgeleri her zaman gece modunda aç</string>
+    <string name="settings_open_in_night_mode_body">Her PDF\'i ve belgeyi gece modu açık olarak açar.</string>
+    <!-- bars: a name under each tool's glyph -->
+    <string name="settings_toolbar_labels">Araç çubuğu etiketleri</string>
+    <string name="settings_toolbar_labels_body">Çubuklardaki her aracın adını simgesinin altında gösterir.</string>
+    <string name="settings_home_categories">Ana ekran kategorileri</string>
+    <string name="settings_home_categories_body">Ana ekranda hangi etiketlerin hangi sırayla görüneceğini seçin. Etiketsiz, daha sade bir ana ekran için hepsini kapatın.</string>
+    <string name="home_category_move_up">Yukarı taşı</string>
+    <string name="home_category_move_down">Aşağı taşı</string>
+    <string name="viewer_night_mode_on">Gece modu açık</string>
+    <string name="viewer_night_mode_off">Gece modu kapalı</string>
+    <!-- Translator note: opens the choice of the language the voice reads in. -->
+    <string name="read_aloud_speed">Oynatma hızı</string>
+    <string name="sheet_not_found">Bulunamadı</string>
+    <string name="read_aloud_choose_language">Dil seçin</string>
+    <string name="read_aloud_voice_settings">Ses ayarları</string>
+
+    <!-- Voice comments: recording -->
+    <string name="voice_record_comment">Sesli yorum kaydet</string>
+    <string name="voice_mic_failed">Mikrofon başlatılamadı. Başka bir uygulama kullanıyor olabilir.</string>
+    <string name="voice_nothing_recorded">Hiçbir şey kaydedilmedi.</string>
+    <string name="voice_limit_warning">Kayıt 30 dakikada durur.</string>
+    <string name="voice_recording">Kaydediliyor…</string>
+    <string name="voice_playing">Oynatılıyor…</string>
+    <string name="voice_listen_first">Göndermeden önce kaydınızı dinleyin</string>
+    <string name="voice_stop_recording">Kaydı durdur</string>
+    <string name="voice_record_again">Yeniden kaydet</string>
+
+    <!-- Voice comments: playing one back in its panel -->
+    <string name="voice_cannot_play">Bu kayıt oynatılamıyor.</string>
+    <string name="voice_play_audio">Sesi oynat</string>
+    <!-- Translator note: the type of a comment as comment lists name it. -->
+    <string name="voice_comment_kind">Sesli yorum</string>
+
+    <!-- Voice comments: the microphone was refused before -->
+    <string name="voice_mic_title">Mikrofon kullanılsın mı?</string>
+    <string name="voice_mic_rationale">Artefact\'ın sesli yorum kaydetmek için mikrofona ihtiyacı var. Buna uygulamanın ayarlarından izin verebilirsiniz.</string>
+    <string name="voice_open_settings">Ayarları aç</string>
+    <string name="voice_not_now">Şimdi değil</string>
+
+    <!-- Pages: the grid of pages and organizing -->
+    <string name="pages_title">Sayfalar</string>
+    <!-- Translator note: the title while organizing; %1$d is how many pages are ticked. -->
+    <plurals name="pages_selected_count">
+        <item quantity="one">%1$d seçildi</item>
+        <item quantity="other">%1$d seçildi</item>
+    </plurals>
+    <!-- Translator note: accessibility label of a page's thumbnail; %1$d is its number. -->
+    <string name="pages_page">Sayfa %1$d</string>
+    <string name="pages_insert_page">Sayfa ekle</string>
+    <string name="pages_extract">Ayıkla</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the left. Keep it short. -->
+    <string name="pages_rotate_left">Sol</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the right. Keep it short. -->
+    <string name="pages_rotate_right">Sağ</string>
+    <!-- Translator note: Edit PDF, as the pages bar names it. Keep it short. -->
+    <string name="pages_edit">Düzenle</string>
+
+    <!-- Pages: Insert sheet (where the new pages go, and what they are) -->
+    <string name="pages_insert">Ekle</string>
+    <string name="pages_at_start">Başa</string>
+    <string name="pages_at_end">Sona</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_after_page">%1$d. sayfadan sonra</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_before_page">%1$d. sayfadan önce</string>
+    <string name="pages_blank_page">Boş sayfa</string>
+    <string name="pages_from_file">Başka bir dosyadan</string>
+    <string name="pages_from_scan">Taramadan</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer's sheets: More, comments, lists, page menu, digital signatures -->
+    <!-- ================================================================== -->
+    <!-- Digital signatures: placing the signature box on a page -->
+    <string name="sign_place_hint">İmzanın yerleştirileceği yere bir kutu çizin</string>
+
+    <!-- Digital signatures: the Sign with a digital ID screen -->
+    <string name="sign_section_id">Dijital kimlik</string>
+    <!-- Translator note: .p12 and .pfx are file extensions; keep them as they are -->
+    <string name="sign_no_id">Henüz dijital kimliğiniz yok. Size verilen .p12 veya .pfx dosyasını ekleyin ya da kendiniz için bir tane oluşturun.</string>
+    <string name="sign_add_id_file">Dijital kimlik dosyası ekle</string>
+    <!-- Translator note: both a button and the title of the screen it opens -->
+    <string name="sign_create_id">Dijital kimlik oluştur</string>
+    <string name="sign_section_appearance">Görünüm</string>
+    <!-- Translator note: how the signature looks: only the signer's name and the date -->
+    <string name="sign_look_name">Yalnızca ad</string>
+    <!-- Translator note: how the signature looks: the signer's name typed in a script font -->
+    <string name="sign_look_typed">Yazılı ad</string>
+    <!-- Translator note: how the signature looks: the signature the reader drew in Fill & Sign -->
+    <string name="sign_look_drawn">İmzam</string>
+    <string name="sign_look_name_about">Kutuda adınız ve tarih.</string>
+    <string name="sign_look_typed_about">El yazısı tarzı bir yazı tipiyle adınız; yanında adınız ve tarih.</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_about">Doldur ve İmzala\'da kaydettiğiniz imzanız; yanında adınız ve tarih.</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_missing">Önce Doldur ve İmzala\'da bir imza oluşturun.</string>
+    <string name="sign_section_reason">Neden (isteğe bağlı)</string>
+    <string name="sign_reason_hint">Örneğin: Bu belgeyi onaylıyorum</string>
+    <string name="sign_section_location">Konum (isteğe bağlı)</string>
+    <string name="sign_location_hint">Şehir veya yer</string>
+    <!-- Translator note: %1$s is the name on the digital ID -->
+    <string name="sign_section_password">%1$s için şifre</string>
+    <!-- Translator note: the hint in the password field, and the title of the dialog asking for the password of a digital ID file being added -->
+    <string name="sign_id_password">Dijital kimlik şifresi</string>
+    <string name="sign_saves_note">İmzalamak belgeyi kaydeder. Belgeyi açan herkes, o andan beri değişmediğini kontrol edebilir; imzadan sonra yapılan değişiklikler imzayla birlikte listelenir.</string>
+
+    <!-- Digital signatures: a digital ID in the list -->
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_expired">Bu dijital kimliğin süresi %1$s tarihinde doldu.</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_not_yet_valid">Bu dijital kimlik %1$s tarihine kadar geçerli değil.</string>
+    <string name="sign_id_self_signed">Kendinden imzalı</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_id_issued_by">Veren: %1$s</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_valid_until">Geçerlilik: %1$s tarihine kadar</string>
+    <!-- Translator note: accessibility label of the delete button. %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_description">%1$s adlı kişinin dijital kimliğini kaldır</string>
+    <string name="sign_remove_id_title">Dijital kimlik kaldırılsın mı?</string>
+    <string name="sign_remove">Kaldır</string>
+    <!-- Translator note: %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_message">%1$s adlı kişinin dijital kimliği Artefact\'tan kaldırılır. Bu kimlikle daha önce imzalanmış belgeler imzalarını korur.</string>
+
+    <!-- Digital signatures: the password of a digital ID file being added -->
+    <string name="sign_add">Ekle</string>
+    <!-- Translator note: %1$s is the file's name -->
+    <string name="sign_id_password_prompt">%1$s öğesini koruyan şifreyi girin.</string>
+
+    <!-- Digital signatures: the Create a digital ID screen -->
+    <string name="sign_create_about">Burada oluşturulan dijital kimlik kendinden imzalıdır: Bununla imzaladığınız bir belge, imzaladıktan sonra yapılan her değişikliği gösterir; ancak bu kişinin siz olduğunuza başka kimse kefil olmaz. Bunun için bir kurumun veya sertifika yetkilisinin size verdiği kimlik dosyasını kullanın.</string>
+    <string name="sign_section_name">Ad</string>
+    <string name="sign_section_email">E-posta (isteğe bağlı)</string>
+    <!-- Translator note: an example email address shown in the empty field -->
+    <string name="sign_email_hint">ad@ornek.com</string>
+    <string name="sign_section_organisation">Kurum (isteğe bağlı)</string>
+    <string name="sign_organisation_hint">Şirket veya kurum</string>
+    <string name="sign_password_hint">En az 8 karakter</string>
+    <string name="sign_password_again">Şifre tekrar</string>
+    <string name="sign_password_short">Şifre en az 8 karakter olmalı.</string>
+    <string name="sign_password_mismatch">Şifreler eşleşmiyor.</string>
+    <string name="sign_password_note">Artefact şifreyi saklamaz ve kurtaramaz: Her imzalamada şifreyi yazmanız gerekir.</string>
+
+    <!-- Digital signatures: tapping an empty signature field -->
+    <string name="sign_add_your_signature">İmzanızı ekleyin</string>
+
+    <!-- Digital signatures: the Signatures sheet -->
+    <string name="sign_signatures">İmzalar</string>
+    <string name="sign_none">Bu belgede imza yok.</string>
+    <string name="sign_unknown_signer">Bilinmeyen imzalayan</string>
+    <string name="sign_empty_field">Boş imza alanı</string>
+    <!-- Translator note: a certifying signature, one that says which changes the document still allows -->
+    <string name="sign_certified">Onaylı</string>
+    <string name="sign_add_signature">Dijital imza ekle</string>
+    <string name="sign_status_unsigned">Henüz imzalanmadı</string>
+    <string name="sign_read_only_document">Bu belge değiştirilemez, bu yüzden imzalanamaz.</string>
+    <string name="sign_status_valid">Geçerli</string>
+    <string name="sign_status_invalid">Geçersiz</string>
+    <!-- Translator note: the signature is intact, but the signer isn't among the trusted ones -->
+    <string name="sign_status_unknown">İmzalayan doğrulanmadı</string>
+
+    <!-- Digital signatures: a signature's details -->
+    <!-- Translator note: %1$s is the reason the signer gave -->
+    <string name="sign_detail_reason">Neden: %1$s</string>
+    <!-- Translator note: %1$s is the place the signer gave -->
+    <string name="sign_detail_location">Konum: %1$s</string>
+    <string name="sign_detail_cert_self_signed">Sertifika: kendinden imzalı</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_detail_cert_issued_by">Sertifika: veren %1$s</string>
+    <!-- Translator note: %1$s is the date the certificate stops being valid -->
+    <string name="sign_detail_valid_until">Geçerlilik sonu: %1$s</string>
+    <string name="sign_detail_certified_no_changes">Onaylı: değişikliğe izin verilmez</string>
+    <string name="sign_detail_certified_forms">Onaylı: form doldurmaya izin verilir</string>
+    <string name="sign_detail_certified_comments">Onaylı: form doldurmaya ve yorumlara izin verilir</string>
+    <string name="sign_detail_changes_none">İmzadan bu yana değişiklik: yok</string>
+    <string name="sign_detail_changes_allowed">İmzadan bu yana değişiklik: yalnızca izin verilenler</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_allowed_list">İmzadan bu yana değişiklik: yalnızca izin verilenler (%1$s)</string>
+    <string name="sign_detail_changes_disallowed">İmzadan sonraki değişiklikler: izin verilmeyenler var</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_disallowed_list">İmzadan sonraki değişiklikler: izin verilmeyenler var (%1$s)</string>
+    <string name="sign_field_unsigned">Bu alanı henüz kimse imzalamadı.</string>
+    <!-- Translator note: a button that shows the signature on its page -->
+    <string name="sign_go_to">İmzaya git</string>
+    <string name="sign_stop_trusting">Güvenmeyi bırak</string>
+    <string name="sign_trust">Bu imzalayana güven</string>
+
+    <!-- Viewer sheets: More -->
+    <string name="sheet_stored_on_device">Bu cihazda depolanıyor</string>
+    <!-- Translator note: the file can't be changed -->
+    <string name="sheet_read_only">Salt okunur</string>
+    <string name="sheet_print">Yazdır</string>
+    <string name="sheet_add_star">Yıldız ekle</string>
+    <string name="sheet_remove_star">Yıldızı kaldır</string>
+    <string name="sheet_view_settings">Görünüm ayarları</string>
+    <string name="sheet_toolbars">Araç çubukları</string>
+    <string name="sheet_bars_beside">Sayfanın yanında</string>
+    <string name="sheet_bars_over">Sayfanın üzerinde</string>
+    <string name="sheet_pages">Sayfalar</string>
+    <string name="sheet_attachments">Ekler</string>
+    <string name="sheet_bookmarks_contents">Yer İşaretleri ve İçindekiler</string>
+    <string name="sheet_comment_list">Yorum Listesi</string>
+    <string name="sheet_add_bookmark">Yer işareti ekle</string>
+    <string name="sheet_remove_bookmark">Yer işaretini kaldır</string>
+    <string name="sheet_export_as">Farklı dışa aktar...</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_undo_action">Geri al: %1$s</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_redo_action">Yinele: %1$s</string>
+
+    <!-- Viewer sheets: View settings -->
+    <string name="sheet_continuous">Sürekli</string>
+    <string name="sheet_single_page">Tek sayfa</string>
+    <string name="sheet_two_pages">İki sayfa</string>
+    <string name="sheet_reading_mode">Okuma modu</string>
+    <string name="sheet_night_mode">Gece modu</string>
+
+    <!-- More menu: the small headings that group its rows -->
+    <string name="menu_section_page">Sayfa</string>
+    <string name="menu_section_file">Dosya</string>
+
+    <!-- Viewer sheets: Bookmarks & Table of Contents -->
+    <!-- Translator note: the tab with the document's table of contents -->
+    <string name="sheet_tab_contents">İçindekiler</string>
+    <!-- Translator note: the tab with the reader's own bookmarks -->
+    <string name="sheet_tab_bookmarks">Yer işaretleri</string>
+    <string name="sheet_no_contents">Bu belgede içindekiler tablosu yok.</string>
+    <string name="sheet_up_level">Bir üst düzey</string>
+    <!-- Translator note: accessibility label. %1$s is the title of an entry in the table of contents -->
+    <string name="sheet_expand_entry">%1$s öğesini genişlet</string>
+    <string name="sheet_bookmarks_empty">Yer işaretleriniz burada görünür.</string>
+    <string name="sheet_add_a_bookmark">Yer işareti ekle</string>
+    <string name="sheet_bookmark_name_invalid">Bu ad kullanılamaz.</string>
+    <!-- Translator note: %1$s is the bookmark's name -->
+    <string name="sheet_bookmark_removed">%1$s yer işareti kaldırıldı</string>
+    <string name="sheet_delete_all">Tümünü sil</string>
+    <!-- Translator note: %1$d is a page number -->
+    <string name="sheet_page">Sayfa %1$d</string>
+
+    <!-- Viewer sheets: More tools -->
+
+    <!-- Viewer sheets: file sizes -->
+    <plurals name="sheet_size_bytes">
+        <item quantity="one">%1$d bayt</item>
+        <item quantity="other">%1$d bayt</item>
+    </plurals>
+    <!-- Translator note: %1$.1f is a number with one decimal; KB is kilobytes -->
+    <string name="sheet_size_kb">%1$.1f KB</string>
+    <!-- Translator note: %1$.1f is a number with one decimal; MB is megabytes -->
+    <string name="sheet_size_mb">%1$.1f MB</string>
+
+    <!-- Comment List -->
+    <string name="comments_title">Yorumlar</string>
+    <string name="comments_none">Yorum yok</string>
+    <!-- Translator note: replies aren't counted; a thread is a comment with its replies -->
+    <plurals name="comments_threads">
+        <item quantity="one">%1$d yorum dizisi</item>
+        <item quantity="other">%1$d yorum dizisi</item>
+    </plurals>
+    <!-- Translator note: accessibility labels of a page's fold button -->
+    <string name="comments_expand">Genişlet</string>
+    <string name="comments_collapse">Daralt</string>
+    <string name="comments_copy_text">Metni kopyala</string>
+    <string name="comments_edit">Yorumu düzenle</string>
+    <!-- Translator note: adds text to a comment that has none -->
+    <string name="comments_add">Yorum ekle</string>
+    <!-- Translator note: the author shown for a comment without one -->
+    <string name="comments_guest">Misafir</string>
+    <string name="comments_options">Yorum seçenekleri</string>
+    <!-- Translator note: a button under a comment thread -->
+    <string name="comments_reply">Yanıtla</string>
+    <!-- Translator note: the hint in the empty reply box -->
+    <string name="comments_reply_hint">Yanıt</string>
+    <!-- Translator note: accessibility label of the commenter's picture -->
+    <string name="comments_avatar">Profil resmi</string>
+    <string name="comments_empty_title">Başlayın</string>
+    <string name="comments_empty_body">Yorum araçlarıyla eklediğiniz yorumlar burada görünür.</string>
+
+    <!-- Comment List: what a comment did, in italics under its author -->
+    <string name="comments_action_highlighted">Vurguladı</string>
+    <string name="comments_action_underlined">Altını çizdi</string>
+    <string name="comments_action_struck_out">Metnin üstünü çizdi</string>
+    <string name="comments_action_freehand">Serbest çizim yaptı</string>
+    <string name="comments_action_arrow">Ok çizdi</string>
+    <string name="comments_action_line">Çizgi çizdi</string>
+    <string name="comments_action_rectangle">Dikdörtgen çizdi</string>
+    <string name="comments_action_oval">Oval çizdi</string>
+    <string name="comments_action_cloud">Bulut çizdi</string>
+    <string name="comments_action_polygon">Çokgen çizdi</string>
+    <string name="comments_action_joined_lines">Birleşik çizgiler çizdi</string>
+    <string name="comments_action_stamp">Sayfaya damga vurdu</string>
+    <string name="comments_action_note">Not ekledi</string>
+    <string name="comments_action_callout">Açıklama balonu ekledi</string>
+    <string name="comments_action_text_box">Metin kutusu ekledi</string>
+    <string name="comments_action_replacement">Değiştirme önerdi</string>
+    <string name="comments_action_insertion">Ekleme önerdi</string>
+    <string name="comments_action_voice">Sesli not kaydetti</string>
+    <string name="comments_action_other">Yorum yaptı</string>
+
+    <!-- Comment panel -->
+    <string name="comments_previous">Önceki yorum</string>
+    <string name="comments_next">Sonraki yorum</string>
+    <!-- Translator note: which comment thread is shown: %1$d is its number, %2$d how many there are -->
+    <string name="comments_position">%1$d/%2$d</string>
+    <string name="comments_opacity">Opaklık</string>
+    <string name="comments_line_thickness">Çizgi kalınlığı</string>
+
+    <!-- Comment panel: moving a selected comment (accessibility labels) -->
+    <string name="comments_move">Yorumu taşı</string>
+    <string name="comments_resize">Yorumu yeniden boyutlandır</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Translator note: the list style with no bullets or numbers -->
+    <string name="lists_none">Yok</string>
+
+    <!-- Page menu (long press on a page) -->
+    <string name="page_menu_add_comment">Yorum ekle</string>
+    <string name="page_menu_add_text">Metin ekle</string>
+    <string name="page_menu_add_image">Görüntü ekle</string>
+
+    <!-- ================================================================== -->
+    <!-- Editing tools: Edit PDF, Fill &amp; Sign, comment tools, the quick toolbar, forms -->
+    <!-- ================================================================== -->
+    <!-- Bottom toolbar: short tool names under the icons (keep them short; two lines at most) -->
+    <!-- Note: the Set password tool's short name on the toolbar -->
+    <string name="toolbar_label_password">Şifre</string>
+    <string name="toolbar_label_combine">Birleştir</string>
+    <string name="toolbar_label_compress">Sıkıştır</string>
+    <string name="toolbar_label_organize">Düzenle</string>
+    <string name="toolbar_label_crop">Kırp</string>
+    <!-- Note: the Recognize text tool's short name on the toolbar -->
+    <string name="toolbar_label_recognize">Tanı</string>
+    <string name="toolbar_label_find_fields">Alan bul</string>
+    <string name="tool_find_fields">Form alanlarını bul</string>
+    <string name="msg_busy_finding_fields">Doldurulacak yerler aranıyor…</string>
+    <string name="msg_no_fields_found">Bu belgede doldurulacak yer bulunamadı</string>
+    <plurals name="msg_fields_found">
+        <item quantity="one">%1$d alan bulundu. Doldurmak için dokunun.</item>
+        <item quantity="other">%1$d alan bulundu. Doldurmak için birine dokunun.</item>
+    </plurals>
+    <!-- Note: the tool that types text onto the page, as named on the toolbar -->
+    <string name="toolbar_label_add_text">Metin ekle</string>
+    <!-- Note: the same tool's name in More tools, and its one sub-tool (text typed onto the page) -->
+    <string name="toolbar_tool_text">Metin</string>
+
+    <!-- Customize toolbar: moving tools between the bottom toolbar and More tools -->
+    <string name="toolbar_save">Araç çubuğunu kaydet</string>
+    <!-- Note: %1$d is how many tools fit on the toolbar (6 to 8) -->
+    <plurals name="toolbar_customize_hint">
+        <item quantity="one">Sıralamak için sürükleyin. Dock\'a %1$d araç sığar.</item>
+        <item quantity="other">Sıralamak için sürükleyin. Dock\'a %1$d araç sığar.</item>
+    </plurals>
+    <!-- Note: heading over the tools that are on the bottom toolbar -->
+    <string name="toolbar_section_toolbar">Araç çubuğu</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+    <string name="toolbar_tool_on_bar">%1$s, araç çubuğunda</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+
+    <!-- Highlight tool: marking text -->
+    <string name="toolbar_strikethrough">Üstü çizili</string>
+    <!-- Note: "More tools" and "Recognize text" are the names of the menu and the tool -->
+    <string name="toolbar_no_text_to_mark">Bu sayfada işaretlenecek metin yok. Önce metin tanıma uygulayın (Diğer araçlar ▸ Metni tanı).</string>
+
+    <!-- Draw tool -->
+    <string name="toolbar_draw_freeform">Serbest çiz</string>
+    <string name="toolbar_line_thickness">Çizgi kalınlığı</string>
+    <!-- Note: a setting that turns hand-drawn strokes into clean lines, boxes, ovals and polygons -->
+    <string name="toolbar_snap_to_shape">Şekle yasla</string>
+    <string name="toolbar_snap_on">Şekle yaslama açık</string>
+    <string name="toolbar_snap_off">Şekle yaslama kapalı</string>
+    <!-- Note: spoken for each of the seven line widths; %1$d is 1 (thinnest) to 7 -->
+    <string name="toolbar_stroke_width">Çizgi genişliği %1$d</string>
+
+    <!-- Comment tool -->
+    <string name="toolbar_text_comment">Metin yorumu</string>
+    <string name="toolbar_voice_comment">Sesli yorum</string>
+
+    <!-- Text tool -->
+    <string name="toolbar_text_size">Metin boyutu</string>
+    <!-- Note: a text size in points; %1$d is the number -->
+    <string name="toolbar_text_size_pt">%1$d pt</string>
+
+    <!-- Colour picker of the comment tools -->
+    <string name="toolbar_color_highlight">Vurgu rengi</string>
+    <string name="toolbar_color_underline">Alt çizgi rengi</string>
+    <string name="toolbar_color_strikethrough">Üstünü çizme rengi</string>
+    <string name="toolbar_color_drawing">Çizim rengi</string>
+    <string name="toolbar_color_text">Metin rengi</string>
+    <string name="toolbar_color_comment">Yorum rengi</string>
+    <string name="toolbar_opacity">Opaklık</string>
+    <!-- Note: spoken for the opacity slider; %1$d is a percentage from 25 to 100 -->
+    <string name="toolbar_opacity_percent">Opaklık %%%1$d</string>
+
+    <!-- Colour names, spoken for the colour swatches -->
+    <string name="prefs_color_blue">Mavi</string>
+    <string name="prefs_color_green">Yeşil</string>
+    <string name="prefs_color_yellow">Sarı</string>
+    <string name="prefs_color_orange">Turuncu</string>
+    <string name="prefs_color_red">Kırmızı</string>
+    <string name="prefs_color_purple">Mor</string>
+    <string name="prefs_color_light_blue">Açık mavi</string>
+    <string name="prefs_color_light_green">Açık yeşil</string>
+    <string name="prefs_color_light_yellow">Açık sarı</string>
+    <string name="prefs_color_light_orange">Açık turuncu</string>
+    <string name="prefs_color_pink">Pembe</string>
+    <string name="prefs_color_light_purple">Açık mor</string>
+    <string name="prefs_color_white">Beyaz</string>
+    <string name="prefs_color_pale_grey">Soluk gri</string>
+    <string name="prefs_color_light_grey">Açık gri</string>
+    <string name="prefs_color_medium_grey">Orta gri</string>
+    <string name="prefs_color_dark_grey">Koyu gri</string>
+    <string name="prefs_color_black">Siyah</string>
+    <string name="prefs_color_cyan">Camgöbeği</string>
+
+    <!-- Edit PDF: the bottom bar with nothing selected -->
+    <string name="edit_add_text">Metin ekle</string>
+    <string name="edit_add_image">Görüntü ekle</string>
+    <string name="edit_tap_for_text">Metnin ekleneceği yere dokunun</string>
+    <string name="edit_tap_for_image">Resmin ekleneceği yere dokunun</string>
+
+    <!-- Edit PDF: formatting a paragraph -->
+    <string name="edit_bold">Kalın</string>
+    <string name="edit_italic">İtalik</string>
+    <!-- Note: the underline text style, not the Underline comment tool -->
+    <string name="edit_underline">Altı çizili</string>
+    <string name="edit_text_size">Metin boyutu</string>
+    <!-- Note: %1$d is a text size in points -->
+    <string name="edit_text_size_pt">Metin boyutu: %1$d pt</string>
+    <string name="edit_font">Yazı tipi</string>
+    <string name="edit_colour">Renk</string>
+    <string name="edit_align_text">Metni hizala</string>
+    <!-- Note: bulleted and numbered lists -->
+    <string name="edit_list">Liste</string>
+
+    <!-- Edit PDF: fonts (generic kinds of typeface, not font names) -->
+    <!-- Note: the paragraph's own font, as it was in the PDF -->
+    <string name="edit_font_original">Orijinal yazı tipi</string>
+    <string name="edit_font_sans">Sans serif</string>
+    <string name="edit_font_serif">Serif</string>
+    <string name="edit_font_mono">Eş aralıklı</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Note: spoken for the list style buttons; "None" is no list (plain paragraphs) -->
+    <string name="edit_list_desc_none">Liste: Yok</string>
+    <string name="edit_list_desc_bullet">Liste: Madde işareti</string>
+    <string name="edit_list_desc_dash">Liste: Tire</string>
+    <string name="edit_list_desc_number">Liste: Numara</string>
+    <!-- Note: a list numbered a., b., c. -->
+    <string name="edit_list_desc_lower">Liste: Küçük harf</string>
+    <!-- Note: a list numbered A., B., C. -->
+    <string name="edit_list_desc_upper">Liste: Büyük harf</string>
+    <!-- Note: a list numbered i., ii., iii. -->
+    <string name="edit_list_desc_roman">Liste: Roma rakamı</string>
+
+    <!-- Edit PDF: text alignment -->
+    <string name="edit_align_left">Sola hizala</string>
+    <string name="edit_align_right">Sağa hizala</string>
+    <string name="edit_align_center">Ortala</string>
+    <string name="edit_align_justify">İki yana yasla</string>
+
+    <!-- Edit PDF: the menu over a selected paragraph or picture -->
+    <string name="edit_edit_text">Metni düzenle</string>
+    <string name="edit_select_all">Tümünü seç</string>
+    <!-- Note: spoken for the box where a paragraph's text is typed -->
+    <string name="edit_paragraph_text">Paragraf metni</string>
+    <!-- Note: rotate the picture a quarter turn -->
+    <string name="edit_turn_left">Sola döndür</string>
+    <string name="edit_turn_right">Sağa döndür</string>
+
+    <!-- Fill & Sign: what a tap places -->
+    <string name="fill_element_text">Metin</string>
+    <!-- Note: an X mark -->
+    <string name="fill_element_cross">Çarpı</string>
+    <string name="fill_element_check">Onay işareti</string>
+    <string name="fill_element_dot">Nokta</string>
+    <string name="fill_element_box">Yuvarlak köşeli kutu</string>
+    <!-- Note: a straight line (a shape), as on a form to strike something out -->
+    <string name="fill_element_line">Çizgi</string>
+    <string name="fill_element_signature">İmza</string>
+    <string name="fill_element_initials">Paraf</string>
+
+    <!-- Fill & Sign: the toolbar -->
+    <string name="fill_add_text">Metin ekle</string>
+    <string name="fill_add_cross">Çarpı ekle</string>
+    <string name="fill_add_check">Onay işareti ekle</string>
+    <string name="fill_add_dot">Nokta ekle</string>
+    <string name="fill_add_box">Yuvarlak köşeli kutu ekle</string>
+    <!-- Note: a straight line (a shape) -->
+    <string name="fill_add_line">Çizgi ekle</string>
+    <string name="fill_sign_or_initials">İmzala veya paraf ekle</string>
+
+    <!-- Fill & Sign: the Sign panel -->
+    <string name="fill_add_signature">İmza ekle</string>
+    <string name="fill_add_initials">Paraf ekle</string>
+    <string name="fill_your_signature">İmzanız</string>
+    <string name="fill_your_initials">Parafınız</string>
+    <string name="fill_clear_signature">Kayıtlı imzayı temizle</string>
+    <string name="fill_clear_initials">Kayıtlı parafı temizle</string>
+    <string name="fill_tap_place_signature">İmzanızı yerleştirmek istediğiniz yere dokunun</string>
+    <string name="fill_tap_place_initials">Parafınızı yerleştirmek istediğiniz yere dokunun</string>
+
+    <!-- Fill & Sign: making a signature or initials -->
+    <string name="fill_create_signature">İmza oluştur</string>
+    <string name="fill_create_initials">Paraf oluştur</string>
+    <string name="fill_draw_signature_first">Önce imzanızı çizin</string>
+    <string name="fill_draw_initials_first">Önce parafınızı çizin</string>
+    <!-- Note: tab: draw the signature with a finger -->
+    <string name="fill_tab_draw">Çiz</string>
+    <!-- Note: tab: take the signature from a picture -->
+    <string name="fill_tab_image">Görüntü</string>
+    <string name="fill_draw_signature_here">İmzanızı buraya çizin</string>
+    <string name="fill_draw_initials_here">Parafınızı buraya çizin</string>
+    <string name="fill_save_to_device">Cihaza kaydet</string>
+
+    <!-- Fill & Sign: the menu over a placed element -->
+    <string name="fill_smaller">Küçült</string>
+    <string name="fill_bigger">Büyüt</string>
+    <string name="fill_colour">Renk</string>
+
+    <!-- Form fields: the top bar while a field is filled in -->
+    <!-- Note: empties the field being filled in -->
+    <string name="forms_reset">Sıfırla</string>
+    <string name="forms_previous_field">Önceki alan</string>
+    <string name="forms_next_field">Sonraki alan</string>
+
+    <!-- ================================================================== -->
+    <!-- Messages: notices at the bottom of the screen, progress, errors -->
+    <!-- ================================================================== -->
+    <!-- Messages: opening documents -->
+    <string name="msg_engine_not_started">Artefact başlatılamadı.</string>
+    <string name="msg_file_moved">Bu dosya taşınmış veya silinmiş.</string>
+    <string name="msg_opened_own_copy">Artefact\'ın kopyası açıldı. Orijinali değiştirmek için dosyayı bulunduğu uygulamadan tekrar açın.</string>
+    <!-- "Open file" is the name of the button on Home that picks a file. -->
+    <string name="msg_file_access_lost">Artefact bu dosyayı artık açamıyor. Dosyayı bulunduğu uygulamadan ya da Dosya aç ile tekrar açın.</string>
+
+    <!-- Messages: undo and redo. %1$s is the name of the edit, as the engine gives it (for example "Add comment"). -->
+    <string name="msg_undone">%1$s geri alındı</string>
+    <string name="msg_redone">%1$s yinelendi</string>
+
+    <!-- Messages: viewer tools -->
+    <string name="msg_tool_blocked_security">Bu araç, belgenin güvenlik ayarları nedeniyle kullanılamıyor.</string>
+    <string name="msg_word_reading_only">Word belgeleri ve sunular şimdilik yalnızca okunmak için açılıyor. Düzenleme yakında geliyor.</string>
+    <string name="sheet_kind_word">Word</string>
+    <string name="sheet_kind_slides">Slaytlar</string>
+    <string name="office_present">Sun</string>
+    <string name="widget_todo_name">Yapılacaklar listesi</string>
+    <string name="widget_todo_description">En son listeniz; maddelerini doğrudan ana ekranda işaretleyin.</string>
+    <string name="widget_recent_name">Son kullanılanlar</string>
+    <string name="widget_recent_description">Son okuduğunuz belgeler; en yenisi bir dokunuş uzağınızda.</string>
+    <string name="info_kind">Tür</string>
+    <string name="info_size">Boyut</string>
+    <string name="info_pages">Sayfalar</string>
+    <string name="info_slides">Slaytlar</string>
+    <string name="info_page_size">Sayfa boyutu</string>
+    <string name="info_where">Konum</string>
+    <string name="info_title">Başlık</string>
+    <string name="info_author">Yazar</string>
+    <string name="info_subject">Konu</string>
+    <string name="info_keywords">Anahtar kelimeler</string>
+    <string name="info_creator">Oluşturan uygulama</string>
+    <string name="info_producer">Kaydeden uygulama</string>
+    <string name="info_protected">Şifre</string>
+    <string name="info_signed">İmzalı</string>
+    <string name="info_tagged">Erişilebilir (etiketli)</string>
+    <string name="info_fields">Form alanları</string>
+    <string name="info_attachments">Ekler</string>
+    <string name="info_yes">Evet</string>
+    <string name="info_no">Hayır</string>
+    <string name="widget_pick_list">Hangi liste?</string>
+    <string name="widget_pick_note">Hangi not?</string>
+    <string name="widget_pick_latest">Her zaman en yenisi</string>
+    <string name="widget_note_name">Günün düşüncesi / Notlar</string>
+    <string name="widget_note_description">En son notunuz kâğıt kart görünümünde; başlangıçta günün düşüncesiyle.</string>
+    <string name="office_slide_notes">Konuşmacı notları</string>
+    <string name="office_slide_n">Slayt %1$d</string>
+    <string name="office_slide_notes_none">Bu slaytta konuşmacı notu yok.</string>
+    <string name="office_save_as_format">%1$s olarak kaydet</string>
+    <string name="sheet_edited">düzenlendi</string>
+    <string name="sheet_of">%1$d/%2$d</string>
+    <string name="sheet_tap_to_type">Değer veya =formül yazmak için dokunun</string>
+    <string name="sheet_fill">Dolgu rengi</string>
+    <string name="sheet_fill_yellow">Sarı</string>
+    <string name="sheet_fill_green">Yeşil</string>
+    <string name="sheet_fill_blue">Mavi</string>
+    <string name="sheet_fill_pink">Pembe</string>
+    <string name="sheet_fill_none">Dolgu yok</string>
+    <string name="sheet_wrap">Metni kaydır</string>
+    <string name="sheet_percent">Yüzde</string>
+    <string name="sheet_comma">Binlik ayırıcı</string>
+    <string name="sheet_insert_row">Satır ekle</string>
+    <string name="sheet_insert_column">Sütun ekle</string>
+    <string name="sheet_clear">İçeriği temizle</string>
+    <string name="word_undo">Geri al</string>
+    <string name="word_edit">Belgeyi düzenle</string>
+    <string name="word_tap_to_type">Düzenlemek için bir paragrafa dokunun; tıpkı PDF\'te olduğu gibi. Bitti\'ye bastığınızda değişiklikler uygulanır.</string>
+    <string name="word_redo">Yinele</string>
+    <string name="word_bold">Kalın</string>
+    <string name="word_italic">İtalik</string>
+    <string name="word_bullets">Madde işaretleri</string>
+    <string name="word_numbering">Numaralandırma</string>
+    <string name="word_align_left">Sola hizala</string>
+    <string name="word_align_center">Ortala</string>
+    <string name="word_align_right">Sağa hizala</string>
+    <string name="word_heading">Başlık</string>
+    <string name="word_body_text">Gövde metni</string>
+    <string name="office_export_pdf">PDF olarak dışa aktar</string>
+    <string name="office_save_as">Farklı kaydet</string>
+    <string name="office_format">%1$s (.%2$s)</string>
+    <string name="office_slide_of">%1$d/%2$d</string>
+    <string name="format_pdf">PDF</string>
+    <string name="format_docx">Word belgesi</string>
+    <string name="format_odt">OpenDocument metni</string>
+    <string name="format_rtf">Zengin metin</string>
+    <string name="format_html">Web sayfası</string>
+    <string name="format_md">Markdown</string>
+    <string name="format_txt">Düz metin</string>
+    <string name="format_pptx">PowerPoint sunusu</string>
+    <string name="format_xlsx">Excel çalışma kitabı</string>
+    <string name="format_csv">Virgülle ayrılmış değerler</string>
+    <string name="format_other">Diğer</string>
+    <string name="files_kind_all">Tüm dosyalar</string>
+    <string name="files_kind_pdf">PDF\'ler</string>
+    <string name="files_kind_word">Word belgeleri</string>
+    <string name="files_kind_slides">Sunular</string>
+    <string name="files_kind_sheets">Elektronik tablolar</string>
+    <string name="files_kind_text">Metin dosyaları</string>
+    <string name="files_kind_images">Resimler</string>
+    <string name="photo_exposure">Pozlama</string>
+    <string name="photo_contrast">Kontrast</string>
+    <string name="photo_highlights">Açık tonlar</string>
+    <string name="photo_shadows">Gölgeler</string>
+    <string name="photo_vibrance">Canlılık</string>
+    <string name="photo_saturation">Doygunluk</string>
+    <string name="photo_straighten">Düzelt</string>
+    <string name="photo_crop">Kırp</string>
+    <string name="photo_whites">Beyazlar</string>
+    <string name="photo_blacks">Siyahlar</string>
+    <string name="photo_clarity">Netlik</string>
+    <string name="photo_sharpen">Keskinleştir</string>
+    <string name="photo_vignette">Vinyet</string>
+    <string name="photo_rotate">Döndür</string>
+    <string name="photo_edit">Resmi düzenle</string>
+    <string name="msg_ppt_text_only">Bu PowerPoint 97–2003 dosyası yalnızca slaytlarındaki metni gösteriyor. .pptx olarak kaydedildiğinde resimleri ve düzeniyle birlikte açılır.</string>
+    <string name="photo_original">Orijinal</string>
+    <string name="photo_reset">Sıfırla</string>
+    <string name="photo_adjust">Ayarla</string>
+    <string name="photo_blur">Bulanıklaştır</string>
+    <string name="photo_draw">Çiz</string>
+    <string name="photo_pen">Kalem</string>
+    <string name="photo_text">Metin</string>
+    <string name="photo_pixelate">Pikselleştir</string>
+    <string name="photo_erase">Sil</string>
+    <string name="photo_brush">Fırça</string>
+    <string name="photo_add_text">Metin ekle</string>
+    <string name="photo_text_hint">Buraya yazın</string>
+    <string name="photo_text_help">Üzerine yazmak için resme dokunun. Kelimeleri taşımak için sürükleyin, boyutlandırmak ve döndürmek için iki parmağınızı kullanın.</string>
+    <string name="photo_free">Serbest</string>
+    <string name="photo_shape_original">Orijinal</string>
+    <string name="photo_mirror">Ayna</string>
+    <string name="photo_font_sample">Aa</string>
+    <string name="photo_font_choose">Yazı tipi</string>
+    <string name="photo_font_add">Yazı tipi ekle…</string>
+    <string name="photo_font_unusable">Bu dosya, Artefact\'ın kullanabileceği bir yazı tipi değil</string>
+    <string name="photo_not_saved">Resim kaydedilemedi.</string>
+    <!-- Draw tool: lines drawn are turned into neat shapes. -->
+    <string name="msg_snap_to_shape_on">Şekle yaslama açık</string>
+
+    <!-- Messages: Find. %1$s is the text that was searched for. -->
+    <string name="msg_search_image_only">Bu dosyadaki kelimeler resim olduğu için henüz aranamıyor.</string>
+    <string name="msg_search_no_matches">“%1$s” için eşleşme yok</string>
+
+    <!-- Messages: share and print -->
+    <!-- Subject of the email when a document is shared. %1$s is the document's title. -->
+    <string name="msg_share_subject">%1$s gönderiliyor</string>
+    <string name="msg_print_disabled">Yazdırılamıyor: Yazar bu belgede yazdırmayı devre dışı bırakmış.</string>
+
+    <!-- Messages: saving. %1$s is a file name; %2$s is its size (for example "1.2 MB"). -->
+    <string name="msg_saved_copy">Bir kopya kaydedildi</string>
+    <string name="msg_saved_downloads">İndirilenler klasörüne %1$s olarak kaydedildi</string>
+    <string name="msg_saved_downloads_size">İndirilenler klasörüne %1$s olarak kaydedildi (%2$s)</string>
+
+    <!-- Messages: Read aloud -->
+    <string name="msg_read_aloud_encrypted">Şifreyle korunan belgelerde sesli okuma kullanılamaz.</string>
+    <string name="msg_read_aloud_resumed">Kaldığınız yerden okumaya devam ediliyor</string>
+    <!-- Button: read the document from the beginning again. -->
+    <string name="msg_read_aloud_start_over">Baştan başla</string>
+
+    <!-- Messages: bookmarks. %1$s is the bookmark's name (for example "Page 3"). -->
+    <string name="msg_bookmark_added">%1$s yer işareti eklendi</string>
+    <string name="msg_bookmark_removed">%1$s yer işareti kaldırıldı</string>
+    <string name="msg_bookmarks_cleared">Yer işaretleri temizlendi</string>
+
+    <!-- Messages: voice comments -->
+    <string name="msg_voice_no_storage">Kayıt için yeterli boş alan yok. Biraz yer açıp tekrar deneyin.</string>
+    <string name="msg_voice_no_mic">Sesli yorumlar için mikrofon erişimi gerekiyor.</string>
+
+    <!-- Messages: copying text -->
+    <!-- Label of a comment's text put on the clipboard (a noun). -->
+    <string name="msg_clip_comment">Yorum</string>
+    <!-- Label of text selected in a PDF and put on the clipboard. -->
+    <string name="msg_clip_pdf_text">PDF metni</string>
+    <string name="msg_copied">Kopyalandı</string>
+    <string name="msg_copy_not_allowed">Bu belge metninin kopyalanmasına izin vermiyor.</string>
+
+    <!-- Messages: Recognize text (OCR) -->
+    <string name="msg_busy_preparing_ocr">Metin tanıma hazırlanıyor…</string>
+    <string name="msg_ocr_not_installed">Bu sürümde metin tanıma yüklü değil.</string>
+    <string name="msg_busy_recognizing">Metin tanınıyor…</string>
+    <string name="msg_ocr_done">Metin tanındı (İngilizce). Artık seçilebilir, kopyalanabilir, aranabilir ve vurgulanabilir.</string>
+    <string name="msg_ocr_nothing">Tanınması gereken sayfa yoktu</string>
+
+    <!-- Messages: Fill & Sign -->
+    <string name="msg_place_signature">İmzanızı yerleştirmek istediğiniz yere dokunun</string>
+    <string name="msg_place_initials">Parafınızı yerleştirmek istediğiniz yere dokunun</string>
+    <string name="msg_image_unreadable">Bu görüntü okunamadı.</string>
+
+    <!-- Messages: digital IDs and signing -->
+    <string name="msg_sign_read_only">Bu belge değiştirilemez, bu yüzden imzalanamaz.</string>
+    <!-- %1$s is the reason, a sentence. -->
+    <string name="msg_id_cannot_sign">Bu dijital kimlik belge imzalayamaz. %1$s</string>
+    <!-- %1$s is the name of the person the digital ID belongs to. -->
+    <string name="msg_id_added">%1$s adlı kişinin dijital kimliği eklendi</string>
+    <!-- %1$s is the reason the file was refused. -->
+    <string name="msg_id_unusable">Artefact bu dosyayı dijital kimlik olarak kullanamıyor: %1$s</string>
+    <string name="msg_busy_creating_id">Dijital kimliğiniz oluşturuluyor…</string>
+    <string name="msg_id_created">Dijital kimlik oluşturuldu</string>
+    <string name="msg_busy_signing">İmzalanıyor…</string>
+    <string name="msg_signed_saved">İmzalandı ve kaydedildi</string>
+    <!-- %1$s is the file name. "Save a copy" is the name of the button shown with this message. -->
+    <string name="msg_signed_not_saved">İmzalandı, ancak %1$s bulunduğu yerde değiştirilemiyor. İmzalı dosyayı korumak için bir kopya kaydedin.</string>
+
+    <!-- Messages: a document's signatures, on opening it. %1$s is the signer's name. -->
+    <string name="msg_sig_invalid">Bu belgenin imzası geçersiz.</string>
+    <string name="msg_sig_some_invalid">Bu belgedeki en az bir imza geçersiz.</string>
+    <string name="msg_sig_valid">%1$s tarafından imzalandı. İmza geçerli.</string>
+    <string name="msg_sig_valid_unknown">Bilinmeyen biri tarafından imzalandı. İmza geçerli.</string>
+    <!-- Shown only when the document has two or more signatures. -->
+    <plurals name="msg_sig_all_valid">
+        <item quantity="one">%1$d imza geçerli.</item>
+        <item quantity="other">%1$d imzanın tümü geçerli.</item>
+    </plurals>
+    <string name="msg_sig_unverified">%1$s tarafından imzalandı. Belge o zamandan beri değişmedi, ancak imzalayan doğrulanmadı.</string>
+    <string name="msg_sig_unverified_unknown">Bilinmeyen biri tarafından imzalandı. Belge o zamandan beri değişmedi, ancak imzalayan doğrulanmadı.</string>
+    <string name="msg_sig_some_unverified">İmzalı. İmzalayanların bazıları doğrulanmadı.</string>
+    <!-- Button that opens the signatures' details (a noun). -->
+    <string name="msg_sig_details">Ayrıntılar</string>
+    <string name="msg_signer_trusted">%1$s bu cihazda güvenilir olarak kabul ediliyor</string>
+    <string name="msg_signer_trusted_unknown">Bu imzalayan bu cihazda güvenilir olarak kabul ediliyor</string>
+
+    <!-- Messages: Edit PDF, adding a picture -->
+    <string name="msg_picture_unreadable">Resim okunamadı.</string>
+    <string name="msg_gif_not_supported">GIF görüntüleri eklenemez.</string>
+
+    <!-- Messages: forms -->
+    <string name="msg_form_cleared">Form temizlendi</string>
+    <string name="msg_button_submit">Bu düğme formu çevrimiçi gönderir; Artefact bunu yapmaz.</string>
+    <!-- Words remembered from form fields, offered while typing. -->
+    <string name="msg_suggestions_cleared">Öneriler temizlendi</string>
+
+    <!-- Messages: picked files. %1$s is a file name. -->
+    <string name="msg_that_file_unreadable">Bu dosya okunamadı.</string>
+    <string name="msg_named_file_unreadable">%1$s okunamadı.</string>
+    <string name="msg_files_unreadable">Dosyalar okunamadı.</string>
+
+    <!-- Messages: tool jobs (progress texts and results) -->
+    <string name="msg_busy_compressing">Sıkıştırılıyor…</string>
+    <string name="msg_compress_no_gain">Bu dosya zaten olabileceği kadar küçük.</string>
+    <string name="msg_busy_combining">Birleştiriliyor…</string>
+    <string name="msg_busy_setting_password">Şifre belirleniyor…</string>
+    <string name="msg_busy_removing_password">Şifre kaldırılıyor…</string>
+    <string name="msg_unlock_failed">Bu dosyanın koruması kaldırılamıyor</string>
+    <string name="msg_crop_all">Tüm sayfalar kırpıldı.</string>
+    <string name="msg_crop_page">Sayfa kırpıldı.</string>
+    <!-- %1$s is a file format, for example DOCX. -->
+    <string name="msg_busy_exporting_to">%1$s biçiminde dışa aktarılıyor…</string>
+    <string name="msg_busy_exporting_images">Görüntüler dışa aktarılıyor…</string>
+    <!-- %1$d is the page being exported, %2$d how many pages there are. -->
+    <string name="msg_busy_exporting_page">Sayfa %1$d/%2$d dışa aktarılıyor…</string>
+    <!-- Pictures/Artefact is a folder on the phone: keep it as it is. -->
+    <plurals name="msg_images_saved">
+        <item quantity="one">%1$d görüntü Pictures/Artefact klasörüne kaydedildi</item>
+        <item quantity="other">%1$d görüntü Pictures/Artefact klasörüne kaydedildi</item>
+    </plurals>
+    <string name="msg_busy_creating_pdf">PDF oluşturuluyor…</string>
+    <!-- Create PDF takes at most this many files at once. -->
+    <plurals name="msg_create_first_files">
+        <item quantity="one">Yalnızca ilk %1$d dosya kullanıldı.</item>
+        <item quantity="other">Yalnızca ilk %1$d dosya kullanıldı.</item>
+    </plurals>
+    <string name="msg_busy_extracting">Ayıklanıyor…</string>
+
+    <!-- Messages: Scan. %1$d is the page being cleaned up, %2$d how many pages there are. -->
+    <string name="msg_busy_saving_scan">Tarama kaydediliyor…</string>
+    <string name="msg_busy_cleaning_page">Sayfa %1$d/%2$d temizleniyor…</string>
+
+    <!-- Messages: Home and files. %1$s is a file name. -->
+    <string name="msg_rename_exists">%1$s adında bir dosya zaten var.</string>
+    <string name="msg_rename_failed">Dosya yeniden adlandırılamadı.</string>
+    <string name="msg_rename_not_here">Bu dosya burada yeniden adlandırılamaz.</string>
+    <string name="msg_duplicated">İndirilenler klasörüne %1$s olarak çoğaltıldı</string>
+    <string name="msg_delete_failed">Dosya silinemedi.</string>
+    <string name="msg_file_deleted">%1$s silindi</string>
+
+    <!-- ================================================================== -->
+    <!-- Files, notifications and errors from the system -->
+    <!-- ================================================================== -->
+    <!-- Files: engine and file failures shown to the reader -->
+    <string name="files_error_needs_password">Bu belge şifreyle korunuyor.</string>
+    <string name="files_error_generic">Bir şeyler ters gitti.</string>
+    <!-- Translator note: a file handed to the app has no location on the phone -->
+    <string name="files_error_no_path">Dosyanın yolu yok.</string>
+    <string name="files_error_write">Dosya yazılamadı.</string>
+    <string name="files_error_share">Dosya paylaşılamadı.</string>
+    <string name="files_error_share_no_space">Paylaşmak için yeterli boş alan yok. Biraz yer açıp tekrar deneyin.</string>
+    <!-- Translator note: Downloads is the phone's Downloads folder -->
+    <string name="files_error_save_downloads">Dosya İndirilenler klasörüne kaydedilemedi.</string>
+    <string name="files_error_save_image">Görüntü kaydedilemedi.</string>
+
+    <!-- Files: where a document is, as the file details show it -->
+    <!-- Translator note: the phone's own storage; a folder path may follow it, as in "Internal storage/Documents" -->
+    <string name="files_location_internal_storage">Dahili depolama</string>
+    <!-- Translator note: shown when the folder of a file on the phone isn't known -->
+    <string name="files_location_this_device">Bu cihaz</string>
+    <!-- Translator note: the phone's Downloads folder -->
+    <string name="files_location_downloads">İndirilenler</string>
+    <!-- Translator note: Android's photos, videos and audio collection, which provided the file -->
+    <string name="files_location_media">Medya</string>
+    <!-- Translator note: the file came from another app that didn't give its name -->
+    <string name="files_location_another_app">Başka bir uygulama</string>
+
+    <!-- Files: names the app gives -->
+    <!-- Translator note: a chosen folder's name when its storage provider gives none -->
+    <string name="files_folder_unnamed">Klasör</string>
+    <!-- Translator note: the name of a bookmark the reader adds to a page. %1$d is the page number -->
+    <string name="files_bookmark_page">Sayfa %1$d</string>
+
+    <!-- Main: messages when Android can't do what was asked -->
+    <string name="main_error_no_app">Bu telefonda bunu yapabilecek bir uygulama yok.</string>
+    <string name="main_error_not_allowed">Android buna izin vermedi.</string>
+    <string name="main_error_print_not_allowed">Bu belgenin yazdırılmasına izin verilmiyor.</string>
+
+    <!-- Service: the Read aloud notification -->
+    <!-- Translator note: the notification's text while the document is being read out -->
+    <string name="service_notification_reading">Sesli okunuyor</string>
+    <!-- Translator note: the notification's text while reading is paused -->
+    <string name="service_notification_paused">Duraklatıldı</string>
+    <!-- Translator note: notification button that jumps back 15 seconds in the reading -->
+    <string name="service_action_back">15 saniye geri</string>
+    <!-- Translator note: notification button that jumps forward 15 seconds in the reading -->
+    <string name="service_action_forward">15 saniye ileri</string>
+    <!-- Translator note: notification button that stops reading aloud -->
+    <string name="service_action_stop">Durdur</string>
+
+    <!-- Artefact's own screens (the desk, files, tools, settings) -->
+    <string name="desk_page_of">Sayfa %1$d/%2$d</string>
+    <string name="desk_photos_to_pdf">Fotoğraflardan PDF\'e</string>
+    <string name="dock_create">Oluştur</string>
+    <string name="files_today">Bugün</string>
+    <string name="files_this_week">Bu hafta</string>
+    <string name="files_earlier">Daha önce</string>
+    <string name="files_places">Diğer konumlar</string>
+    <string name="files_starred_empty_title">Henüz yıldızlı bir şey yok</string>
+    <string name="files_starred_empty_body">Bir dosyayı menüsünden yıldızlayın, sizi burada bekler.</string>
+    <plurals name="files_count">
+        <item quantity="one">%1$d dosya</item>
+        <item quantity="other">%1$d dosya</item>
+    </plurals>
+    <string name="tools_subtitle">Bir PDF\'le yapabileceğiniz her şey, tek yerde.</string>
+    <string name="tools_featured">Buradan başlayın</string>
+    <string name="settings_look">Görünüm ve deneyim</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Otomatik</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+    <string name="settings_glass">Cam</string>
+    <string name="settings_glass_clear">Şeffaf</string>
+    <string name="settings_glass_frosted">Buzlu</string>
+    <string name="settings_glass_crystal">Kristal</string>
+    <string name="settings_glass_lite">Hafif</string>
+    <string name="settings_motion">Düğme hareketi</string>
+    <string name="settings_motion_calm">Sakin</string>
+    <string name="settings_motion_normal">Normal</string>
+    <string name="settings_motion_bouncy">Zıplayan</string>
+    <string name="settings_motion_jelly">Jöle</string>
+    <string name="settings_custom">Özel</string>
+    <string name="settings_general">Genel</string>
+    <string name="settings_wallpaper">Duvar kâğıdı</string>
+    <string name="settings_wallpaper_liquid">Sıvı</string>
+    <string name="settings_wallpaper_aurora">Kutup ışıkları</string>
+    <string name="settings_wallpaper_custom">Galeri</string>
+    <string name="settings_wallpaper_failed">Bu resim kullanılamadı</string>
+    <string name="settings_personalization">Kişiselleştirme</string>
+    <string name="gm_fine_tune">İnce ayar</string>
+    <string name="settings_glass_motion">Sıvı cam ve hareket</string>
+    <string name="gm_preview_body">Bu düğmeler aşağıda belirlediğiniz şekilde hareket eder. Basılı tutun.</string>
+    <string name="gm_press_me">Bana bas</string>
+    <string name="gm_chip">Etiket</string>
+    <string name="gm_glass_look">Cam</string>
+    <string name="gm_blur">Buzlanma</string>
+    <string name="gm_lens_height">Mercek derinliği</string>
+    <string name="gm_lens_amount">Mercek gücü</string>
+    <string name="gm_tint">Renk tonu</string>
+    <string name="gm_saturation">Renk</string>
+    <string name="gm_brightness">Parlaklık</string>
+    <string name="gm_highlight">Kenar ışığı</string>
+    <string name="gm_depth">Derinlik</string>
+    <string name="gm_chromatic">Prizma kenarı</string>
+    <string name="gm_adaptive">Uyarlanabilir parlaklık</string>
+    <string name="gm_adaptive_body">Cam, arkasındakine uyacak şekilde açılır veya koyulaşır. Bu açıkken yukarıdaki hazır ayarlar devre dışı kalır</string>
+    <string name="gm_spring">Cam yayı</string>
+    <string name="gm_spring_body">Camın nasıl genişlediği, yaylandığı ve yerine oturduğu. Duraklatmak için grafiğe dokunun.</string>
+    <string name="gm_spring_stats">Sönümleme %1$s · sertlik %2$s · %3$s sn\'de durulur</string>
+    <string name="gm_bounce">Sekme</string>
+    <string name="gm_speed">Hız</string>
+    <string name="gm_press">Basma</string>
+    <string name="gm_wobble">Sallanma</string>
+    <string name="gm_stretch">Esneme</string>
+    <string name="gm_bloom">Parlama</string>
+    <string name="gm_transitions">Ekran geçişleri</string>
+    <string name="gm_curve_body">Ekranların, panellerin ve solmaların izleyeceği eğriyi çizmek için iki tutamacı sürükleyin. Duraklatmak için grafiğe dokunun.</string>
+    <string name="gm_duration">Süre</string>
+    <string name="gm_curve_drawer">Çekmece</string>
+    <string name="gm_curve_standard">Standart</string>
+    <string name="gm_curve_emphasized">Vurgulu</string>
+    <string name="gm_curve_ease">Yumuşak giriş-çıkış</string>
+    <string name="gm_curve_linear">Doğrusal</string>
+    <string name="gm_reset">Varsayılanlara sıfırla</string>
+    <string name="settings_haptics">Dokunsal geri bildirim</string>
+    <string name="settings_reading">Okuma</string>
+    <string name="settings_forms">Formlar</string>
+    <string name="settings_about">Hakkında</string>
+    <string name="settings_credits_title">Dostlarla yapıldı</string>
+    <string name="settings_credits_body">Artefact açık kaynak üzerine kuruludur: storytold\'un PdfCraft, WordCraft, DeckCraft, GridCraft ve LightCraft motorları, ArtCraft Ekibi\'nin PdfCraft for Android uygulaması ve Kyant0\'ın sıvı camı.</string>
+    <string name="licences_row">Açık kaynakla yapıldı</string>
+    <string name="licences_intro">Artefact bu açık kaynak çalışmalar üzerine kuruludur. Lisansını görmek için birine dokunun; ok, kaynağını açar.</string>
+    <string name="licences_engines">Belge motorları</string>
+    <string name="licences_interface">Arayüz</string>
+    <string name="licences_type">Yazı tipleri</string>
+    <string name="licences_art">Simgeler ve çizimler</string>
+    <string name="licences_data">Veriler</string>
+    <string name="licences_platform">Platform</string>
+    <string name="licences_source">%1$s kaynak kodu</string>
+    <string name="licences_text_at_source">Lisansın tam metni kaynak koduyla birlikte bulunur.</string>
+    <string name="licences_role_pdf">PDF\'leri okur, çizer, düzenler, imzalar ve kaydeder</string>
+    <string name="licences_role_word">Word belgeleri, Markdown ve metin</string>
+    <string name="licences_role_slides">Sunular ve slayt gösterisi</string>
+    <string name="licences_role_sheets">Elektronik tablolar ve formülleri</string>
+    <string name="licences_role_photos">Resimlerinizi işler ve düzenler</string>
+    <string name="licences_role_ocr">Taramalardaki metni tanır</string>
+    <string name="licences_role_app">Artefact\'ın doğduğu Android uygulaması</string>
+    <string name="licences_role_glass">Sıvı cam</string>
+    <string name="licences_role_tracker">Cam kaydırıcıların sıkışıp esnemesi</string>
+    <string name="licences_role_toolkit">Arayüz araç takımı</string>
+    <string name="licences_role_bridge">Uygulamayı motorlarına bağlar</string>
+    <string name="licences_role_ui_font">Arayüz yazı tipi</string>
+    <string name="licences_role_titles">Masadaki başlıklar</string>
+    <string name="licences_role_lists">Liste başlıkları</string>
+    <string name="licences_role_signatures">Yazılı imzalar</string>
+    <string name="licences_role_doc_fonts">Telefonda olmayan yazı tipleriyle hazırlanmış belgeler</string>
+    <string name="licences_role_slide_font">Slaytların son çare yazı tipi</string>
+    <string name="licences_role_icons">Simgeler</string>
+    <string name="licences_role_mascots">Maskotlar</string>
+    <string name="licences_role_pdf_fonts">Kendi yazı tiplerini içermeyen PDF\'ler için yazı tipleri</string>
+    <string name="licences_role_cmaps">PDF\'lerdeki Çince, Japonca ve Korece metinler</string>
+    <string name="licences_role_rust">Motorların dili ve kitaplıkları</string>
+
+    <!-- The desk (home): chips, titles, cards -->
+    <string name="desk_filter_all">Tümü</string>
+    <string name="desk_filter_notes">Notlar</string>
+    <string name="desk_filter_todo">Yapılacaklar</string>
+    <string name="desk_filter_pdfs">PDF\'ler</string>
+    <string name="desk_filter_images">Görüntüler</string>
+    <string name="desk_filter_audio">Ses</string>
+    <string name="desk_title_all">Artefact\'larınız</string>
+    <string name="desk_title_notes">Notlarınız</string>
+    <string name="desk_title_todo">Yapılacaklar Listeleri</string>
+    <string name="desk_title_pdfs">PDF\'leriniz</string>
+    <string name="desk_title_images">Görüntüleriniz</string>
+    <string name="desk_title_audio">Sesli Notlar</string>
+    <string name="desk_title_folders">Klasörleriniz</string>
+    <!-- One word, set large in a serif on a card: keep it short -->
+    <string name="desk_word_files">Dosyalar</string>
+    <string name="desk_word_pdf">Pdf</string>
+    <string name="desk_recent">Son kullanılanlar</string>
+    <string name="desk_chip_pdfs">PDF\'ler</string>
+
+    <!-- Empty desk pages -->
+    <string name="empty_notes_title">Tertemiz bir masa</string>
+    <string name="empty_notes_body">Bir düşünce, bir plan, aklınıza ne gelirse not alın.</string>
+    <string name="empty_lists_title">Henüz liste yok</string>
+    <string name="empty_lists_body">Alışveriş, bavul hazırlığı, bugünün işleri: Hepsini doğrudan kartın üzerinde işaretleyin.</string>
+    <string name="empty_pdfs_title">Henüz PDF yok</string>
+    <string name="empty_pdfs_body">Bir PDF açın, kamerayla bir sayfa tarayın ya da fotoğrafları PDF\'e dönüştürün.</string>
+    <string name="empty_images_title">Henüz resim yok</string>
+    <string name="empty_images_body">Bir nota fotoğraf ekleyin, burada toplansınlar.</string>
+    <string name="empty_audio_title">Bir şey söyleyin</string>
+    <string name="empty_audio_body">Mikrofona dokunun ve konuşun. Sesli notlarınız bu telefonda kalır.</string>
+    <string name="empty_folders_title">Henüz klasör yok</string>
+    <string name="empty_folders_body">Birbiriyle ilgili notları ve belgeleri bir klasörde bir arada tutun.</string>
+
+    <!-- Making things (the + capsule) -->
+    <string name="create_note">Yeni not</string>
+    <string name="create_list">Yapılacaklar listesi</string>
+    <string name="create_photo_note">Fotoğraflı not</string>
+    <string name="create_voice">Sesli not kaydet</string>
+    <string name="voice_saved">Sesli not kaydedildi</string>
+    <string name="voice_import">Ses içe aktar</string>
+    <string name="mindmap_title">Zihin haritası</string>
+    <string name="mindmap_empty">Notu bir taslak olarak yazın: her satıra bir fikir, ait olduğu fikrin altına girintili olarak. Burada bir harita olarak çizilir.</string>
+    <string name="mindmap_save_image">Görüntü olarak kaydet</string>
+    <string name="mindmap_save_pdf">PDF olarak kaydet</string>
+    <string name="mindmap_save_opml">OPML olarak dışa aktar</string>
+    <string name="mindmap_root_hint">Ana fikir</string>
+    <string name="mindmap_node_hint">Yeni fikir</string>
+    <string name="mindmap_child">Alt fikir</string>
+    <string name="mindmap_sibling">Kardeş fikir</string>
+    <string name="mindmap_edit">Düzenle</string>
+    <string name="mindmap_colour">Renk</string>
+    <string name="mindmap_branch_colour">Dal rengi</string>
+    <string name="mindmap_fold">Daralt</string>
+    <string name="mindmap_unfold">Genişlet</string>
+    <string name="mindmap_add_idea">Fikir ekle</string>
+    <string name="mindmap_fit">Ekrana sığdır</string>
+    <string name="mindmap_one_side">Dallar sağda</string>
+    <string name="mindmap_both_sides">Dallar iki yanda</string>
+    <string name="mindmap_make">Zihin haritasına dönüştür</string>
+    <string name="mindmap_hint">Seçmek için bir fikre dokunun, yazmak için tekrar dokunun. Taşımak için sürükleyin ya da başka bir fikrin üzerine bırakın.</string>
+    <string name="create_mindmap">Zihin haritası</string>
+    <string name="voice_imported">Ses masanıza eklendi</string>
+    <string name="voice_export">İndirilenler\'e kaydet</string>
+    <string name="voice_export_name">Sesli not</string>
+    <string name="voice_too_short">Saklamak için çok kısa. Biraz daha uzun basılı tutun.</string>
+
+    <!-- Notes -->
+    <string name="notes_untitled_note">Adsız not</string>
+    <string name="notes_untitled_list">Yapılacaklar</string>
+    <string name="notes_list_empty">Henüz içinde bir şey yok</string>
+    <plurals name="notes_more_items">
+        <item quantity="one">%1$d tane daha</item>
+        <item quantity="other">%1$d tane daha</item>
+    </plurals>
+    <string name="notes_pin">En üste sabitle</string>
+    <string name="notes_unpin">Sabitlemeyi kaldır</string>
+    <string name="notes_open">Aç</string>
+    <string name="notes_rename">Yeniden adlandır</string>
+    <string name="voice_note">Sesli not</string>
+    <string name="voice_name_title">Bu sesli notu adlandırın</string>
+    <string name="voice_name_hint">Ad</string>
+    <string name="voice_name_it">Adlandır</string>
+    <string name="notes_title_hint">Başlık</string>
+    <string name="notes_list_title_hint">Liste adı</string>
+    <string name="notes_body_hint">Devam etmek için buraya dokunun…</string>
+    <string name="notes_add_item">Madde ekle</string>
+    <string name="notes_clear_done">İşaretli maddeleri temizle</string>
+    <string name="notes_bold">Kalın</string>
+    <string name="notes_heading">Başlık</string>
+    <string name="notes_take_photo">Fotoğraf çek</string>
+    <string name="notes_add_photo">Fotoğraf ekle</string>
+    <string name="notes_remove_picture">Resmi kaldır</string>
+
+    <!-- What a fresh desk starts with -->
+    <string name="seed_list_title">Başlangıç</string>
+    <string name="seed_list_1">Bir tema seçin</string>
+    <string name="seed_list_2">Araç çubuğunuzu özelleştirin</string>
+    <string name="seed_list_3">Hızlı Önizleme\'yi deneyin</string>
+    <string name="seed_note_title">Günün düşüncesi</string>
+    <string name="seed_note_body">Her gün yeni bir başlangıçtır. Onu **umut ve cesaretle** karşılayın ve her anın sizi büyümeye, eskisinden daha **parlak** ışıldamaya teşvik etmesine izin verin.</string>
+
+    <!-- The welcome pages -->
+    <string name="welcome_skip">Atla</string>
+    <string name="welcome_next">Devam</string>
+    <string name="welcome_start">Başlayın</string>
+    <string name="welcome_hello_eyebrow">Hoş geldiniz</string>
+    <string name="welcome_hello_title">Merhaba,</string>
+    <string name="welcome_card_highlights">Öne çıkanlar</string>
+    <string name="welcome_card_overview">Günlük özet</string>
+    <string name="welcome_note_body">Her gün yeni bir başlangıçtır. Onu umut ve cesaretle karşılayın.</string>
+    <string name="welcome_desk_eyebrow">Tek masa</string>
+    <string name="welcome_desk_title">Oluşturduğunuz her şey,</string>
+    <string name="welcome_desk_accent">bir arada.</string>
+    <string name="welcome_desk_body">PDF\'ler, notlar, yapılacaklar listeleri, fotoğraflar ve sesli notlar, her biri kendi kartında, yan yana durur.</string>
+    <string name="welcome_tools_eyebrow">Gerçek PDF araçları</string>
+    <string name="welcome_tools_title">Okuyun, imzalayın ve</string>
+    <string name="welcome_tools_accent">doldurun.</string>
+    <string name="welcome_tools_body">Vurgulayın, yorum ekleyin, imzalayın, metni düzenleyin, form doldurun, kâğıt tarayıp metin tanıma uygulayın; hepsi telefonunuzda.</string>
+    <string name="welcome_promise_eyebrow">Sözümüz</string>
+    <string name="welcome_promise_title">Sizin,</string>
+    <string name="welcome_promise_accent">yalnızca sizin.</string>
+    <string name="welcome_promise_body">Artefact ücretsiz ve açık kaynaklıdır, herkes için.</string>
+    <string name="welcome_promise_1">Asla reklam yok</string>
+    <string name="welcome_promise_2">Hesap açmak yok</string>
+    <string name="welcome_promise_3">Dosyalarınız telefonunuzdan asla çıkmaz</string>
+    <string name="settings_show_welcome">Karşılama ekranını tekrar göster</string>
+
+    <!-- Quick Preview: a file another app opens, shown in a floating card over that app -->
+    <string name="preview_title">Hızlı Önizleme</string>
+    <string name="preview_close">Kapat</string>
+    <string name="preview_expand">Artefact\'ta aç</string>
+    <string name="preview_open_in_app">Artefact\'ta aç</string>
+    <string name="preview_open">Aç</string>
+    <string name="preview_edit">Düzenle</string>
+    <string name="preview_edit_picture">Resmi düzenle</string>
+    <string name="preview_save_downloads">İndirilenler\'e kaydet</string>
+    <string name="preview_saved_downloads">İndirilenler\'e kaydedildi</string>
+    <string name="preview_locked_body">Bu PDF kilitli. İçine bakmak için şifresini yazın.</string>
+    <string name="preview_unlock">Kilidi aç</string>
+    <string name="preview_failed_title">Bu dosya açılmıyor</string>
+    <plurals name="preview_pages">
+        <item quantity="one">%1$d sayfa</item>
+        <item quantity="other">%1$d sayfa</item>
+    </plurals>
+    <string name="settings_quick_preview">Hızlı Önizleme</string>
+    <string name="settings_quick_preview_body">Diğer uygulamaların açtığı dosyalar önce onların üzerinde yüzen bir kartta görünür</string>
+    <string name="thought_title">Günün düşüncesi</string>
+    <string-array name="thought_quotes">
+        <item>Anı kucaklayın, ruhunuz kanatlansın.</item>
+        <item>Küçük adımlar da bir yere götürür.</item>
+        <item>Olduğunuz yerden başlayın.</item>
+        <item>Bugün kendinize nazik davranın.</item>
+        <item>Merak, bir tür cesarettir.</item>
+        <item>Ertelediğiniz bir işi yapın.</item>
+        <item>Fikirler sessizlikte büyür.</item>
+        <item>Fikrinizi değiştirmekte serbestsiniz.</item>
+        <item>İyilik bedavadır ve uzaklara gider.</item>
+        <item>Taşıyamadığınız yükü bırakın.</item>
+        <item>Bugün boş bir sayfa.</item>
+        <item>Odaklanmak, özgürlüğün bir biçimidir.</item>
+        <item>Neşeye yer açın.</item>
+        <item>Sizin hızınız, doğru hızdır.</item>
+        <item>Hatalar, denediğinizin kanıtıdır.</item>
+        <item>Konuştuğunuzdan çok dinleyin.</item>
+        <item>Şükür, yetecek kadarı bolluğa çevirir.</item>
+        <item>Aklınızdan uçup gitmeden yazın.</item>
+        <item>Cesaret, korkuyu hissedip yine de yürümektir.</item>
+        <item>Biraz sabır olmadan hiçbir şey büyümez.</item>
+        <item>Mükemmel yerine ilerlemeyi seçin.</item>
+        <item>En güzel manzara, tırmanıştan sonra gelir.</item>
+        <item>Bir an için ekrandan başınızı kaldırın.</item>
+        <item>Zor günlerin üstesinden daha önce de geldiniz.</item>
+        <item>Bildiklerinizi paylaşın.</item>
+        <item>Vaktinizi kalıcı olana ayırın.</item>
+        <item>Hazır hissetmeden başlayın.</item>
+        <item>Bugün sade olsun.</item>
+        <item>Odadaki sükûnet siz olun.</item>
+        <item>Ne kadar küçük olursa olsun, bir şey yaratın.</item>
+    </string-array>
+    <string-array name="thought_reflections">
+        <item>Her gün yeni bir başlangıçtır; onu **umut ve cesaretle** karşılayın. Her an sizi büyümeye, eskisinden daha **parlak** ışıldamaya teşvik etsin.</item>
+        <item>Bugün merdivenin tamamına ihtiyacınız yok. **Küçük bir adım** atın, sonra bir tane daha; **ilerlemenin** birikip büyüdüğüne güvenin.</item>
+        <item>Kusursuz koşullar nadiren gelir. Elinizdekiyle, **hemen şimdi** başlayın; gerisi **yolunu bulup** size gelsin.</item>
+        <item>Dinlenmek işi bitirmenin ödülü değil, işin bir parçasıdır. **Yavaşça nefes alın**, biraz su için ve bugünün **yeterli** olmasına izin verin.</item>
+        <item>Sormaktan çekindiğiniz soruyu sorun. **Merak**, kesinliğin hiçbir zaman açamayacağı kadar çok kapı açar.</item>
+        <item>O küçük iş, elinizde olduğundan çok aklınızda ağırlık yapıyor. Bitirin ve ardından gelen **hafifliği hissedin**.</item>
+        <item>Birkaç dakikalığına gürültüden uzaklaşın. **En iyi fikirleriniz** çoğu zaman peşlerinden koşmayı bıraktığınızda gelir.</item>
+        <item>Büyümek, eski planlara **sığmamak** demektir. **Özür dilemeden** yeniden seçin ve yürümeye devam edin.</item>
+        <item>Bugün söyleyeceğiniz güzel bir söz, birinin **haftasının en güzel anı** olabilir. Esirgemeyin; **size geri döndüğünü** göreceksiniz.</item>
+        <item>Her endişe gününüzde yer almayı hak etmez. Size ait olmayanı bırakın, **önemli olana** **sıkıca tutunun**.</item>
+        <item>Dün yazıldı, yarın henüz yazılmadı. Bu sayfayı, tek bir satır bile olsa, **gurur duyacağınız bir şeyle** doldurun.</item>
+        <item>**Tek bir şey** seçin ve bütün dikkatinizi ona verin. Dünya bekler, siz de **daha iyisini yaparsınız**.</item>
+        <item>Neşe bir sebep ya da vesile beklemez. **Küçük güzellikleri** fark edin (sıcak bir ışık, bir kahkaha, güzel bir şarkı) ve bir an **onlarla kalın**.</item>
+        <item>Kıyaslamak, kendi yolunuzun keyfini çalar. **Sürdürebileceğiniz hızda** devam edin, **varacaksınız**.</item>
+        <item>Her tökezleyiş, düz bir yolun öğretemeyeceği bir şey öğretir. **Öğrenin**, teşekkür edin ve **yeniden deneyin**.</item>
+        <item>Anlamak **dikkatle** başlar. Sorun, bekleyin ve cevabı gerçekten duyun.</item>
+        <item>Şu anda **minnettar olduğunuz** üç şeyi sayın. Sonrasında günün nasıl **farklı** hissettirdiğine dikkat edin.</item>
+        <item>Kâğıda dökülen düşünce, **geri dönebileceğiniz** bir düşüncedir. Şimdi yakalayın, **sonra şekillendirin**.</item>
+        <item>Korku bir dur işareti değil, yalnızca **bunun önemli olduğunun işaretidir**. Bir sonraki adımı **onu yanınıza alarak** atın.</item>
+        <item>Tohumlar acele etmez, sizin de etmeniz gerekmez. Değer verdiğiniz şeylere **özen göstermeye devam edin** ve **mevsime güvenin**.</item>
+        <item>Bitmiş ama kusurlu olan, kusursuz ama bitmemiş olandan iyidir. **Taslağı yayımlayın**, sonra geliştirin.</item>
+        <item>Zorlu dönem, önünüzdekiler için **güç kazandırıyor**. Gözünüzü **ufuktan** ayırmayın.</item>
+        <item>Oda, pencere, gökyüzü: **hepsi hâlâ orada**. Gözlerinize ve zihninize **kısa ama gerçek bir mola** verin.</item>
+        <item>Atlattığınız günleri hatırlayın. Bugünkü endişenin söylediğinden **daha güçlüsünüz** ve **yarın** yeni bir fırsat.</item>
+        <item>Sizin deneyiminiz, bir başkası için **kestirme yoldur**. Öğretin, anlatın ya da sadece **yüksek sesle söyleyin**; size de iyi gelir.</item>
+        <item>Dikkat, sahip olduğunuz **en değerli şeydir**. Onu gelecek yıl da önemli olacak **insanlara ve işlere** verin.</item>
+        <item>Hazır olma hissi genellikle eylemden önce değil, **eylemin ardından gelen bir histir**. **Başlayın**, özgüven arkanızdan yetişsin.</item>
+        <item>Her şeyin en iyi hâle getirilmesi gerekmez. **Birkaç şeyi iyi yapın**, etraflarında boşluk bırakın ve buna **güzel bir gün** deyin.</item>
+        <item>Her dalgayı kontrol edemezsiniz, ama onu **nasıl karşılayacağınızı seçebilirsiniz**. Sakin bir nefes **bulaşıcıdır**.</item>
+        <item>Bir cümle, bir eskiz, düzenli bir raf. **Bir şey yaratmak**, az da olsa **çevrenizdeki dünyayı değiştirebileceğinizi** hatırlatır.</item>
+    </string-array>
+    <string name="files_kind_mindmaps">Zihin haritaları</string>
+    <string name="msg_not_opml">Bu dosya bir zihin haritası taslağı (OPML) değil.</string>
+    <plurals name="preview_ideas">
+        <item quantity="one">%d fikir</item>
+        <item quantity="other">%d fikir</item>
+    </plurals>
+    <string name="sheet_stats">Toplam %1$s · Ortalama %2$s · Sayı %3$d</string>
+    <string name="sheet_stats_count">Sayı %1$d</string>
+    <string name="kind_short_pdf">PDF\'ler</string>
+    <string name="kind_short_word">Belgeler</string>
+    <string name="kind_short_slides">Slaytlar</string>
+    <string name="kind_short_sheets">Tablolar</string>
+    <string name="kind_short_text">Metin</string>
+    <string name="kind_short_images">Fotoğraflar</string>
+    <string name="kind_short_maps">Haritalar</string>
+    <string name="widget_starred_name">Yıldızlı</string>
+    <string name="widget_starred_description">Yıldızladığınız belgeler; en yenisi bir dokunuş uzağınızda.</string>
+    <string name="widget_starred_empty">Bir dosyayı yıldızlayın, burada görünsün</string>
+    <string name="widget_next_list">Sonraki liste</string>
+    <string name="widget_next_note">Sonraki not</string>
+    <string name="info_about">Hakkında</string>
+    <string name="info_tagged_short">Erişilebilir</string>
+    <string name="viewer_bold_not_found">Bu kelimeler burada kalın yapılamıyor</string>
+    <string name="desk_highlights">Vurgular</string>
+    <string name="desk_snapshots">Anlık görüntüler</string>
+    <string name="desk_text">Metin</string>
+    <string name="thoughts_create_new">Yeni oluştur</string>
+    <string name="thoughts_empty">Burada henüz bir şey yok. Aşağıdan bir tane oluşturun.</string>
+    <string name="today_title">Bugün</string>
+    <string name="today_morning">Günaydın</string>
+    <string name="today_afternoon">Tünaydın</string>
+    <string name="today_evening">İyi akşamlar</string>
+    <string name="today_night">İyi geceler</string>
+    <string name="today_overview">Günlük özet</string>
+    <string name="today_all_done">Yapılacak bir şey kalmadı</string>
+    <plurals name="today_todos_left">
+        <item quantity="one">%d iş kaldı</item>
+        <item quantity="other">%d iş kaldı</item>
+    </plurals>
+    <plurals name="today_left">
+        <item quantity="one">%d iş kaldı</item>
+        <item quantity="other">%d iş kaldı</item>
+    </plurals>
+    <plurals name="today_notes">
+        <item quantity="one">Bugün %d not</item>
+        <item quantity="other">Bugün %d not</item>
+    </plurals>
+    <string name="settings_your_name">Adınız</string>
+    <string name="settings_your_name_hint">Bugün ekranındaki selamlamanın üstünde görünür</string>
+    <string name="thoughts_audios">Ses kayıtları</string>
+    <string name="settings_app_appearance">Uygulama görünümü</string>
+    <string name="app_style_glass">Sıvı Cam</string>
+    <string name="app_style_clean">Sade</string>
+    <string name="app_style_glass_detail">Varsayılan · Yarı saydam yüzeyler</string>
+    <string name="app_style_clean_detail">Düz yüzeyler</string>
+    <string name="settings_reduce_transparency">Saydamlığı azalt</string>
+    <string name="settings_reduce_transparency_detail">Cam ve yüzen çubuklar düz renge dönüşür, arkası görünmez</string>
+    <string name="qr_scanner">QR Tarayıcı</string>
+    <string name="qr_scan_prompt">Kamerayı bir QR koduna doğrultun</string>
+    <!-- The fixed sections of a PDF's More list -->
+    <string name="tool_group_edit">Düzenle ve işaretle</string>
+    <string name="tool_group_pages">Sayfalar</string>
+    <string name="tool_group_convert">Dönüştür ve paylaş</string>
+    <string name="tool_group_security">Güvenlik</string>
+    <!-- The dock's round button: the tools the dock has no room for -->
+    <string name="common_tool_more">Diğer</string>
+    <!-- The dock's editor in Settings, and the tools it does not hold -->
+    <string name="settings_home_shortcut">Ana ekran kısayolu</string>
+    <string name="home_scan_qr">QR kod tara</string>
+    <string name="settings_customize_dock">Dock\'u özelleştir</string>
+    <string name="settings_off_the_dock">Dock dışında</string>
+    <string name="toolbar_tool_off_dock">%1$s, dock dışında</string>
+    <string name="mindmap_style">Stil</string>
+    <string name="mindmap_search">Haritada ara</string>
+    <string name="mindmap_search_hint">Bu haritada bul</string>
+    <string name="mindmap_search_close">Aramayı kapat</string>
+    <string name="mindmap_matches">%1$d/%2$d</string>
+    <string name="mindmap_no_matches">Eşleşme yok</string>
+    <string name="mindmap_outline">Taslak görünümü</string>
+    <string name="mindmap_map_view">Harita görünümü</string>
+    <string name="mindmap_indent">Girintiyi artır</string>
+    <string name="mindmap_outdent">Girintiyi azalt</string>
+    <string name="mindmap_layout">Yerleşim</string>
+    <string name="mindmap_layout_balanced">Dengeli harita</string>
+    <string name="mindmap_layout_logic">Mantık şeması</string>
+    <string name="mindmap_layout_org">Organizasyon şeması</string>
+    <string name="mindmap_layout_tree">Ağaç şeması</string>
+    <string name="mindmap_layout_timeline">Zaman çizelgesi</string>
+    <string name="mindmap_layout_radial">Dairesel harita</string>
+    <string name="mindmap_direction">Yön</string>
+    <string name="mindmap_dir_auto">Otomatik</string>
+    <string name="mindmap_dir_ltr">Soldan sağa</string>
+    <string name="mindmap_dir_rtl">Sağdan sola</string>
+    <string name="mindmap_bold">Kalın</string>
+    <string name="mindmap_italic">İtalik</string>
+    <string name="mindmap_underline">Altı çizili</string>
+    <string name="mindmap_strike">Üstü çizili</string>
+    <string name="mindmap_smaller">Küçült</string>
+    <string name="mindmap_larger">Büyüt</string>
+    <string name="mindmap_align">Hizalama</string>
+    <string name="mindmap_text_colour">Metin rengi</string>
+    <string name="mindmap_highlight">Vurgu yok</string>
+    <string name="files_none_all">Dosya yok</string>
+    <string name="files_none_pdf">PDF yok</string>
+    <string name="files_none_word">Word belgesi yok</string>
+    <string name="files_none_slides">Sunu yok</string>
+    <string name="files_none_sheets">Elektronik tablo yok</string>
+    <string name="files_none_text">Metin dosyası yok</string>
+    <string name="files_none_images">Resim yok</string>
+    <string name="files_none_maps">Zihin haritası yok</string>
+    <string name="files_none_kind_recent">Son kullandığınız dosyaların hiçbiri bu türde değil.</string>
+    <string name="files_none_kind_starred">Yıldızladığınız dosyaların hiçbiri bu türde değil.</string>
+    <string name="files_none_kind_device">Eklediğiniz klasörlerde bu türde dosya yok.</string>
+    <string name="files_show_all_types">Tüm türleri göster</string>
+    <string name="files_none_device_title">Klasörlerinizde dosya yok</string>
+    <string name="files_none_device_body">Eklediğiniz klasörlerdeki PDF\'ler, belgeler, slaytlar, tablolar ve görüntüler burada görünür.</string>
+    <string name="files_looking">Dosyalar aranıyor…</string>
+    <string name="files_device_body">Dosyalarınızın listeleneceği klasörleri seçin; örneğin Belgeler ya da İndirilenler içindeki bir klasör (Android, uygulamaların İndirilenler klasörünün tamamını listelemesine izin vermez). Artefact yalnızca seçtiğiniz klasörleri görür; başka bir yerden açtığınız dosyalar da Son kullanılanlar\'da kalır.</string>
+    <string name="tool_split">Böl</string>
+    <string name="home_about_split">Bir PDF\'i birden çok dosyaya ayırın</string>
+    <string name="tools_split_action">Böl</string>
+    <string name="tools_split_how">Nasıl bölünsün</string>
+    <string name="tools_split_pages">Her sayfa ayrı bir dosya</string>
+    <string name="tools_split_every">Her %1$d sayfada bir</string>
+    <string name="tools_split_fewer">Daha az sayfa</string>
+    <string name="tools_split_more">Daha çok sayfa</string>
+    <string name="tools_split_bookmarks">Her yer işaretinde</string>
+    <string name="tools_split_bookmarks_desc">Her üst düzey yer işareti için onun adını taşıyan bir dosya</string>
+    <string name="tools_split_then">Sonra</string>
+    <string name="tools_split_save">İndirilenler\'e kaydet</string>
+    <string name="tools_split_one_page">Bu PDF\'in yalnızca bir sayfası var.</string>
+    <string name="msg_busy_splitting">Bölünüyor…</string>
+    <string name="msg_split_pdf_only">Bölme yalnızca PDF\'lerde çalışır</string>
+    <plurals name="tools_split_files">
+        <item quantity="one">%d dosya</item>
+        <item quantity="other">%d dosya</item>
+    </plurals>
+    <plurals name="msg_split_saved">
+        <item quantity="one">%d dosya İndirilenler\'e kaydedildi</item>
+        <item quantity="other">%d dosya İndirilenler\'e kaydedildi</item>
+    </plurals>
+    <string name="msg_not_map">Bu dosya bir zihin haritası (OPML veya Excalidraw) değil.</string>
+    <string name="measure_tool">Ölç</string>
+    <string name="measure_distance">Mesafe</string>
+    <string name="measure_perimeter">Çevre</string>
+    <string name="measure_area">Alan</string>
+    <string name="measure_scale">Ölçek</string>
+    <string name="measure_undo_point">Noktayı geri al</string>
+    <string name="measure_finish">Bitir</string>
+    <string name="measure_hint">Ölçmek için sayfada noktalara dokunun. Gerçek birimler için önce ölçeği ayarlayın.</string>
+    <string name="measure_scale_title">Ölçeği ayarlayın</string>
+    <string name="measure_scale_body">Bu iki nokta gerçekte birbirinden ne kadar uzakta?</string>
+    <string name="measure_scale_distance">Mesafe</string>
+    <string name="measure_scale_set">Bu sayfa için ölçek ayarlandı</string>
+    <string name="msg_page_moved">Sayfa %1$d, %2$d. sıraya taşındı</string>
+    <string name="common_move">Taşı</string>
+    <string name="common_rotate">Döndür</string>
+    <string name="confirm_move_title">Sayfa %1$d, %2$d. sıraya taşınsın mı?</string>
+    <string name="confirm_rotate_page">Bu sayfa döndürülsün mü?</string>
+    <string name="confirm_delete_page">Bu sayfa silinsin mi?</string>
+    <string name="confirm_delete_text">Bu metin silinsin mi?</string>
+    <string name="confirm_delete_image">Bu görüntü silinsin mi?</string>
+    <string name="confirm_crop_page">Bu sayfa kırpılsın mı?</string>
+    <string name="confirm_crop_all">Tüm sayfalar kırpılsın mı?</string>
+    <string name="msg_page_added">Sayfa eklendi</string>
+    <string name="photo_discard_title">Değişiklikler atılsın mı?</string>
+    <string name="photo_discard_body">Bu fotoğrafta yaptığınız değişiklikler kaybolacak.</string>
+    <string name="photo_keep_editing">Düzenlemeye devam et</string>
+    <plurals name="confirm_rotate_pages">
+        <item quantity="one">%d sayfa döndürülsün mü?</item>
+        <item quantity="other">%d sayfa döndürülsün mü?</item>
+    </plurals>
+    <plurals name="confirm_delete_pages">
+        <item quantity="one">%d sayfa silinsin mi?</item>
+        <item quantity="other">%d sayfa silinsin mi?</item>
+    </plurals>
+    <plurals name="msg_pages_deleted">
+        <item quantity="one">Sayfa silindi</item>
+        <item quantity="other">%d sayfa silindi</item>
+    </plurals>
+    <string name="settings_system_font">Sistem yazı tipi</string>
+    <string name="settings_system_font_body">Outfit yerine telefonunuzun yazı tipini kullan</string>
+    <string name="files_menu_sort">Sırala</string>
+    <string name="files_menu_reverse">Ters sıra</string>
+    <string name="files_menu_type">Dosya türü</string>
+    <string name="files_menu_folders">Klasörler</string>
+    <string name="fill_pen_ink">Kalem benzeri mürekkep</string>
+    <string name="fill_tab_photo">Fotoğraf</string>
+    <string name="scan_from_gallery">Galeriden ekle</string>
+    <string name="lock_app">Uygulama kilidi</string>
+    <string name="lock_app_body">Artefact açılırken parmak izinizi, yüzünüzü veya telefon PIN\'inizi iste</string>
+    <string name="lock_locked">Artefact kilitli</string>
+    <string name="lock_unlock">Kilidi aç</string>
+    <string name="lock_unlock_title">Artefact\'ın kilidini aç</string>
+    <string name="lock_note_open">Kilitli notu aç</string>
+    <string name="lock_note_lock">Notu kilitle</string>
+    <string name="lock_note_unlock">Notun kilidini aç</string>
+    <string name="lock_note_locked">Kilitli</string>
+    <string name="lock_needs_screen_lock">Önce Android ayarlarından bir ekran kilidi belirleyin</string>
+    <string name="settings_keep_copies">Açılan dosyaların kopyalarını sakla</string>
+    <string name="settings_keep_copies_body">Son kullanılanlar, diğer uygulamaların paylaştığı her dosyayı yeniden açar. Kapalıyken yalnızca en yenileri, 200 MB\'a kadar</string>
+    <string name="home_open_in_new_window">Yeni pencerede aç</string>
+    <string name="msg_open_in_other_window">Bu dosya zaten başka bir pencerede açık</string>
+    <string name="settings_open_button">Belgelerde Aç düğmesi</string>
+    <string name="settings_open_button_body">Belge içindeyken Paylaş düğmesi, başka bir dosya açmak için Aç düğmesine dönüşür. Paylaşmak için basılı tutun.</string>
+    <string name="settings_pdf_recents_cards">Son uygulamalarda ayrı PDF kartları</string>
+    <string name="settings_pdf_recents_cards_body">Her PDF dosyasını Android son uygulamalar ekranında ayrı bir kartta açın.</string>
+    <string name="viewer_open_another">Başka bir dosya aç</string>
+    <string name="md_italic">İtalik</string>
+    <string name="md_code">Kod</string>
+    <string name="md_add_paragraph">Paragraf ekle</string>
+    <string name="md_add_task">Görev ekle</string>
+    <string name="md_open_as_pages">Sayfalar olarak aç</string>
+    <string name="md_write_hint">Buraya yazın…</string>
+    <string name="licences_role_markdown">Not olarak Markdown dosyaları</string>
+    <!-- Folders on the desk (#192): notes, pictures, mind maps and files kept together under a name -->
+    <string name="folder_new">Yeni klasör</string>
+    <!-- At the end of the list of folders to put something in: makes a new one for it -->
+    <string name="folder_new_more">Yeni klasör…</string>
+    <string name="folder_name_hint">Klasör adı</string>
+    <string name="folder_move">Klasöre taşı</string>
+    <string name="folder_add">Klasöre ekle</string>
+    <string name="folder_take_out">Klasörden çıkar</string>
+    <!-- A note was moved into a folder; %1$s is the folder's name -->
+    <string name="folder_moved">%1$s klasörüne taşındı</string>
+    <!-- A file was added to a folder; %1$s is the folder's name -->
+    <string name="folder_added">%1$s klasörüne eklendi</string>
+    <string name="folder_change_icon">Simgeyi değiştir</string>
+    <string name="folder_icon_title">Klasör simgesi</string>
+    <string name="folder_icon_picture">Bir resim seçin</string>
+    <string name="folder_delete">Klasörü sil</string>
+    <string name="folder_delete_title">Bu klasör silinsin mi?</string>
+    <!-- %1$s is the folder's name -->
+    <string name="folder_delete_body">%1$s içindekiler masaya geri döner. Hiçbir not veya dosya silinmez.</string>
+    <string name="folder_empty_title">Burada henüz bir şey yok</string>
+    <string name="folder_empty_body">Masadaki bir nota basılı tutup Klasöre taşı\'yı seçin ya da bir dosyanın menüsünden Klasöre ekle\'yi seçin.</string>
+    <!-- How many notes and files are in a folder -->
+    <plurals name="folder_items">
+        <item quantity="one">%1$d öğe</item>
+        <item quantity="other">%1$d öğe</item>
+    </plurals>
+    <!-- Quick to-do (#206) -->
+    <string name="quick_todo_name">Hızlı yapılacaklar</string>
+    <string name="quick_todo_long">Hızlı yapılacaklar listesi</string>
+    <string name="quick_todo_tile">Yapılacaklar</string>
+    <string name="quick_todo_new_list">Yeni liste</string>
+    <string name="quick_todo_bucket_list">Hayat listesi</string>
+    <string name="quick_todo_delete_item">Maddeyi sil</string>
+    <string name="whatsnew_row">Yenilikler</string>
+    <string name="whatsnew_hello_eyebrow">Yenilikler</string>
+    <string name="whatsnew_hello_title">Bir sürü</string>
+    <string name="whatsnew_hello_accent">yenilik</string>
+    <string name="whatsnew_hello_body">Kendi tasarladığınız QR kodları, PDF sekmeleri, yazılı imzalar, Son silinenler ve çok daha fazlası. %1$s sürümünde değişenler şunlar.</string>
+    <string name="whatsnew_new_eyebrow">Yeni özellikler</string>
+    <string name="whatsnew_new_title">Taze</string>
+    <string name="whatsnew_new_accent">özellikler</string>
+    <string name="whatsnew_new_body">Hemen denemek için Dene\'ye dokunun ya da doğrudan buradan bir anahtarı açın.</string>
+    <string name="whatsnew_better_eyebrow">İyileştirmeler</string>
+    <string name="whatsnew_better_title">Her yerde</string>
+    <string name="whatsnew_better_accent">daha iyi</string>
+    <string name="whatsnew_better_body">Ana ekran, Dosyalar, notlar ve okuyucu; hepsi biraz daha iyi.</string>
+    <string name="whatsnew_fixed_eyebrow">Düzeltilen hatalar</string>
+    <string name="whatsnew_fixed_title">Giderilen</string>
+    <string name="whatsnew_fixed_accent">hatalar</string>
+    <string name="whatsnew_fixed_body">Hataları bildiren herkese teşekkürler.</string>
+    <string name="whatsnew_done_eyebrow">Her şey hazır</string>
+    <string name="whatsnew_done_title">Artefact\'ın</string>
+    <string name="whatsnew_done_accent">keyfini çıkarın</string>
+    <string name="whatsnew_done_body">Pull request\'leri için Kzyube, Suryakarthik-1, the-abhishekroy, Behdad-kanaani, HiccupHaddock30 ve FeiLiuEM\'e, sorun bildiren ve test eden herkese teşekkürler.</string>
+    <string name="whatsnew_done">Hadi başlayalım</string>
+    <string name="whatsnew_try">Dene</string>
+    <string name="whatsnew_f_qr">QR kodları</string>
+    <string name="whatsnew_f_qr_body">Araçlar\'da QR kodu oluşturup biçimlendirin, favorilere kaydedin, PNG veya PDF olarak dışa aktarın, CSV\'den toplu oluşturun ve bir görselden tarayın.</string>
+    <string name="whatsnew_f_tabs">PDF sekmeleri</string>
+    <string name="whatsnew_f_tabs_body">Açık PDF\'ler arasında geçiş yapın; her biri bıraktığınız yerde kalır.</string>
+    <string name="whatsnew_f_typed_sign">Yazılı imzalar</string>
+    <string name="whatsnew_f_typed_sign_body">Doldur ve İmzala\'da adınızı çizmek yerine yazın.</string>
+    <string name="whatsnew_f_highlights">Vurguları dışa aktar</string>
+    <string name="whatsnew_f_highlights_body">Bir PDF\'nin vurgularını ve alt çizgilerini metin veya Markdown olarak kaydedin.</string>
+    <string name="whatsnew_f_links">PDF\'lerde bağlantılar</string>
+    <string name="whatsnew_f_links_body">PDF düzenleyicide web bağlantıları ve diğer sayfalara bağlantılar ekleyin.</string>
+    <string name="whatsnew_f_deleted">Son silinenler</string>
+    <string name="whatsnew_f_deleted_body">Silinen dosyalar bir süre orada bekler, kopya kaydetmek de orijinali korur.</string>
+    <string name="whatsnew_f_saved_links">Bağlantı önizlemesi</string>
+    <string name="whatsnew_f_saved_links_body">Notlardaki ve PDF\'lerdeki bağlantıları önizleyin ve Kaydedilen Bağlantılar\'da saklayın.</string>
+    <string name="whatsnew_f_archive">Yapılacaklar arşivi</string>
+    <string name="whatsnew_f_archive_body">Temizlenen görevler her listenin arşivinde saklanır.</string>
+    <string name="whatsnew_f_eraser">Çizim silgisi</string>
+    <string name="whatsnew_f_eraser_body">Çizgileri tamamen ya da kısmen silin, hepsi için tek Geri Al ile.</string>
+    <string name="whatsnew_f_library">Kitaplığınızı dışa aktarın</string>
+    <string name="whatsnew_f_library_body">Notları, klasörleri ve medyalarını Ayarlar\'dan ZIP olarak kaydedin.</string>
+    <string name="whatsnew_f_audio">Müziğiniz çalmaya devam eder</string>
+    <string name="whatsnew_f_audio_body">Siz okurken ve Artefact arka plandayken ses devam eder.</string>
+    <string name="whatsnew_e_home">İstediğiniz gibi ana ekran</string>
+    <string name="whatsnew_e_home_body">Klasörler filtresi, kategoriler arasında kaydırma ve + yanındaki kısayolu seçme.</string>
+    <string name="whatsnew_e_files">Daha hızlı Dosyalar</string>
+    <string name="whatsnew_e_files_body">Aramanın altında dosya türü çipleri, Dosya adını kopyala ve uygulama simgesinden Son kullanılanlar.</string>
+    <string name="whatsnew_e_reader">Daha sakin okuma</string>
+    <string name="whatsnew_e_reader_body">Parlaklığı kilitleyin, araç çubuğunu gizleyin ve görsel olarak kopyalayın.</string>
+    <string name="whatsnew_e_notes">Daha canlı notlar</string>
+    <string name="whatsnew_e_notes_body">Markdown yazarken görünür, listeler devam eder, bağlantılara dokunulabilir ve metin tek dokunuşla kopyalanır.</string>
+    <string name="whatsnew_e_sheets">Sütunları yeniden boyutlandır</string>
+    <string name="whatsnew_e_sheets_body">Boyutunu değiştirmek için bir satır veya sütun başlığını sürükleyin.</string>
+    <string name="whatsnew_e_preview">Hızlı Önizleme uygulamaları</string>
+    <string name="whatsnew_e_preview_body">Hızlı Önizleme\'de Aç\'ın hangi uygulamaları sunacağını seçin.</string>
+    <string name="whatsnew_e_photo">Fotoğraf düzenleyicide yakınlaştırma</string>
+    <string name="whatsnew_e_photo_body">Düzenlerken ayrıntılara bakmak için önizlemeyi iki parmakla büyütün.</string>
+    <string name="whatsnew_e_ocr">Sırpça metin tanıma</string>
+    <string name="whatsnew_e_ocr_body">Kiril ve Latin taramaları, çevrimdışı.</string>
+    <string name="whatsnew_e_smooth">Daha akıcı ana ekran</string>
+    <string name="whatsnew_e_smooth_body">Kart menüleri kaydırırken artık takılmıyor.</string>
+    <string name="whatsnew_e_languages">Türkçe</string>
+    <string name="whatsnew_e_languages_body">Artefact artık Türkçe konuşuyor ve tüm diller tamamlandı.</string>
+    <string name="whatsnew_x_crop">Bir PDF\'nin tüm sayfalarını kırpmak yeniden çalışıyor.</string>
+    <string name="whatsnew_x_rotate">PDF metni yatay moda geçince net kalıyor.</string>
+    <string name="whatsnew_x_retyped">Yeniden yazılan PDF metni artık görünmez olmuyor.</string>
+    <string name="whatsnew_x_chinese">Metin kutusundaki Çince, soru işareti değil yazıldığı gibi görünüyor.</string>
+    <string name="whatsnew_x_recent">Diğer uygulamalardan paylaşılan dosyalar Son kullanılanlar\'dan yeniden açılıyor.</string>
+    <string name="whatsnew_x_tabs">Uzun sayfa adları sekmelerinin içinde kalıyor.</string>
+    <string name="whatsnew_x_hidden">Gizli okuyucu düğmeleri artık dokunuşlara tepki vermiyor.</string>
+    <string name="whatsnew_x_photo_save">Kaydetme başarısız olursa fotoğraf düzenlemeleri korunuyor.</string>
+    <string name="whatsnew_x_wallpaper">Metin özel duvar kâğıtlarının üzerinde rahatça okunuyor.</string>
+    <string name="whatsnew_x_quick_todo">Hızlı yapılacaklar listesi ana ekranın üzerinde siyah yanıp sönme olmadan açılıyor.</string>
+    <string name="crash_last_time">Artefact geçen sefer beklenmedik şekilde kapandı</string>
+    <string name="crash_share">Raporu paylaş</string>
+    <string name="quick_todo_add_tile">Hızlı Ayarlar\'da Yapılacaklar kutucuğu</string>
+    <string name="quick_todo_tile_added">Yapılacaklar kutucuğu eklendi. Listenizi herhangi bir ekranın üzerinde açmak için aşağı kaydırın</string>
+    <string name="quick_todo_tile_already">Yapılacaklar kutucuğu zaten Hızlı Ayarlar\'da</string>
+    <string name="fill_tab_type">Yaz</string>
+    <string name="fill_type_name">Adınızı girin</string>
+    <string name="fill_style_script">El yazısı</string>
+    <string name="fill_style_classic">Klasik</string>
+    <string name="fill_style_modern">Modern</string>
+    <string name="edit_add_link">Bağlantı ekle</string>
+    <string name="edit_link_hint">Tıklanabilir yapmak için metnin veya görüntünün üzerinde sürükleyin.</string>
+    <string name="edit_link_web">Web bağlantısı</string>
+    <string name="edit_link_page">Bu PDF\'teki bir sayfa</string>
+    <string name="edit_link_address">Web adresi (https://…)</string>
+    <string name="edit_link_number">Sayfa numarası (1–%1$d)</string>
+    <string name="export_highlights">Vurguları dışa aktar</string>
+    <string name="export_highlight_notes">Ekli notları dahil et</string>
+    <string name="export_highlight_md">Markdown (.md)</string>
+    <string name="export_highlight_txt">Düz metin (.txt)</string>
+    <string name="export_highlights_empty">Vurgulanmış veya altı çizilmiş metin çıkarılamadı.</string>
+    <string name="preview_preferred_apps">Hızlı Önizleme için tercih edilen uygulamalar</string>
+    <string name="preview_choose_apps">Aç için uygulamaları seçin. Doğrudan Artefact\'ta açmak için hepsini temizleyin.</string>
+    <string name="preview_no_preferred">Tercih ettiğiniz uygulamaların hiçbiri bu dosyayı açamıyor.</string>
+    <string name="web_preview">Bağlantıyı önizle</string>
+    <string name="web_open">Tarayıcıda aç</string>
+    <string name="web_copy">Bağlantıyı kopyala</string>
+    <string name="web_no_browser">Bu bağlantı tarayıcıda açılamadı.</string>
+    <string name="pages_copy_image">Görüntüyü kopyala</string>
+    <string name="copy_as_image">Görüntü olarak kopyala</string>
+    <string name="select_multiple_pages">Birden çok seç</string>
+    <string name="copy_images_count">%1$d görüntüyü kopyala</string>
+    <string name="settings_export_library">Kitaplığı dışa aktar</string>
+    <string name="settings_export_library_scope">Notları, klasörleri ve medyalarını ZIP olarak kaydedin. Kilitli notlar, bağlantılı belgeler ve ayarlar dahil edilmez.</string>
+    <string name="settings_export_library_failed">Kitaplık dışa aktarılamadı.</string>
+    <string name="my_qr">QR kodum</string>
+    <string name="my_qr_phone">Telefon (isteğe bağlı)</string>
+    <string name="my_qr_link">Profil bağlantısı (isteğe bağlı)</string>
+    <string name="my_qr_show">QR kodumu göster</string>
+    <string name="my_qr_edit">Bilgileri düzenle</string>
+    <string name="my_qr_share">Görüntüyü paylaş</string>
+    <string name="my_qr_hint">Eklenecek iletişim bilgilerini seçin. Bu cihazda saklanır.</string>
+    <string name="my_qr_scan">Kişi eklemek için tarayın</string>
+    <string name="my_qr_error">QR görüntüsü paylaşılamadı.</string>
+    <string name="qr_from_image">Görüntüden tara</string>
+    <string name="qr_reading_image">Görüntü taranıyor…</string>
+    <string name="qr_image_empty">QR kodu bulunamadı. Başka bir görüntü deneyin.</string>
+    <string name="qr_picker_unavailable">Kullanılabilir bir görüntü seçici yok.</string>
+    <string name="qr_image_error">Bu görüntü okunamadı. Başka bir görüntü deneyin.</string>
+    <string name="qr_camera_unavailable">Kamera kullanılamıyor. Yine de bir görüntüyü tarayabilirsiniz.</string>
+    <string name="notes_archive_count">Arşiv (%1$d)</string>
+    <string name="notes_tasks_archived">Tamamlanan görevler arşivlendi</string>
+    <string name="notes_completion_unknown">Tamamlanma zamanı bilinmiyor</string>
+    <string name="notes_completed_at">Tamamlandı: %1$s</string>
+    <string name="pdf_tabs">Açık PDF\'ler</string>
+    <string name="pdf_open_tab">Başka bir PDF aç</string>
+    <string name="pdf_tab_requires_pdf">Bir PDF dosyası seçin.</string>
+    <string name="reader_show_dock">Okuyucu dock\'unu göster</string>
+    <string name="trash_title">Son Silinenler</string>
+    <string name="trash_move">Son Silinenler’e taşı</string>
+    <string name="trash_body">%1$s dosyasını 30 gün boyunca geri yükleyebilirsiniz.</string>
+    <string name="trash_moved">%1$s, Son Silinenler’e taşındı</string>
+    <string name="trash_restored">%1$s geri yüklendi</string>
+    <string name="trash_restore">Geri yükle</string>
+    <string name="trash_empty">Yakın zamanda silinen dosya yok</string>
+    <string name="trash_close_first">Bu dosyayı Son Silinenler’e taşımadan önce kapatın.</string>
+    <string name="trash_erase">Kalıcı olarak sil</string>
+    <string name="trash_expires">%1$s tarihine kadar geri yüklenebilir</string>
+    <string name="trash_title_count">Son Silinenler (%1$d)</string>
+    <string name="copy_choose_different_file">Kopyayı kaydetmek için farklı bir dosya seçin.</string>
+    <string name="toolbar_eraser_size">Silgi boyutu</string>
+    <string name="toolbar_eraser_radius_pt">Yarıçap: %1$d pt</string>
+</resources>

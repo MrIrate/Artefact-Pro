@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launcher icon's long-press shortcuts. Quick to-do (#206): a list in a floating card over
+     whatever is on screen. (The package is the build's own: the debug builds have their own copy.) -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_todo"
+        android:shortcutId="quick_todo"
+        android:shortcutLongLabel="@string/quick_todo_long"
+        android:shortcutShortLabel="@string/quick_todo_name">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.chethan616.clearpdf.todo.QuickTodoRelay"
+            android:targetPackage="com.chethan616.clearpdf">
+            <!-- by way of a relay: opened by the launcher itself, the panel sat over black (see QuickTodoRelay) -->
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_files"
+        android:shortcutId="open_files"
+        android:shortcutShortLabel="@string/home_tab_files">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass="com.chethan616.clearpdf.MainActivity"
+            android:targetPackage="com.chethan616.clearpdf">
+            <extra android:name="com.chethan616.clearpdf.OPEN_FILES" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>

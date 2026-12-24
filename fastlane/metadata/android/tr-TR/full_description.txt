@@ -1,0 +1,23 @@
+Artefact; PDF'lerinizi, notlarınızı, yapılacaklar listelerinizi, fotoğraflarınızı ve sesli notlarınızı tek ve güzel bir masada bir araya getirir. Ücretsiz ve açık kaynaklıdır; reklam ve hesap yoktur, hiçbir şey telefonunuzdan dışarı çıkmaz.
+
+Her şey için tek masa
+* PDF'ler, notlar, yapılacaklar listeleri, fotoğraflar ve sesli notlar kartlar hâlinde yan yana
+* Liste maddelerini doğrudan kartın üzerinde işaretleyin, sesli notları yerinde oynatın
+* Türe göre filtreleyin, önemli olanı sabitleyin
+
+Gerçek PDF araçları
+* Okuma: sürekli veya tek sayfa, Okuma modu, Gece modu, arama, yer işaretleri, sesli okuma
+* Yorum: vurgulama, altını çizme, üstünü çizme, çizim, metin ve sesli yorumlar
+* Doldurma ve imzalama: form alanları, Doldur ve İmzala, anında doğrulanan dijital kimlikler
+* Metin ve resimleri düzenleme, sayfaları düzenleme, kırpma, sıkıştırma, birleştirme, şifreyle koruma
+* Word, Excel, PowerPoint veya görüntü olarak dışa aktarma; kâğıt tarama ve üzerindeki metni tanıma
+
+Hızlı Önizleme
+* Bir sohbetten veya dosya yöneticisinden "Artefact'ta aç" dediğinizde PDF, o uygulamanın üzerinde yüzen bir kartta görünür. Tam görüntüleyici için yukarı çekin, kapattığınızda kaldığınız yere dönersiniz.
+
+Notlar ve ses
+* Fotoğraflı sade Markdown notları, yapılacaklar listeleri, masadan kaydedilen sesli notlar
+
+Sıvı cam ve canlı hareketler; Türkçe, İngilizce, Arapça, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce ve Rusça.
+
+Artefact, ClearPDF'in yeni sürümüdür. Artefact'ın Adobe ile bir bağlantısı yoktur ve Adobe tarafından desteklenmez. Acrobat, Adobe Inc.'in ticari markasıdır.

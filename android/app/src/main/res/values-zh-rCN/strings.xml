@@ -1,0 +1,2008 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Artefact strings in Simplified Chinese. -->
+<resources>
+    <string name="toolbar_eraser_size">橡皮擦大小</string>
+    <string name="toolbar_eraser_radius_pt">半径：%1$d 磅</string>
+    <string name="open_with">在 Artefact 中打开</string>
+
+    <!-- Shared: buttons and words used on many screens -->
+    <string name="common_ok">确定</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_done">完成</string>
+    <string name="common_save">保存</string>
+    <string name="common_save_copy">保存副本</string>
+    <string name="common_delete">删除</string>
+    <string name="common_back">返回</string>
+    <string name="common_share">分享</string>
+    <string name="common_open">打开</string>
+    <string name="common_create">新建</string>
+    <string name="common_clear">清除</string>
+    <string name="common_rename">重命名</string>
+    <string name="common_undo">撤销</string>
+    <string name="common_redo">重做</string>
+    <string name="common_play">播放</string>
+    <string name="common_pause">暂停</string>
+    <string name="common_sign">签名</string>
+    <string name="common_post">提交</string>
+    <string name="common_more_options">更多选项</string>
+    <string name="common_password">密码</string>
+    <string name="common_your_name">姓名</string>
+    <string name="common_file_name">文件名</string>
+    <string name="common_today">今天</string>
+    <string name="common_yesterday">昨天</string>
+
+    <!-- Shared: tool names -->
+    <string name="common_tool_edit_pdf">编辑 PDF</string>
+    <string name="common_tool_read_aloud">朗读</string>
+    <string name="common_tool_combine">合并文件</string>
+    <string name="common_tool_set_password">设置密码</string>
+    <string name="common_tool_organize">整理页面</string>
+    <string name="common_tool_create_pdf">创建 PDF</string>
+    <string name="common_tool_compress">压缩 PDF</string>
+    <string name="common_tool_export">导出 PDF</string>
+    <string name="common_tool_crop">裁剪页面</string>
+    <string name="common_tool_fill_sign">填写和签名</string>
+    <string name="common_tool_scan">扫描</string>
+    <string name="common_tool_recognize_text">识别文字</string>
+    <string name="common_tool_comment">批注</string>
+    <string name="common_tool_highlight">高亮</string>
+    <string name="common_tool_underline">下划线</string>
+    <string name="common_tool_draw">绘制</string>
+    <string name="common_tool_sign_digital_id">用证书签名</string>
+
+    <!-- Shared: messages -->
+    <string name="common_file_unreadable">无法读取文件。</string>
+    <string name="common_wrong_password">密码不正确。</string>
+
+    <!-- ================================================================== -->
+    <!-- Home, Files, Tools and Search, the tool screens, settings and shared dialogs -->
+    <!-- ================================================================== -->
+    <!-- Home: the bottom bar's tabs (also the Files and Tools screens' titles) -->
+    <string name="home_copy_filename">复制文件名</string>
+    <string name="home_tab_files">文件</string>
+    <string name="home_tab_tools">工具</string>
+
+    <!-- Home: header, welcome and the file lists -->
+    <string name="home_settings">设置</string>
+    <!-- Tabs over Home's file list -->
+    <string name="home_list_recent">最近</string>
+    <string name="home_list_starred">收藏</string>
+    <string name="home_list_on_device">本机</string>
+    <string name="home_clear_recent">清空最近记录</string>
+    <string name="home_sort_by_name">按名称排序</string>
+    <string name="home_sort_by_date">按日期排序</string>
+    <string name="home_open_file">打开文件</string>
+    <string name="home_new_scan">扫描文档</string>
+
+    <!-- Home: empty lists -->
+    <string name="home_no_recent_title">暂无打开记录</string>
+    <string name="home_no_recent_body">你打开过的文件，之后都可以从这里找到。</string>
+    <string name="home_device_files_title">本机文件</string>
+    <!-- On this device, before any folder is added: the longer explanation -->
+    <string name="home_device_files_body_long">添加文件夹后，其中的 PDF 会出现在这里。你可以选 Documents，或 Download 里的子文件夹。Android 不允许直接添加整个 Download。Artefact 只列出你选的文件夹，打开过的文件都能在“最近”里找到。</string>
+    <string name="home_no_pdfs_title">文件夹中没有 PDF</string>
+    <string name="home_no_pdfs_body">添加的文件夹里有 PDF 时，会在这里显示。</string>
+    <string name="home_add_folder">添加文件夹</string>
+
+    <!-- Home: a file's row, and when it was last opened -->
+    <string name="home_just_now">刚刚</string>
+    <!-- Accessibility label of the star icon on a starred file -->
+    <string name="home_starred_description">已收藏</string>
+    <!-- Accessibility label of the location icon; %1$s is the folder the file is in -->
+    <!-- Accessibility label of a file's menu button; %1$s is the file name -->
+    <string name="home_more_options_for">%1$s 的更多选项</string>
+
+    <!-- Home: ticked files -->
+    <string name="home_clear_selection">取消选择</string>
+    <plurals name="home_files_selected">
+        <item quantity="one">已选 %d 个文件</item>
+        <item quantity="other">已选 %d 个文件</item>
+    </plurals>
+    <string name="home_remove_from_recent">从最近记录中移除</string>
+    <plurals name="home_delete_files_title">
+        <item quantity="one">删除这 %d 个文件？</item>
+        <item quantity="other">删除这 %d 个文件？</item>
+    </plurals>
+    <string name="home_delete_files_body">删除后将无法在本机找到这些文件。</string>
+    <string name="home_clear_recent_title">清空最近记录？</string>
+    <string name="home_clear_recent_body">只清空打开记录，文件仍保留在原处。</string>
+
+    <!-- A file's menu sheet -->
+    <!-- Opens Export PDF for this file; the three dots mean more choices follow -->
+    <string name="home_export_as">导出为…</string>
+    <string name="home_print">打印</string>
+    <string name="home_open_with">用其他应用打开</string>
+    <!-- Verb: add the file to Starred -->
+    <string name="home_star">收藏</string>
+    <!-- Verb: take the file off Starred -->
+    <string name="home_unstar">取消收藏</string>
+    <!-- Verb: make a copy of the file next to it -->
+    <string name="home_duplicate">复制文件</string>
+    <string name="home_enter_name">输入名称</string>
+    <string name="home_delete_file_title">删除文件？</string>
+    <!-- %1$s is the file name -->
+    <string name="home_delete_file_body">确定要永久删除“%1$s”吗？</string>
+
+    <!-- Files tab -->
+    <string name="home_on_this_device">本机文件</string>
+    <string name="home_photos">照片</string>
+    <string name="home_look_in_other_folders">在其他文件夹中查找</string>
+    <!-- Verb: look for PDFs again -->
+    <string name="home_refresh">刷新</string>
+    <!-- %1$s is the name of a folder the user added -->
+    <string name="home_stop_listing">从列表中移除“%1$s”</string>
+    <string name="home_looking_for_pdfs">正在查找 PDF 文件…</string>
+    <!-- Heading over files at the top of the phone's storage, in capitals like the folder headings -->
+    <string name="home_internal_storage">内部存储</string>
+
+    <!-- Tools tab: categories -->
+    <string name="home_category_all">全部</string>
+    <!-- Category of tools for reading PDFs -->
+    <string name="home_category_read">阅读</string>
+    <!-- Category of tools that make new PDFs -->
+    <string name="home_category_create">创建</string>
+    <!-- Category of tools that change PDFs -->
+    <string name="home_category_edit">编辑</string>
+    <!-- Category of tools that turn PDFs into other files -->
+    <string name="home_category_convert">转换</string>
+
+    <!-- Tools tab: tool names and one line about each -->
+    <string name="home_tool_add_comment">添加批注</string>
+    <string name="home_about_fill_sign">填写表单并签名</string>
+    <string name="home_about_comment">加批注、划重点，也可以手绘标记</string>
+    <string name="home_about_read_aloud">听 PDF 里的内容</string>
+    <string name="home_about_create">将图片和文本转为 PDF</string>
+    <string name="home_about_scan">用相机扫描纸质文档</string>
+    <string name="home_about_combine">把多个文件合成一个 PDF</string>
+    <string name="home_about_organize">拖动调顺序，也可以旋转、删除或插入页面</string>
+    <string name="home_about_crop">去掉多余的页边距，或调整页面大小</string>
+    <string name="home_about_edit">直接修改 PDF 里的文字和图片</string>
+    <string name="home_about_compress">缩小 PDF 文件，方便分享</string>
+    <string name="home_about_export">将 PDF 保存为文档、电子表格、幻灯片或图片</string>
+    <string name="home_about_protect">用密码保护 PDF</string>
+    <string name="tool_encryption">加密</string>
+    <string name="home_about_encryption">给 PDF 加密，或移除已有密码</string>
+    <string name="tools_set_password_body">另存一份副本，打开时需要输入密码</string>
+    <string name="msg_no_password_yet">此 PDF 尚未设置密码</string>
+    <string name="tool_edit_photo">编辑照片</string>
+    <string name="home_about_edit_photo">裁剪、校正和调整图片</string>
+    <string name="photo_texture">柔化与纹理</string>
+    <string name="tool_text_to_pdf">文本转 PDF</string>
+    <string name="home_about_text_to_pdf">把输入或粘贴的文字做成 PDF</string>
+    <string name="tool_pdf_to_text">PDF 转文本</string>
+    <string name="home_about_pdf_to_text">将 PDF 中的文本保存为纯文本文件</string>
+    <string name="home_about_find_fields">查找扫描件或 PDF 表单中可以填写的位置</string>
+    <string name="home_about_unlock">另存一份副本，以后打开无需密码</string>
+    <string name="msg_no_password">这个 PDF 没有设置密码</string>
+
+    <!-- Search tab -->
+    <string name="home_search_your_files">搜索文件</string>
+    <!-- Accessibility label; %1$s is a past search -->
+    <plurals name="home_search_results">
+        <item quantity="one">在本机找到 %d 条结果</item>
+        <item quantity="other">在本机找到 %d 条结果</item>
+    </plurals>
+    <!-- Search result order -->
+    <string name="home_no_results">没找到匹配的文件</string>
+    <string name="home_no_results_body">检查一下关键词，或只搜文件名的一部分。</string>
+
+    <!-- Settings -->
+    <string name="home_report_problem">问题反馈与功能建议</string>
+    <string name="home_leaving_title">在浏览器里继续？</string>
+    <string name="home_continue">继续</string>
+    <string name="home_leaving_body">接下来的页面会在浏览器中打开。</string>
+
+    <!-- Settings: Preferences -->
+    <string name="home_offer_suggestions">填写表单时提示用过的内容</string>
+    <string name="home_clear_suggestions">清空表单填写建议</string>
+    <!-- Section heading and dialog title (also asked the first time a comment is made) -->
+    <string name="home_author_title">批注署名</string>
+    <string name="home_author_hint">点这里设置批注署名</string>
+    <string name="home_keep_screen_on">保持屏幕常亮</string>
+    <string name="home_keep_screen_on_body">阅读时保持屏幕常亮。30 分钟没有触碰屏幕时，恢复系统熄屏设置。</string>
+    <string name="home_keyboard_shortcuts">键盘快捷键</string>
+    <!-- N, P, Page Down, Page Up, Ctrl+P, Ctrl, + and − are keys on the keyboard -->
+    <string name="home_keyboard_shortcuts_body">接上键盘后，N 或 Page Down 翻到下一页，P 或 Page Up 翻到上一页。方向键滚动，Ctrl+P 打印，Ctrl 加 + 或 − 缩放。</string>
+    <string name="home_status_bar_in_documents">在文档中显示状态栏</string>
+    <string name="home_status_bar_in_documents_body">状态栏随工具栏一起显示。轻点页面将它们收起，就能全屏阅读。</string>
+    <string name="home_search_count">显示搜索结果计数</string>
+    <string name="home_search_count_body">在文档里搜索时，会标出当前是第几条，一共有几条。例如“第 3 条，共 12 条”。</string>
+
+    <!-- Settings: About Artefact -->
+    <!-- %1$s is the app's version, %2$s the engine's version -->
+    <string name="home_version">版本 %1$s（引擎 %2$s）</string>
+    <string name="home_version_copied">已复制版本号</string>
+    <!-- Also the title of the licences screen -->
+    <string name="home_licences">开源许可证</string>
+    <string name="home_source_code">源代码</string>
+    <string name="home_engine">PdfCraft 引擎</string>
+    <!-- Keep the licence names (MIT, Apache-2.0) and the trademark notice -->
+    <string name="home_legal_notice">Artefact 基于 storytold 的 PdfCraft Rust 引擎及 ArtCraft Team 的 Android 版 PdfCraft。采用 MIT 或 Apache-2.0 许可证。Artefact 与 Adobe 无关联。Acrobat 是 Adobe Inc. 的商标。</string>
+
+    <!-- Tool screens: Compress PDF -->
+    <string name="tools_compress_action">压缩</string>
+    <string name="tools_compression_level">压缩级别</string>
+    <string name="tools_compress_high">强力压缩</string>
+    <string name="tools_compress_high_desc">体积最小，图片清晰度较低</string>
+    <string name="tools_compress_medium">均衡压缩</string>
+    <string name="tools_compress_medium_desc">文件大小和图片清晰度兼顾</string>
+    <string name="tools_compress_low">轻度压缩</string>
+    <string name="tools_compress_low_desc">体积稍大，图片最清晰</string>
+
+    <!-- Tool screens: Set password -->
+    <string name="tools_about_passwords">关于密码</string>
+    <string name="tools_protect_intro">加密后会另存一份副本。</string>
+    <string name="tools_unlock_title">这个 PDF 有密码保护</string>
+    <string name="tools_unlock_body">另存副本后，打开时无需密码，也可以自由打印、复制和编辑。</string>
+    <string name="tools_unlock_action">移除密码</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_new_password">新密码 *</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_repeat_password">确认密码 *</string>
+    <string name="tools_password_rule">请输入 6 至 128 个字符，可用字母、数字和符号。空格不可用。</string>
+    <string name="tools_password_mismatch">两次输入的密码不同，请检查。</string>
+    <!-- "Remove password" is the name of a command in the viewer -->
+    <string name="tools_about_passwords_body">副本用 AES-256 加密，密码忘了就无法找回。以后想移除密码时，用密码打开副本，再选“移除密码”。</string>
+
+    <!-- Tool screens: Export PDF -->
+    <string name="tools_export_action">导出</string>
+    <!-- Tab: export as an office document -->
+    <string name="tools_export_document">文档</string>
+    <!-- Tab: export each page as a picture -->
+    <string name="tools_export_image">图片</string>
+    <string name="tools_export_not_allowed">此文档禁止导出文本。可以改为将页面导出成图片。</string>
+    <!-- File formats: product and format names, usually left as they are -->
+    <string name="tools_format_word">Word (docx)</string>
+    <string name="tools_format_rtf">富文本格式（rtf）</string>
+    <string name="tools_format_excel">Excel (xlsx)</string>
+    <string name="tools_format_powerpoint">PowerPoint (pptx)</string>
+    <string name="tools_format_text">纯文本（txt）</string>
+    <string name="msg_no_text_to_export">没找到可导出的文字。可以先用“识别文字”。</string>
+    <string name="tools_format_jpeg">JPEG (jpeg)</string>
+    <string name="tools_format_png">PNG (png)</string>
+
+    <!-- Tool screens: Create PDF -->
+    <string name="tools_create_title">选择要转成 PDF 的文件</string>
+    <string name="tools_browse_files">浏览文件</string>
+    <string name="tools_or_make_new">也可以从头创建</string>
+    <string name="tools_scan_document">扫描文档</string>
+    <string name="tools_create_from_text">输入或粘贴文本</string>
+    <string name="tools_create_action">创建 PDF</string>
+    <string name="tools_text_name">名称（可选）</string>
+    <string name="tools_text_hint">输入或粘贴文字</string>
+
+    <!-- Tool screens: Combine files -->
+    <!-- Title once two or more files are chosen -->
+    <plurals name="tools_file_count">
+        <item quantity="one">%d 个文件</item>
+        <item quantity="other">%d 个文件</item>
+    </plurals>
+    <string name="tools_add_files">添加文件</string>
+    <string name="tools_combine_too_many">一次最多合并 12 个文件，请先移除多余文件。</string>
+    <string name="tools_drag_to_reorder">拖动可调整顺序</string>
+    <!-- Accessibility label; %1$s is the file name -->
+    <string name="tools_remove_file">移除 %1$s</string>
+    <string name="tools_file_removed">已移除文件</string>
+    <string name="tools_combine_as_pdf">合并为 PDF</string>
+    <string name="tools_combine_name_title">给合并后的文件起个名字</string>
+
+    <!-- Tool screens: Crop pages and the scan's crop -->
+    <string name="tools_all_pages">所有页面</string>
+    <string name="tools_current_page">当前页</string>
+    <string name="tools_previous_page">上一页</string>
+    <string name="tools_next_page">下一页</string>
+    <!-- %1$d is the page number -->
+    <string name="tools_page_number">第 %1$d 页</string>
+    <!-- Verb: put the crop back to the whole page -->
+    <string name="tools_reset">重置</string>
+    <!-- Verb (button) and the title of the scan's crop screen -->
+    <string name="tools_crop">裁剪</string>
+    <string name="tools_auto_detect">自动识别</string>
+    <string name="tools_no_crop">不裁剪</string>
+
+    <!-- Tool screens: Scan -->
+    <!-- %1$d is the page shown, %2$d the number of pages -->
+    <string name="tools_page_of">第 %1$d 页，共 %2$d 页</string>
+    <string name="tools_save_pdf">保存 PDF</string>
+    <!-- Accessibility label of the new file's name; %1$s is the name -->
+    <string name="tools_scan_name_description">文件名 %1$s。轻点即可修改。</string>
+    <string name="tools_scan_empty">给要扫描的页面逐一拍照</string>
+    <string name="tools_add_page">添加页面</string>
+    <!-- Verb: take this page's photo again -->
+    <string name="tools_retake">重拍</string>
+    <!-- Looks a scanned page can have -->
+    <string name="tools_filter_original">原图</string>
+    <string name="tools_filter_auto_colour">自动调色</string>
+    <string name="tools_filter_grayscale">灰度</string>
+    <string name="tools_filter_whiteboard">白板</string>
+    <string name="tools_filter_light_text">增强浅色文字</string>
+
+    <!-- App dialogs: the first comment's name prompt -->
+    <!-- Verb: go on without entering a name -->
+    <string name="root_skip">跳过</string>
+    <string name="root_author_prompt_body">填个名字，之后添加批注时会显示这个署名。你可以随时在设置里修改。</string>
+
+    <!-- App dialogs: a file that can't be written back -->
+    <string name="root_read_only_title">只读文件</string>
+    <!-- Verb: throw the changes away -->
+    <string name="root_discard">放弃</string>
+    <!-- %1$s is the file name -->
+    <string name="root_read_only_body">原文件“%1$s”无法写入。另存一份副本，就能保留这次改动。</string>
+
+    <!-- App dialogs: a link in a document -->
+    <string name="root_open_link_title">打开网页</string>
+    <!-- %1$s is the web site's address -->
+    <string name="root_open_link_body">要在浏览器中打开 %1$s 吗？</string>
+
+    <!-- App dialogs: bookmarks and Reading Mode -->
+    <string name="root_delete_bookmarks_title">删除所有书签？</string>
+    <string name="root_delete_all">全部删除</string>
+    <string name="root_delete_bookmarks_body">此文档的所有书签都将被删除。</string>
+    <string name="root_reading_mode_title">阅读模式</string>
+    <!-- "Continuous", "Single page" and "View settings" are names shown in the viewer -->
+    <string name="root_reading_mode_body">这个工具需要直接在原页面上操作。请到“视图设置”切换为“连续滚动”或“单页”，再试一次。</string>
+
+    <!-- App dialogs: a password-protected file -->
+    <string name="root_enter_password">输入密码</string>
+    <!-- %1$s is the file name (shown in italics) -->
+    <string name="root_password_body">“%1$s”有密码保护，输入密码后才能打开。</string>
+
+    <!-- Open-source licences: the parts that are not names -->
+    <string name="root_licence_pdfcraft">PdfCraft（引擎与应用）</string>
+    <string name="root_licence_pdfcraft_terms">MIT 或 Apache-2.0，由 storytold、ArtCraft Team 及贡献者提供</string>
+    <string name="root_licence_wordcraft">WordCraft（Word 引擎）</string>
+    <string name="root_licence_deckcraft">DeckCraft（幻灯片引擎）</string>
+    <string name="root_licence_gridcraft">GridCraft（电子表格引擎）</string>
+    <string name="root_licence_lightcraft">LightCraft（照片引擎）</string>
+    <string name="root_licence_wordcraft_terms">MIT 或 Apache-2.0，由 storytold 及贡献者提供</string>
+    <string name="root_licence_lucide">Lucide 图标</string>
+    <string name="root_licence_dancing_script">Dancing Script 字体（用于键盘输入的签名）</string>
+    <string name="root_licence_foxit">Foxit 字体（用于未嵌入标准字体的 PDF）</string>
+    <string name="root_licence_cmaps">Adobe CMap 资源（用于读取中日韩文 PDF）</string>
+    <string name="root_licence_ocrs">文本识别模型（ocrs）</string>
+    <string name="root_licence_ocrs_terms">CC-BY-SA-4.0，由 Robert Knight 提供，使用 HierText 训练</string>
+    <string name="root_licence_rust">hayro、lopdf、boa 及引擎的其他 Rust 依赖</string>
+    <string name="root_licence_rust_terms">MIT、Apache-2.0 及兼容许可证，详见源代码中的 NOTICE</string>
+
+    <!-- Shared controls -->
+    <!-- Accessibility label of the area behind a bottom sheet -->
+    <string name="ui_close_sheet">关闭面板</string>
+    <string name="ui_show_password">显示密码</string>
+    <string name="ui_hide_password">隐藏密码</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer: bars, page overlays, Read aloud, voice comments, Organize pages -->
+    <!-- ================================================================== -->
+    <!-- Viewer: the bottom quick toolbar's shortcut chips -->
+
+    <!-- Viewer: the top bar and its Undo menu -->
+    <!-- Translator note: what Undo and Redo would take back while drawing; shown after "Undo" / "Redo" (viewer_undo_named). -->
+    <string name="viewer_undo_drawing">绘制</string>
+    <!-- Translator note: accessibility label of the Undo button that opens a small Undo / Redo menu. -->
+    <string name="viewer_undo_or_redo">撤销或重做</string>
+    <!-- Translator note: %1$s is what would be undone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_undo_named">撤销%1$s</string>
+    <!-- Translator note: %1$s is what would be redone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_redo_named">重做%1$s</string>
+    <string name="viewer_find_in_document">在文档中搜索</string>
+
+    <!-- Viewer: Find in the top bar -->
+    <!-- Translator note: accessibility label of the arrow that closes Find. -->
+    <string name="viewer_collapse">收起</string>
+    <!-- Translator note: go to the previous search result. -->
+    <string name="viewer_find_previous">上一条</string>
+    <!-- Translator note: go to the next search result. -->
+    <string name="viewer_find_next">下一条</string>
+
+    <!-- Viewer: the quick toolbar's handle and the tool sub-toolbars -->
+    <!-- Translator note: accessibility label of the button that picks a tool's colour. -->
+    <string name="viewer_colour">颜色</string>
+
+    <!-- Viewer: the hint a tool shows when it starts -->
+    <string name="viewer_hint_highlight">划过想要高亮的文字</string>
+    <string name="viewer_hint_underline">划过文字即可加下划线</string>
+    <string name="viewer_hint_strikethrough">划过文字即可加删除线</string>
+    <string name="viewer_hint_draw">单指绘制，双指滚动</string>
+    <string name="viewer_hint_comment">轻点页面上想加批注的位置</string>
+    <string name="viewer_hint_text">轻点页面，添加文本</string>
+    <string name="viewer_hint_fill_sign">轻点想填写的位置</string>
+
+    <!-- Viewer: Add image sheet -->
+    <string name="viewer_add_image">添加图片</string>
+    <string name="viewer_image_from_photos">从相册选照片</string>
+    <string name="viewer_image_from_camera">用相机拍摄</string>
+
+    <!-- Viewer: the green banner a finished job leaves -->
+    <!-- Translator note: accessibility label of the X that closes the banner. -->
+    <string name="viewer_close">关闭</string>
+
+    <!-- Viewer: the scrubber and Go to page -->
+    <!-- Translator note: %1$d is the current page number, %2$d the number of pages. -->
+    <string name="viewer_page_of">第 %1$d 页，共 %2$d 页</string>
+    <string name="viewer_go_to_page">跳转到指定页</string>
+    <!-- Translator note: the range of page numbers that can be entered; %1$d is the last page. -->
+    <string name="viewer_go_to_page_range">1–%1$d</string>
+    <string name="viewer_enter_page_number">输入页码</string>
+    <!-- Translator note: link back to the page the last jump came from; %1$d is its number. -->
+    <string name="viewer_back_to_page">返回第 %1$d 页</string>
+
+    <!-- Viewer: the menu by selected text -->
+    <string name="viewer_add_comment">添加批注</string>
+    <string name="viewer_strikethrough">删除线</string>
+    <string name="viewer_edit_text">编辑文本</string>
+    <string name="viewer_zoom_in">放大</string>
+    <string name="viewer_zoom_out">缩小</string>
+    <string name="viewer_search_count">第 %1$d 条，共 %2$d 条</string>
+    <string name="viewer_read_from_here">从这里开始朗读</string>
+    <string name="viewer_copy_text">复制文本</string>
+    <string name="viewer_translate">翻译</string>
+    <string name="sheet_open_link">打开链接</string>
+    <string name="msg_link_not_followed">无法在应用内打开这个链接指向的文件</string>
+    <!-- Translator note: accessibility labels of the two handles at the ends of selected text. -->
+    <string name="viewer_selection_start">选中文本的起点</string>
+    <string name="viewer_selection_end">选中文本的终点</string>
+
+    <!-- Viewer: typing a note, a reply or free text -->
+    <string name="viewer_write_note">写条批注</string>
+    <string name="viewer_write_reply">写条回复</string>
+    <!-- Translator note: placeholder in the box where text is typed onto the page. -->
+    <string name="viewer_add_text">添加文本</string>
+
+    <!-- Viewer: Reading Mode -->
+    <string name="viewer_reading_hint">双指张开或轻点两下，可以放大文字。</string>
+    <string name="viewer_reading_no_text">这一页没有能重新排版的文字。</string>
+
+    <!-- Read Aloud: the player -->
+    <string name="read_aloud_no_voice">手机上还没有可用的朗读语音。请先在系统设置中启用文字转语音。</string>
+    <string name="read_aloud_read_again">再读一遍</string>
+    <string name="read_aloud_back_15">快退 15 秒</string>
+    <string name="read_aloud_forward_15">快进 15 秒</string>
+    <string name="read_aloud_stop_reading">停止朗读</string>
+    <string name="read_aloud_system_default">跟随系统（%1$s）</string>
+    <string name="read_aloud_language_selected">使用中</string>
+    <string name="read_aloud_languages_loading">正在查找可用的朗读语言…</string>
+    <string name="settings_read_aloud_language">朗读语言</string>
+    <string name="settings_read_aloud_language_body">文档会用你选的语言朗读。</string>
+    <string name="settings_language">应用语言</string>
+    <string name="settings_language_body">选择应用里显示的语言。</string>
+    <string name="settings_language_system">跟随系统（%1$s）</string>
+    <string name="settings_open_in_night_mode">文档默认用夜间模式</string>
+    <string name="settings_open_in_night_mode_body">每次打开 PDF 或其他文档时，自动开启夜间模式。</string>
+    <!-- bars: a name under each tool's glyph -->
+    <string name="settings_toolbar_labels">工具栏文字</string>
+    <string name="settings_toolbar_labels_body">在各栏图标下方显示工具名称。</string>
+    <string name="settings_home_categories">主屏幕分类</string>
+    <string name="settings_home_categories_body">选择主屏幕显示哪些分类及其顺序。全部关闭可获得没有分类标签的简洁主屏幕。</string>
+    <string name="home_category_move_up">上移</string>
+    <string name="home_category_move_down">下移</string>
+    <string name="viewer_night_mode_on">已切换到夜间模式</string>
+    <string name="viewer_night_mode_off">已退出夜间模式</string>
+    <!-- Translator note: opens the choice of the language the voice reads in. -->
+    <string name="read_aloud_speed">播放速度</string>
+    <string name="sheet_not_found">未找到</string>
+    <string name="read_aloud_choose_language">选择语言</string>
+    <string name="read_aloud_voice_settings">语音设置</string>
+
+    <!-- Voice comments: recording -->
+    <string name="voice_record_comment">录制语音批注</string>
+    <string name="voice_mic_failed">麦克风打不开，可能有其他应用正在使用。</string>
+    <string name="voice_nothing_recorded">没录到声音。</string>
+    <string name="voice_limit_warning">每次最多录 30 分钟，到时会自动停止。</string>
+    <string name="voice_recording">正在录音…</string>
+    <string name="voice_playing">正在播放…</string>
+    <string name="voice_listen_first">先听一下录音，再提交</string>
+    <string name="voice_stop_recording">停止录音</string>
+    <string name="voice_record_again">重新录音</string>
+
+    <!-- Voice comments: playing one back in its panel -->
+    <string name="voice_cannot_play">这段录音无法播放。</string>
+    <string name="voice_play_audio">播放音频</string>
+    <!-- Translator note: the type of a comment as comment lists name it. -->
+    <string name="voice_comment_kind">语音批注</string>
+
+    <!-- Voice comments: the microphone was refused before -->
+    <string name="voice_mic_title">允许访问麦克风？</string>
+    <string name="voice_mic_rationale">录语音批注时要用麦克风。可以在应用设置中开启权限。</string>
+    <string name="voice_open_settings">打开设置</string>
+    <string name="voice_not_now">暂不</string>
+
+    <!-- Pages: the grid of pages and organizing -->
+    <string name="pages_title">页面</string>
+    <!-- Translator note: the title while organizing; %1$d is how many pages are ticked. -->
+    <plurals name="pages_selected_count">
+        <item quantity="one">已选 %1$d 页</item>
+        <item quantity="other">已选 %1$d 页</item>
+    </plurals>
+    <!-- Translator note: accessibility label of a page's thumbnail; %1$d is its number. -->
+    <string name="pages_page">第 %1$d 页</string>
+    <string name="pages_insert_page">插入页面</string>
+    <string name="pages_extract">提取</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the left. Keep it short. -->
+    <string name="pages_rotate_left">左转</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the right. Keep it short. -->
+    <string name="pages_rotate_right">右转</string>
+    <!-- Translator note: Edit PDF, as the pages bar names it. Keep it short. -->
+    <string name="pages_edit">编辑</string>
+
+    <!-- Pages: Insert sheet (where the new pages go, and what they are) -->
+    <string name="pages_insert">插入</string>
+    <string name="pages_at_start">文档开头</string>
+    <string name="pages_at_end">文档末尾</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_after_page">第 %1$d 页后</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_before_page">第 %1$d 页前</string>
+    <string name="pages_blank_page">空白页</string>
+    <string name="pages_from_file">从其他文件插入</string>
+    <string name="pages_from_scan">从扫描件插入</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer's sheets: More, comments, lists, page menu, digital signatures -->
+    <!-- ================================================================== -->
+    <!-- Digital signatures: placing the signature box on a page -->
+    <string name="sign_place_hint">用手指在要签名的位置拖出一个框</string>
+
+    <!-- Digital signatures: the Sign with a digital ID screen -->
+    <string name="sign_section_id">数字证书</string>
+    <!-- Translator note: .p12 and .pfx are file extensions; keep them as they are -->
+    <string name="sign_no_id">还没有数字证书。你可以导入现有的 .p12 或 .pfx 文件，也可以新建一个。</string>
+    <string name="sign_add_id_file">导入数字证书</string>
+    <!-- Translator note: both a button and the title of the screen it opens -->
+    <string name="sign_create_id">新建数字证书</string>
+    <string name="sign_section_appearance">外观</string>
+    <!-- Translator note: how the signature looks: only the signer's name and the date -->
+    <string name="sign_look_name">仅显示姓名</string>
+    <!-- Translator note: how the signature looks: the signer's name typed in a script font -->
+    <string name="sign_look_typed">手写字体</string>
+    <!-- Translator note: how the signature looks: the signature the reader drew in Fill & Sign -->
+    <string name="sign_look_drawn">我的签名</string>
+    <string name="sign_look_name_about">在签名框里显示姓名和日期。</string>
+    <string name="sign_look_typed_about">用手写字体显示签名，再在旁边标上姓名和日期。</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_about">使用“填写和签名”里保存的签名，旁边会标上姓名和日期。</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_missing">先到“填写和签名”里存一份签名。</string>
+    <string name="sign_section_reason">签署原因（选填）</string>
+    <string name="sign_reason_hint">例如“我同意这份文件的内容”</string>
+    <string name="sign_section_location">签署地点（选填）</string>
+    <string name="sign_location_hint">城市或地点</string>
+    <!-- Translator note: %1$s is the name on the digital ID -->
+    <string name="sign_section_password">%1$s 的证书密码</string>
+    <!-- Translator note: the hint in the password field, and the title of the dialog asking for the password of a digital ID file being added -->
+    <string name="sign_id_password">数字证书密码</string>
+    <string name="sign_saves_note">签名时也会保存文档。签名后如果有改动，打开文档的人可以在签名详情里看到。</string>
+
+    <!-- Digital signatures: a digital ID in the list -->
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_expired">证书已于 %1$s 过期。</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_not_yet_valid">证书将于 %1$s 生效。</string>
+    <string name="sign_id_self_signed">自签名</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_id_issued_by">由 %1$s 签发</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_valid_until">有效期至 %1$s</string>
+    <!-- Translator note: accessibility label of the delete button. %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_description">移除 %1$s 的数字证书</string>
+    <string name="sign_remove_id_title">移除数字证书？</string>
+    <string name="sign_remove">移除</string>
+    <!-- Translator note: %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_message">Artefact 会移除 %1$s 的数字证书。用它签过的文档仍保留原有签名。</string>
+
+    <!-- Digital signatures: the password of a digital ID file being added -->
+    <string name="sign_add">添加</string>
+    <!-- Translator note: %1$s is the file's name -->
+    <string name="sign_id_password_prompt">请输入“%1$s”的密码。</string>
+
+    <!-- Digital signatures: the Create a digital ID screen -->
+    <string name="sign_create_about">这里生成的是自签名证书，用它签名后，可以查出文档有没有被改动。需要让他人验证签名人身份时，请使用组织或证书颁发机构发放的证书。</string>
+    <string name="sign_section_name">姓名</string>
+    <string name="sign_section_email">邮箱（选填）</string>
+    <!-- Translator note: an example email address shown in the empty field -->
+    <string name="sign_email_hint">name@example.com</string>
+    <string name="sign_section_organisation">机构（选填）</string>
+    <string name="sign_organisation_hint">公司或机构名称</string>
+    <string name="sign_password_hint">至少 8 个字符</string>
+    <string name="sign_password_again">确认密码</string>
+    <string name="sign_password_short">密码至少需要 8 个字符。</string>
+    <string name="sign_password_mismatch">两次输入的密码不一致。</string>
+    <string name="sign_password_note">请记好密码，每次签名都要输入。Artefact 无法找回密码。</string>
+
+    <!-- Digital signatures: tapping an empty signature field -->
+    <string name="sign_add_your_signature">添加签名</string>
+
+    <!-- Digital signatures: the Signatures sheet -->
+    <string name="sign_signatures">签名</string>
+    <string name="sign_none">此文档没有签名。</string>
+    <string name="sign_unknown_signer">未知签名者</string>
+    <string name="sign_empty_field">待签名</string>
+    <!-- Translator note: a certifying signature, one that says which changes the document still allows -->
+    <string name="sign_certified">已认证</string>
+    <string name="sign_add_signature">添加数字签名</string>
+    <string name="sign_status_unsigned">尚未签名</string>
+    <string name="sign_read_only_document">这是只读文档，无法添加签名。</string>
+    <string name="sign_status_valid">有效</string>
+    <string name="sign_status_invalid">无效</string>
+    <!-- Translator note: the signature is intact, but the signer isn't among the trusted ones -->
+    <string name="sign_status_unknown">签名者身份待验证</string>
+
+    <!-- Digital signatures: a signature's details -->
+    <!-- Translator note: %1$s is the reason the signer gave -->
+    <string name="sign_detail_reason">签署原因：%1$s</string>
+    <!-- Translator note: %1$s is the place the signer gave -->
+    <string name="sign_detail_location">签署地点：%1$s</string>
+    <string name="sign_detail_cert_self_signed">使用自签名证书</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_detail_cert_issued_by">证书由 %1$s 签发</string>
+    <!-- Translator note: %1$s is the date the certificate stops being valid -->
+    <string name="sign_detail_valid_until">有效期至 %1$s</string>
+    <string name="sign_detail_certified_no_changes">已认证，禁止修改文档</string>
+    <string name="sign_detail_certified_forms">已认证，允许填写表单</string>
+    <string name="sign_detail_certified_comments">已认证，允许填写表单和添加批注</string>
+    <string name="sign_detail_changes_none">签名后无改动</string>
+    <string name="sign_detail_changes_allowed">签名后仅有允许范围内的改动</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_allowed_list">签名后仅有允许范围内的改动（%1$s）</string>
+    <string name="sign_detail_changes_disallowed">签名后有超出允许范围的改动</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_disallowed_list">签名后有超出允许范围的改动（%1$s）</string>
+    <string name="sign_field_unsigned">这里还没有签名。</string>
+    <!-- Translator note: a button that shows the signature on its page -->
+    <string name="sign_go_to">查看签名位置</string>
+    <string name="sign_stop_trusting">取消信任</string>
+    <string name="sign_trust">信任此签名者</string>
+
+    <!-- Viewer sheets: More -->
+    <string name="sheet_stored_on_device">保存在本机</string>
+    <!-- Translator note: the file can't be changed -->
+    <string name="sheet_read_only">只读</string>
+    <string name="sheet_print">打印</string>
+    <string name="sheet_add_star">收藏</string>
+    <string name="sheet_remove_star">取消收藏</string>
+    <string name="sheet_view_settings">视图设置</string>
+    <string name="sheet_toolbars">工具栏</string>
+    <string name="sheet_bars_beside">在页面旁边</string>
+    <string name="sheet_bars_over">浮于页面上</string>
+    <string name="sheet_pages">页面</string>
+    <string name="sheet_attachments">附件</string>
+    <string name="sheet_bookmarks_contents">书签和目录</string>
+    <string name="sheet_comment_list">批注列表</string>
+    <string name="sheet_add_bookmark">添加书签</string>
+    <string name="sheet_remove_bookmark">移除书签</string>
+    <string name="sheet_export_as">导出为…</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_undo_action">撤销%1$s</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_redo_action">重做%1$s</string>
+
+    <!-- Viewer sheets: View settings -->
+    <string name="sheet_continuous">连续滚动</string>
+    <string name="sheet_single_page">单页</string>
+    <string name="sheet_two_pages">双页</string>
+    <string name="sheet_reading_mode">阅读模式</string>
+    <string name="sheet_night_mode">夜间模式</string>
+    <string name="sheet_lock_brightness">锁定亮度</string>
+
+    <!-- More menu: the small headings that group its rows -->
+    <string name="menu_section_page">页面</string>
+    <string name="menu_section_file">文件</string>
+
+    <!-- Viewer sheets: Bookmarks & Table of Contents -->
+    <!-- Translator note: the tab with the document's table of contents -->
+    <string name="sheet_tab_contents">目录</string>
+    <!-- Translator note: the tab with the reader's own bookmarks -->
+    <string name="sheet_tab_bookmarks">书签</string>
+    <string name="sheet_no_contents">这份文档没有目录。</string>
+    <string name="sheet_up_level">返回上一级</string>
+    <!-- Translator note: accessibility label. %1$s is the title of an entry in the table of contents -->
+    <string name="sheet_expand_entry">展开“%1$s”</string>
+    <string name="sheet_bookmarks_empty">给常看的页面加个书签，下次可以从这里直接跳过去。</string>
+    <string name="sheet_add_a_bookmark">添加书签</string>
+    <string name="sheet_bookmark_name_invalid">这个名称不可用，请换一个。</string>
+    <!-- Translator note: %1$s is the bookmark's name -->
+    <string name="sheet_bookmark_removed">已移除书签“%1$s”</string>
+    <string name="sheet_delete_all">全部删除</string>
+    <!-- Translator note: %1$d is a page number -->
+    <string name="sheet_page">第 %1$d 页</string>
+
+    <!-- Viewer sheets: More tools -->
+
+    <!-- Viewer sheets: file sizes -->
+    <plurals name="sheet_size_bytes">
+        <item quantity="one">%1$d 字节</item>
+        <item quantity="other">%1$d 字节</item>
+    </plurals>
+    <!-- Translator note: %1$.1f is a number with one decimal; KB is kilobytes -->
+    <string name="sheet_size_kb">%1$.1f KB</string>
+    <!-- Translator note: %1$.1f is a number with one decimal; MB is megabytes -->
+    <string name="sheet_size_mb">%1$.1f MB</string>
+
+    <!-- Comment List -->
+    <string name="comments_title">批注</string>
+    <string name="comments_none">没有批注</string>
+    <!-- Translator note: replies aren't counted; a thread is a comment with its replies -->
+    <plurals name="comments_threads">
+        <item quantity="one">%1$d 条批注</item>
+        <item quantity="other">%1$d 条批注</item>
+    </plurals>
+    <!-- Translator note: accessibility labels of a page's fold button -->
+    <string name="comments_expand">展开</string>
+    <string name="comments_collapse">收起</string>
+    <string name="comments_copy_text">复制文本</string>
+    <string name="comments_edit">编辑批注</string>
+    <!-- Translator note: adds text to a comment that has none -->
+    <string name="comments_add">添加批注</string>
+    <!-- Translator note: the author shown for a comment without one -->
+    <string name="comments_guest">访客</string>
+    <string name="comments_options">批注选项</string>
+    <!-- Translator note: a button under a comment thread -->
+    <string name="comments_reply">回复</string>
+    <!-- Translator note: the hint in the empty reply box -->
+    <string name="comments_reply_hint">写条回复</string>
+    <!-- Translator note: accessibility label of the commenter's picture -->
+    <string name="comments_avatar">头像</string>
+    <string name="comments_empty_title">添加第一条批注</string>
+    <string name="comments_empty_body">加过的批注都可以在这里找到。</string>
+
+    <!-- Comment List: what a comment did, in italics under its author -->
+    <string name="comments_action_highlighted">标亮了文字</string>
+    <string name="comments_action_underlined">添加了下划线</string>
+    <string name="comments_action_struck_out">添加了删除线</string>
+    <string name="comments_action_freehand">做了手绘标记</string>
+    <string name="comments_action_arrow">画了箭头</string>
+    <string name="comments_action_line">画了直线</string>
+    <string name="comments_action_rectangle">画了矩形</string>
+    <string name="comments_action_oval">画了椭圆</string>
+    <string name="comments_action_cloud">画了云形</string>
+    <string name="comments_action_polygon">画了多边形</string>
+    <string name="comments_action_joined_lines">画了折线</string>
+    <string name="comments_action_stamp">盖了章</string>
+    <string name="comments_action_note">添加了便笺</string>
+    <string name="comments_action_callout">加了引线批注</string>
+    <string name="comments_action_text_box">添加了文本框</string>
+    <string name="comments_action_replacement">建议替换文本</string>
+    <string name="comments_action_insertion">建议插入文本</string>
+    <string name="comments_action_voice">录制了语音批注</string>
+    <string name="comments_action_other">添加了批注</string>
+
+    <!-- Comment panel -->
+    <string name="comments_previous">上一条批注</string>
+    <string name="comments_next">下一条批注</string>
+    <!-- Translator note: which comment thread is shown: %1$d is its number, %2$d how many there are -->
+    <string name="comments_position">第 %1$d 条，共 %2$d 条</string>
+    <string name="comments_opacity">不透明度</string>
+    <string name="comments_line_thickness">线条粗细</string>
+
+    <!-- Comment panel: moving a selected comment (accessibility labels) -->
+    <string name="comments_move">移动批注</string>
+    <string name="comments_resize">调整批注大小</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Translator note: the list style with no bullets or numbers -->
+    <string name="lists_none">无</string>
+
+    <!-- Page menu (long press on a page) -->
+    <string name="page_menu_add_comment">添加批注</string>
+    <string name="page_menu_add_text">添加文本</string>
+    <string name="page_menu_add_image">添加图片</string>
+
+    <!-- ================================================================== -->
+    <!-- Editing tools: Edit PDF, Fill &amp; Sign, comment tools, the quick toolbar, forms -->
+    <!-- ================================================================== -->
+    <!-- Bottom toolbar: short tool names under the icons (keep them short; two lines at most) -->
+    <!-- Note: the Set password tool's short name on the toolbar -->
+    <string name="toolbar_label_password">密码</string>
+    <string name="toolbar_label_combine">合并</string>
+    <string name="toolbar_label_compress">压缩</string>
+    <string name="toolbar_label_organize">整理</string>
+    <string name="toolbar_label_crop">裁剪</string>
+    <!-- Note: the Recognize text tool's short name on the toolbar -->
+    <string name="toolbar_label_recognize">识别</string>
+    <string name="toolbar_label_find_fields">查找填写项</string>
+    <string name="tool_find_fields">查找表单里的可填写项</string>
+    <string name="msg_busy_finding_fields">正在查找可填写的位置…</string>
+    <string name="msg_no_fields_found">这份文档里没找到可填写的位置</string>
+    <plurals name="msg_fields_found">
+        <item quantity="one">找到 %1$d 处可以填写的位置，轻点一处就能填写。</item>
+        <item quantity="other">找到 %1$d 处可以填写的位置，轻点一处就能填写。</item>
+    </plurals>
+    <!-- Note: the tool that types text onto the page, as named on the toolbar -->
+    <string name="toolbar_label_add_text">添加文本</string>
+    <!-- Note: the same tool's name in More tools, and its one sub-tool (text typed onto the page) -->
+    <string name="toolbar_tool_text">文本</string>
+
+    <!-- Customize toolbar: moving tools between the bottom toolbar and More tools -->
+    <string name="toolbar_save">保存工具栏</string>
+    <!-- Note: %1$d is how many tools fit on the toolbar (6 to 8) -->
+    <plurals name="toolbar_customize_hint">
+        <item quantity="one">拖动以重新排序。程序坞可容纳 %1$d 个。</item>
+        <item quantity="other">拖动以重新排序。程序坞可容纳 %1$d 个。</item>
+    </plurals>
+    <!-- Note: heading over the tools that are on the bottom toolbar -->
+    <string name="toolbar_section_toolbar">工具栏</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+    <string name="toolbar_tool_on_bar">%1$s，在工具栏中</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+
+    <!-- Highlight tool: marking text -->
+    <string name="toolbar_strikethrough">删除线</string>
+    <!-- Note: "More tools" and "Recognize text" are the names of the menu and the tool -->
+    <string name="toolbar_no_text_to_mark">这页没有可标记的文字。可以先试试“更多工具”里的“识别文字”。</string>
+
+    <!-- Draw tool -->
+    <string name="toolbar_draw_freeform">自由绘制</string>
+    <string name="toolbar_line_thickness">线条粗细</string>
+    <!-- Note: a setting that turns hand-drawn strokes into clean lines, boxes, ovals and polygons -->
+    <string name="toolbar_snap_to_shape">手绘转图形</string>
+    <string name="toolbar_snap_on">已开启手绘转图形</string>
+    <string name="toolbar_snap_off">已关闭手绘转图形</string>
+    <!-- Note: spoken for each of the seven line widths; %1$d is 1 (thinnest) to 7 -->
+    <string name="toolbar_stroke_width">线条粗细 %1$d</string>
+
+    <!-- Comment tool -->
+    <string name="toolbar_text_comment">文字批注</string>
+    <string name="toolbar_voice_comment">语音批注</string>
+
+    <!-- Text tool -->
+    <string name="toolbar_text_size">字号</string>
+    <!-- Note: a text size in points; %1$d is the number -->
+    <string name="toolbar_text_size_pt">%1$d pt</string>
+
+    <!-- Colour picker of the comment tools -->
+    <string name="toolbar_color_highlight">高亮颜色</string>
+    <string name="toolbar_color_underline">下划线颜色</string>
+    <string name="toolbar_color_strikethrough">删除线颜色</string>
+    <string name="toolbar_color_drawing">画笔颜色</string>
+    <string name="toolbar_color_text">文本颜色</string>
+    <string name="toolbar_color_comment">批注颜色</string>
+    <string name="toolbar_opacity">不透明度</string>
+    <!-- Note: spoken for the opacity slider; %1$d is a percentage from 25 to 100 -->
+    <string name="toolbar_opacity_percent">不透明度 %1$d%%</string>
+
+    <!-- Colour names, spoken for the colour swatches -->
+    <string name="prefs_color_blue">蓝色</string>
+    <string name="prefs_color_green">绿色</string>
+    <string name="prefs_color_yellow">黄色</string>
+    <string name="prefs_color_orange">橙色</string>
+    <string name="prefs_color_red">红色</string>
+    <string name="prefs_color_purple">紫色</string>
+    <string name="prefs_color_light_blue">浅蓝色</string>
+    <string name="prefs_color_light_green">浅绿色</string>
+    <string name="prefs_color_light_yellow">浅黄色</string>
+    <string name="prefs_color_light_orange">浅橙色</string>
+    <string name="prefs_color_pink">粉色</string>
+    <string name="prefs_color_light_purple">浅紫色</string>
+    <string name="prefs_color_white">白色</string>
+    <string name="prefs_color_pale_grey">淡灰色</string>
+    <string name="prefs_color_light_grey">浅灰色</string>
+    <string name="prefs_color_medium_grey">中灰色</string>
+    <string name="prefs_color_dark_grey">深灰色</string>
+    <string name="prefs_color_black">黑色</string>
+    <string name="prefs_color_cyan">青色</string>
+
+    <!-- Edit PDF: the bottom bar with nothing selected -->
+    <string name="edit_add_text">添加文本</string>
+    <string name="edit_add_image">添加图片</string>
+    <string name="edit_tap_for_text">轻点页面上想加文字的位置</string>
+    <string name="edit_tap_for_image">轻点页面上想放图片的位置</string>
+
+    <!-- Edit PDF: formatting a paragraph -->
+    <string name="edit_bold">加粗</string>
+    <string name="edit_italic">斜体</string>
+    <!-- Note: the underline text style, not the Underline comment tool -->
+    <string name="edit_underline">下划线</string>
+    <string name="edit_text_size">字号</string>
+    <!-- Note: %1$d is a text size in points -->
+    <string name="edit_text_size_pt">字号 %1$d pt</string>
+    <string name="edit_font">字体</string>
+    <string name="edit_colour">颜色</string>
+    <string name="edit_align_text">文本对齐</string>
+    <!-- Note: bulleted and numbered lists -->
+    <string name="edit_list">列表</string>
+
+    <!-- Edit PDF: fonts (generic kinds of typeface, not font names) -->
+    <!-- Note: the paragraph's own font, as it was in the PDF -->
+    <string name="edit_font_original">原字体</string>
+    <string name="edit_font_sans">无衬线字体</string>
+    <string name="edit_font_serif">衬线字体</string>
+    <string name="edit_font_mono">等宽字体</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Note: spoken for the list style buttons; "None" is no list (plain paragraphs) -->
+    <string name="edit_list_desc_none">不使用列表</string>
+    <string name="edit_list_desc_bullet">项目符号列表</string>
+    <string name="edit_list_desc_dash">短横线列表</string>
+    <string name="edit_list_desc_number">数字编号列表</string>
+    <!-- Note: a list numbered a., b., c. -->
+    <string name="edit_list_desc_lower">小写字母编号列表</string>
+    <!-- Note: a list numbered A., B., C. -->
+    <string name="edit_list_desc_upper">大写字母编号列表</string>
+    <!-- Note: a list numbered i., ii., iii. -->
+    <string name="edit_list_desc_roman">罗马数字编号列表</string>
+
+    <!-- Edit PDF: text alignment -->
+    <string name="edit_align_left">左对齐</string>
+    <string name="edit_align_right">右对齐</string>
+    <string name="edit_align_center">居中对齐</string>
+    <string name="edit_align_justify">两端对齐</string>
+
+    <!-- Edit PDF: the menu over a selected paragraph or picture -->
+    <string name="edit_edit_text">编辑文本</string>
+    <string name="edit_select_all">全选</string>
+    <!-- Note: spoken for the box where a paragraph's text is typed -->
+    <string name="edit_paragraph_text">段落文本</string>
+    <!-- Note: rotate the picture a quarter turn -->
+    <string name="edit_turn_left">向左旋转</string>
+    <string name="edit_turn_right">向右旋转</string>
+
+    <!-- Fill & Sign: what a tap places -->
+    <string name="fill_element_text">文本</string>
+    <!-- Note: an X mark -->
+    <string name="fill_element_cross">叉号</string>
+    <string name="fill_element_check">勾号</string>
+    <string name="fill_element_dot">圆点</string>
+    <string name="fill_element_box">圆角框</string>
+    <!-- Note: a straight line (a shape), as on a form to strike something out -->
+    <string name="fill_element_line">直线</string>
+    <string name="fill_element_signature">签名</string>
+    <string name="fill_element_initials">姓名缩写</string>
+
+    <!-- Fill & Sign: the toolbar -->
+    <string name="fill_add_text">添加文本</string>
+    <string name="fill_add_cross">添加叉号</string>
+    <string name="fill_add_check">添加勾号</string>
+    <string name="fill_add_dot">添加圆点</string>
+    <string name="fill_add_box">添加圆角框</string>
+    <!-- Note: a straight line (a shape) -->
+    <string name="fill_add_line">添加直线</string>
+    <string name="fill_sign_or_initials">添加签名或姓名缩写</string>
+
+    <!-- Fill & Sign: the Sign panel -->
+    <string name="fill_add_signature">添加签名</string>
+    <string name="fill_add_initials">添加姓名缩写</string>
+    <string name="fill_your_signature">你的签名</string>
+    <string name="fill_your_initials">你的姓名缩写</string>
+    <string name="fill_clear_signature">清除已保存的签名</string>
+    <string name="fill_clear_initials">清除已保存的姓名缩写</string>
+    <string name="fill_tap_place_signature">轻点要签名的位置</string>
+    <string name="fill_tap_place_initials">轻点要放姓名缩写的位置</string>
+
+    <!-- Fill & Sign: making a signature or initials -->
+    <string name="fill_create_signature">新建签名</string>
+    <string name="fill_create_initials">新建姓名缩写</string>
+    <string name="fill_draw_signature_first">请先手写签名</string>
+    <string name="fill_draw_initials_first">请先手写姓名缩写</string>
+    <!-- Note: tab: draw the signature with a finger -->
+    <string name="fill_tab_draw">手写</string>
+    <!-- Note: tab: take the signature from a picture -->
+    <string name="fill_tab_image">图片</string>
+    <string name="fill_draw_signature_here">在这里签名</string>
+    <string name="fill_draw_initials_here">在这里写下姓名缩写</string>
+    <string name="fill_save_to_device">保存到本机</string>
+
+    <!-- Fill & Sign: the menu over a placed element -->
+    <string name="fill_smaller">缩小</string>
+    <string name="fill_bigger">放大</string>
+    <string name="fill_colour">颜色</string>
+
+    <!-- Form fields: the top bar while a field is filled in -->
+    <!-- Note: empties the field being filled in -->
+    <string name="forms_reset">重置</string>
+    <string name="forms_previous_field">上一项</string>
+    <string name="forms_next_field">下一项</string>
+
+    <!-- ================================================================== -->
+    <!-- Messages: notices at the bottom of the screen, progress, errors -->
+    <!-- ================================================================== -->
+    <!-- Messages: opening documents -->
+    <string name="msg_engine_not_started">Artefact 无法启动。</string>
+    <string name="msg_file_moved">文件可能已被移动或删除。</string>
+    <string name="msg_opened_own_copy">已打开本地副本。要改原件，请回到原来的应用重新打开。</string>
+    <!-- "Open file" is the name of the button on Home that picks a file. -->
+    <string name="msg_file_access_lost">现在打不开这个文件。请回到原来的应用再次打开，或用“打开文件”重新选择。</string>
+
+    <!-- Messages: undo and redo. %1$s is the name of the edit, as the engine gives it (for example "Add comment"). -->
+    <string name="msg_undone">已撤销%1$s</string>
+    <string name="msg_redone">已重做%1$s</string>
+
+    <!-- Messages: viewer tools -->
+    <string name="msg_tool_blocked_security">这份文档的安全设置限制了此操作。</string>
+    <string name="msg_word_reading_only">这份 Word 文档或演示文稿目前只能阅读，编辑功能将在后续版本开放。</string>
+    <string name="sheet_kind_word">Word</string>
+    <string name="sheet_kind_slides">幻灯片</string>
+    <string name="office_present">放映</string>
+    <string name="widget_todo_name">待办清单</string>
+    <string name="widget_todo_description">把最新的待办清单放在主屏幕，做完一项就勾掉一项。</string>
+    <string name="widget_recent_name">最近打开</string>
+    <string name="widget_recent_description">从主屏幕查看最近读过的文档，轻点即可打开最新一份。</string>
+    <string name="info_kind">类型</string>
+    <string name="info_size">大小</string>
+    <string name="info_pages">页数</string>
+    <string name="info_slides">幻灯片张数</string>
+    <string name="info_page_size">页面尺寸</string>
+    <string name="info_where">位置</string>
+    <string name="info_title">标题</string>
+    <string name="info_author">作者</string>
+    <string name="info_subject">主题</string>
+    <string name="info_keywords">关键词</string>
+    <string name="info_creator">创建工具</string>
+    <string name="info_producer">文件生成工具</string>
+    <string name="info_protected">密码保护</string>
+    <string name="info_signed">已签名</string>
+    <string name="info_tagged">无障碍支持（带标记）</string>
+    <string name="info_fields">表单字段</string>
+    <string name="info_attachments">附件</string>
+    <string name="info_yes">是</string>
+    <string name="info_no">否</string>
+    <string name="widget_pick_list">显示哪份清单？</string>
+    <string name="widget_pick_note">显示哪条笔记？</string>
+    <string name="widget_pick_latest">始终显示最新内容</string>
+    <string name="widget_note_name">每日一思与笔记</string>
+    <string name="widget_note_description">把最新笔记放在主屏幕上。第一次使用时，卡片会显示每日一思。</string>
+    <string name="office_slide_notes">演讲者备注</string>
+    <string name="office_slide_n">第 %1$d 张幻灯片</string>
+    <string name="office_slide_notes_none">这一页还没有演讲者备注。</string>
+    <string name="office_save_as_format">另存为 %1$s</string>
+    <string name="sheet_edited">已编辑</string>
+    <string name="sheet_of">第 %1$d 项，共 %2$d 项</string>
+    <string name="sheet_tap_to_type">轻点即可输入。公式用 = 开头。</string>
+    <string name="sheet_fill">填充颜色</string>
+    <string name="sheet_fill_yellow">黄色</string>
+    <string name="sheet_fill_green">绿色</string>
+    <string name="sheet_fill_blue">蓝色</string>
+    <string name="sheet_fill_pink">粉色</string>
+    <string name="sheet_fill_none">无填充色</string>
+    <string name="sheet_wrap">自动换行</string>
+    <string name="sheet_percent">百分比</string>
+    <string name="sheet_comma">千位分隔符</string>
+    <string name="sheet_insert_row">插入行</string>
+    <string name="sheet_insert_column">插入列</string>
+    <string name="sheet_clear">清除内容</string>
+    <string name="word_undo">撤销</string>
+    <string name="word_edit">编辑文档</string>
+    <string name="word_tap_to_type">和编辑 PDF 一样，轻点段落就能编辑。改好后点“完成”应用更改。</string>
+    <string name="word_redo">重做</string>
+    <string name="word_bold">加粗</string>
+    <string name="word_italic">斜体</string>
+    <string name="word_bullets">项目符号</string>
+    <string name="word_numbering">编号</string>
+    <string name="word_align_left">左对齐</string>
+    <string name="word_align_center">居中对齐</string>
+    <string name="word_align_right">右对齐</string>
+    <string name="word_heading">标题</string>
+    <string name="word_body_text">正文</string>
+    <string name="office_export_pdf">导出为 PDF</string>
+    <string name="office_save_as">另存为</string>
+    <string name="office_format">%1$s（.%2$s）</string>
+    <string name="office_slide_of">第 %1$d 张，共 %2$d 张</string>
+    <string name="format_pdf">PDF</string>
+    <string name="format_docx">Word 文档</string>
+    <string name="format_odt">OpenDocument 文档</string>
+    <string name="format_rtf">富文本</string>
+    <string name="format_html">网页</string>
+    <string name="format_md">Markdown</string>
+    <string name="format_txt">纯文本</string>
+    <string name="format_pptx">PowerPoint 演示文稿</string>
+    <string name="format_xlsx">Excel 工作簿</string>
+    <string name="format_csv">逗号分隔值</string>
+    <string name="format_other">其他</string>
+    <string name="files_kind_all">所有文件</string>
+    <string name="files_kind_pdf">PDF</string>
+    <string name="files_kind_word">Word 文档</string>
+    <string name="files_kind_slides">演示文稿</string>
+    <string name="files_kind_sheets">电子表格</string>
+    <string name="files_kind_text">文本文件</string>
+    <string name="files_kind_images">图片</string>
+    <string name="photo_exposure">曝光</string>
+    <string name="photo_contrast">对比度</string>
+    <string name="photo_highlights">高光</string>
+    <string name="photo_shadows">阴影</string>
+    <string name="photo_vibrance">自然饱和度</string>
+    <string name="photo_saturation">饱和度</string>
+    <string name="photo_straighten">拉直</string>
+    <string name="photo_crop">裁剪</string>
+    <string name="photo_whites">白色色阶</string>
+    <string name="photo_blacks">黑色色阶</string>
+    <string name="photo_clarity">清晰度</string>
+    <string name="photo_sharpen">锐化</string>
+    <string name="photo_vignette">晕影</string>
+    <string name="photo_rotate">旋转</string>
+    <string name="photo_edit">编辑图片</string>
+    <string name="msg_ppt_text_only">这个旧版 PowerPoint 文件目前只能预览文字。另存为 .pptx 后，就可以打开带图片和排版的版本。</string>
+    <string name="photo_preview">预览</string>
+    <string name="photo_original">原图</string>
+    <string name="photo_reset">重置</string>
+    <string name="photo_adjust">调整</string>
+    <string name="photo_blur">模糊</string>
+    <string name="photo_draw">绘制</string>
+    <string name="photo_pen">画笔</string>
+    <string name="photo_text">文本</string>
+    <string name="photo_pixelate">马赛克</string>
+    <string name="photo_erase">擦除</string>
+    <string name="photo_brush">笔刷</string>
+    <string name="photo_add_text">添加文本</string>
+    <string name="photo_text_hint">在这里输入</string>
+    <string name="photo_text_help">轻点图片即可加字。拖动文字可挪位置，双指可以缩放或旋转。</string>
+    <string name="photo_free">自由裁剪</string>
+    <string name="photo_shape_original">原始比例</string>
+    <string name="photo_mirror">镜像</string>
+    <string name="photo_font_sample">Aa</string>
+    <string name="photo_font_choose">字体</string>
+    <string name="photo_font_add">添加字体…</string>
+    <string name="photo_font_unusable">该文件不是 Artefact 可用的字体</string>
+    <string name="photo_not_saved">无法保存图片。</string>
+    <!-- Draw tool: lines drawn are turned into neat shapes. -->
+    <string name="msg_snap_to_shape_on">已开启手绘转图形</string>
+
+    <!-- Messages: Find. %1$s is the text that was searched for. -->
+    <string name="msg_search_image_only">这个文件里的文字是图片，暂时搜不到。</string>
+    <string name="msg_search_no_matches">没搜到“%1$s”</string>
+
+    <!-- Messages: share and print -->
+    <!-- Subject of the email when a document is shared. %1$s is the document's title. -->
+    <string name="msg_share_subject">分享文档“%1$s”</string>
+    <string name="msg_print_disabled">文档作者关闭了打印权限，无法打印。</string>
+
+    <!-- Messages: saving. %1$s is a file name; %2$s is its size (for example "1.2 MB"). -->
+    <string name="msg_saved_copy">已保存副本</string>
+    <string name="msg_saved_downloads">已将“%1$s”保存到下载文件夹</string>
+    <string name="msg_saved_downloads_size">已将“%1$s”保存到下载文件夹（%2$s）</string>
+
+    <!-- Messages: Read aloud -->
+    <string name="msg_read_aloud_encrypted">有密码保护的文档暂时无法朗读。</string>
+    <string name="msg_read_aloud_resumed">接着上次的位置读</string>
+    <!-- Button: read the document from the beginning again. -->
+    <string name="msg_read_aloud_start_over">从头朗读</string>
+
+    <!-- Messages: bookmarks. %1$s is the bookmark's name (for example "Page 3"). -->
+    <string name="msg_bookmark_added">已添加书签“%1$s”</string>
+    <string name="msg_bookmark_removed">已移除书签“%1$s”</string>
+    <string name="msg_bookmarks_cleared">已清空书签</string>
+
+    <!-- Messages: voice comments -->
+    <string name="msg_voice_no_storage">空间不足，无法录音。清理一些空间后再试。</string>
+    <string name="msg_voice_no_mic">先允许访问麦克风，才能录语音批注。</string>
+
+    <!-- Messages: copying text -->
+    <!-- Label of a comment's text put on the clipboard (a noun). -->
+    <string name="msg_clip_comment">批注</string>
+    <!-- Label of text selected in a PDF and put on the clipboard. -->
+    <string name="msg_clip_pdf_text">PDF 文本</string>
+    <string name="msg_copied">已复制</string>
+    <string name="msg_copy_not_allowed">这份文档禁止复制文字。</string>
+
+    <!-- Messages: Recognize text (OCR) -->
+    <string name="msg_busy_preparing_ocr">正在准备识别文字…</string>
+    <string name="msg_ocr_not_installed">这个版本没有文字识别功能。</string>
+    <string name="msg_busy_recognizing">正在识别文字…</string>
+    <string name="msg_ocr_done">英文文字识别完成，可以选取、复制、搜索或高亮这些文字了。</string>
+    <string name="msg_ocr_nothing">没有需要识别的页面</string>
+
+    <!-- Messages: Fill & Sign -->
+    <string name="msg_place_signature">轻点要签名的位置</string>
+    <string name="msg_place_initials">轻点要放姓名缩写的位置</string>
+    <string name="msg_image_unreadable">无法读取此图片。</string>
+
+    <!-- Messages: digital IDs and signing -->
+    <string name="msg_sign_read_only">此文档为只读，无法签名。</string>
+    <!-- %1$s is the reason, a sentence. -->
+    <string name="msg_id_cannot_sign">此数字证书无法用于签署文档。%1$s</string>
+    <!-- %1$s is the name of the person the digital ID belongs to. -->
+    <string name="msg_id_added">已添加 %1$s 的数字证书</string>
+    <!-- %1$s is the reason the file was refused. -->
+    <string name="msg_id_unusable">这个文件无法作为数字证书使用。%1$s</string>
+    <string name="msg_busy_creating_id">正在创建数字证书…</string>
+    <string name="msg_id_created">已创建数字证书</string>
+    <string name="msg_busy_signing">正在签名…</string>
+    <string name="msg_signed_saved">已签名并保存</string>
+    <!-- %1$s is the file name. "Save a copy" is the name of the button shown with this message. -->
+    <string name="msg_signed_not_saved">签名已完成。原文件“%1$s”无法写入，请另存副本保留签名。</string>
+
+    <!-- Messages: a document's signatures, on opening it. %1$s is the signer's name. -->
+    <string name="msg_sig_invalid">此文档的签名无效。</string>
+    <string name="msg_sig_some_invalid">此文档至少有一个签名无效。</string>
+    <string name="msg_sig_valid">签名有效，签署人为 %1$s。</string>
+    <string name="msg_sig_valid_unknown">签名有效，签署人身份未知。</string>
+    <!-- Shown only when the document has two or more signatures. -->
+    <plurals name="msg_sig_all_valid">
+        <item quantity="one">%1$d 个签名均有效。</item>
+        <item quantity="other">%1$d 个签名均有效。</item>
+    </plurals>
+    <string name="msg_sig_unverified">由 %1$s 签署。签名后文档没有改动，签名者身份还未验证。</string>
+    <string name="msg_sig_unverified_unknown">签名后文档没有改动，签名者身份未知。</string>
+    <string name="msg_sig_some_unverified">文档已签名，部分签名者身份待验证。</string>
+    <!-- Button that opens the signatures' details (a noun). -->
+    <string name="msg_sig_details">详细信息</string>
+    <string name="msg_signer_trusted">已在本机信任 %1$s</string>
+    <string name="msg_signer_trusted_unknown">已在本机信任此签名者</string>
+
+    <!-- Messages: Edit PDF, adding a picture -->
+    <string name="msg_picture_unreadable">无法读取图片。</string>
+    <string name="msg_gif_not_supported">无法添加 GIF 图片。</string>
+
+    <!-- Messages: forms -->
+    <string name="msg_form_cleared">已清空表单</string>
+    <string name="msg_button_submit">这个按钮需要联网提交表单，Artefact 无法执行此操作。</string>
+    <!-- Words remembered from form fields, offered while typing. -->
+    <string name="msg_suggestions_cleared">已清除表单建议</string>
+
+    <!-- Messages: picked files. %1$s is a file name. -->
+    <string name="msg_that_file_unreadable">无法读取此文件。</string>
+    <string name="msg_named_file_unreadable">无法读取“%1$s”。</string>
+    <string name="msg_files_unreadable">无法读取这些文件。</string>
+
+    <!-- Messages: tool jobs (progress texts and results) -->
+    <string name="msg_busy_compressing">正在压缩…</string>
+    <string name="msg_compress_no_gain">文件已经很小，无法再压缩。</string>
+    <string name="msg_busy_combining">正在合并…</string>
+    <string name="msg_busy_setting_password">正在设置密码…</string>
+    <string name="msg_busy_removing_password">正在移除密码…</string>
+    <string name="msg_unlock_failed">无法解除此文件的保护</string>
+    <string name="msg_crop_all">已裁剪所有页面。</string>
+    <string name="msg_crop_page">已裁剪当前页。</string>
+    <!-- %1$s is a file format, for example DOCX. -->
+    <string name="msg_busy_exporting_to">正在导出为 %1$s…</string>
+    <string name="msg_busy_exporting_images">正在导出图片…</string>
+    <!-- %1$d is the page being exported, %2$d how many pages there are. -->
+    <string name="msg_busy_exporting_page">正在导出第 %1$d 页，共 %2$d 页…</string>
+    <!-- Pictures/Artefact is a folder on the phone: keep it as it is. -->
+    <plurals name="msg_images_saved">
+        <item quantity="one">已将 %1$d 张图片保存到 Pictures/Artefact</item>
+        <item quantity="other">已将 %1$d 张图片保存到 Pictures/Artefact</item>
+    </plurals>
+    <string name="msg_busy_creating_pdf">正在创建 PDF…</string>
+    <!-- Create PDF takes at most this many files at once. -->
+    <plurals name="msg_create_first_files">
+        <item quantity="one">已选用前 %1$d 个文件。</item>
+        <item quantity="other">已选用前 %1$d 个文件。</item>
+    </plurals>
+    <string name="msg_busy_extracting">正在提取…</string>
+
+    <!-- Messages: Scan. %1$d is the page being cleaned up, %2$d how many pages there are. -->
+    <string name="msg_busy_saving_scan">正在保存扫描件…</string>
+    <string name="msg_busy_cleaning_page">正在处理第 %1$d 页，共 %2$d 页…</string>
+
+    <!-- Messages: Home and files. %1$s is a file name. -->
+    <string name="msg_rename_exists">“%1$s”已存在，换个名字试试。</string>
+    <string name="msg_rename_failed">无法重命名文件。</string>
+    <string name="msg_rename_not_here">这个位置不允许重命名文件。</string>
+    <string name="msg_duplicated">已将副本“%1$s”保存到下载文件夹</string>
+    <string name="msg_delete_failed">无法删除文件。</string>
+    <string name="msg_file_deleted">已删除“%1$s”</string>
+
+    <!-- ================================================================== -->
+    <!-- Files, notifications and errors from the system -->
+    <!-- ================================================================== -->
+    <!-- Files: engine and file failures shown to the reader -->
+    <string name="files_error_needs_password">输入密码才能打开这份文档。</string>
+    <string name="files_error_generic">出了点问题。</string>
+    <!-- Translator note: a file handed to the app has no location on the phone -->
+    <string name="files_error_no_path">找不到文件的位置。</string>
+    <string name="files_error_write">无法写入文件。</string>
+    <string name="files_error_share">无法分享文件。</string>
+    <string name="files_error_share_no_space">空间不足，暂时无法分享。清理一些空间后再试。</string>
+    <!-- Translator note: Downloads is the phone's Downloads folder -->
+    <string name="files_error_save_downloads">无法将文件保存到下载文件夹。</string>
+    <string name="files_error_save_image">无法保存图片。</string>
+
+    <!-- Files: where a document is, as the file details show it -->
+    <!-- Translator note: the phone's own storage; a folder path may follow it, as in "Internal storage/Documents" -->
+    <string name="files_location_internal_storage">内部存储</string>
+    <!-- Translator note: shown when the folder of a file on the phone isn't known -->
+    <string name="files_location_this_device">本机</string>
+    <!-- Translator note: the phone's Downloads folder -->
+    <string name="files_location_downloads">下载</string>
+    <!-- Translator note: Android's photos, videos and audio collection, which provided the file -->
+    <string name="files_location_media">媒体</string>
+    <!-- Translator note: the file came from another app that didn't give its name -->
+    <string name="files_location_another_app">其他应用</string>
+
+    <!-- Files: names the app gives -->
+    <!-- Translator note: a chosen folder's name when its storage provider gives none -->
+    <string name="files_folder_unnamed">文件夹</string>
+    <!-- Translator note: the name of a bookmark the reader adds to a page. %1$d is the page number -->
+    <string name="files_bookmark_page">第 %1$d 页</string>
+
+    <!-- Main: messages when Android can't do what was asked -->
+    <string name="main_error_no_app">手机上没有能处理此操作的应用。</string>
+    <string name="main_error_not_allowed">Android 不允许此操作。</string>
+    <string name="main_error_print_not_allowed">此文档不允许打印。</string>
+
+    <!-- Service: the Read aloud notification -->
+    <!-- Translator note: the notification's text while the document is being read out -->
+    <string name="service_notification_reading">正在朗读</string>
+    <!-- Translator note: the notification's text while reading is paused -->
+    <string name="service_notification_paused">已暂停</string>
+    <!-- Translator note: notification button that jumps back 15 seconds in the reading -->
+    <string name="service_action_back">快退 15 秒</string>
+    <!-- Translator note: notification button that jumps forward 15 seconds in the reading -->
+    <string name="service_action_forward">快进 15 秒</string>
+    <!-- Translator note: notification button that stops reading aloud -->
+    <string name="service_action_stop">停止</string>
+
+    <!-- Artefact's own screens (the desk, files, tools, settings) -->
+    <string name="desk_page_of">第 %1$d 页，共 %2$d 页</string>
+    <string name="desk_photos_to_pdf">照片转 PDF</string>
+    <string name="dock_create">新建</string>
+    <string name="files_today">今天</string>
+    <string name="files_this_week">本周</string>
+    <string name="files_earlier">更早</string>
+    <string name="files_places">其他位置</string>
+    <string name="files_starred_empty_title">收藏夹还是空的</string>
+    <string name="files_starred_empty_body">在文件菜单里点“收藏”，下次就能来这里找。</string>
+    <plurals name="files_count">
+        <item quantity="one">%1$d 个文件</item>
+        <item quantity="other">%1$d 个文件</item>
+    </plurals>
+    <string name="tools_subtitle">常用 PDF 工具都在这里。</string>
+    <string name="tools_featured">推荐工具</string>
+    <string name="settings_look">外观与触感</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_glass">玻璃效果</string>
+    <string name="settings_glass_clear">透明</string>
+    <string name="settings_glass_frosted">磨砂</string>
+    <string name="settings_glass_crystal">水晶</string>
+    <string name="settings_glass_lite">轻量</string>
+    <string name="settings_motion">按钮动效</string>
+    <string name="settings_motion_calm">平缓</string>
+    <string name="settings_motion_normal">适中</string>
+    <string name="settings_motion_bouncy">弹跳</string>
+    <string name="settings_motion_jelly">果冻</string>
+    <string name="settings_custom">自定义</string>
+    <string name="settings_general">通用</string>
+    <string name="settings_wallpaper">壁纸</string>
+    <string name="settings_wallpaper_liquid">流动</string>
+    <string name="settings_wallpaper_aurora">极光</string>
+    <string name="settings_wallpaper_custom">相册</string>
+    <string name="settings_wallpaper_failed">这张图片无法设为壁纸</string>
+    <string name="settings_personalization">个性化</string>
+    <string name="gm_fine_tune">细节设置</string>
+    <string name="settings_glass_motion">液态玻璃与动效</string>
+    <string name="gm_preview_body">点一下或长按，试试现在的按钮动效。</string>
+    <string name="gm_press_me">试试手感</string>
+    <string name="gm_chip">选项</string>
+    <string name="gm_glass_look">玻璃效果</string>
+    <string name="gm_blur">磨砂程度</string>
+    <string name="gm_lens_height">折射深度</string>
+    <string name="gm_lens_amount">折射强度</string>
+    <string name="gm_tint">着色强度</string>
+    <string name="gm_saturation">饱和度</string>
+    <string name="gm_brightness">亮度</string>
+    <string name="gm_highlight">边缘高光</string>
+    <string name="gm_depth">立体效果</string>
+    <string name="gm_chromatic">彩色边缘</string>
+    <string name="gm_adaptive">自适应亮度</string>
+    <string name="gm_adaptive_body">玻璃会随背景调节明暗。开启后，暂时无法切换上方的预设。</string>
+    <string name="gm_spring">回弹曲线</string>
+    <string name="gm_spring_body">看看玻璃怎样弹起、回弹和停稳。轻点曲线图可暂停预览。</string>
+    <string name="gm_spring_stats">阻尼 %1$s · 刚度 %2$s · %3$s 秒后稳定</string>
+    <string name="gm_bounce">回弹幅度</string>
+    <string name="gm_speed">速度</string>
+    <string name="gm_press">按压幅度</string>
+    <string name="gm_wobble">晃动幅度</string>
+    <string name="gm_stretch">拉伸</string>
+    <string name="gm_bloom">展开幅度</string>
+    <string name="gm_transitions">页面切换动效</string>
+    <string name="gm_curve_body">拖动两个控制点，调整页面切换、面板弹出和淡入淡出的节奏。轻点曲线图可暂停预览。</string>
+    <string name="gm_duration">时长</string>
+    <string name="gm_curve_drawer">抽屉</string>
+    <string name="gm_curve_standard">标准</string>
+    <string name="gm_curve_emphasized">强调型</string>
+    <string name="gm_curve_ease">缓入缓出</string>
+    <string name="gm_curve_linear">线性</string>
+    <string name="gm_reset">恢复默认设置</string>
+    <string name="settings_haptics">触感反馈</string>
+    <string name="settings_reading">阅读</string>
+    <string name="settings_forms">表单</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_credits_title">致谢</string>
+    <string name="settings_credits_body">感谢 storytold 的 PdfCraft、WordCraft、DeckCraft、GridCraft 和 LightCraft 引擎、ArtCraft Team 的 Android 版 PdfCraft，以及 Kyant0 的液态玻璃效果。</string>
+    <string name="licences_row">使用的开源项目</string>
+    <string name="licences_intro">轻点项目查看许可证，点右侧箭头打开源代码。</string>
+    <string name="licences_engines">文档引擎</string>
+    <string name="licences_interface">界面</string>
+    <string name="licences_type">字体</string>
+    <string name="licences_art">图标和美术资源</string>
+    <string name="licences_data">数据</string>
+    <string name="licences_platform">平台</string>
+    <string name="licences_source">%1$s 的源代码</string>
+    <string name="licences_text_at_source">完整许可证内容见项目源代码。</string>
+    <string name="licences_role_pdf">读取、渲染、编辑、签署和保存 PDF</string>
+    <string name="licences_role_word">Word 文档、Markdown 和文本</string>
+    <string name="licences_role_slides">演示文稿及幻灯片放映</string>
+    <string name="licences_role_sheets">电子表格及公式</string>
+    <string name="licences_role_photos">处理和编辑照片</string>
+    <string name="licences_role_ocr">识别扫描件里的文字</string>
+    <string name="licences_role_app">Artefact 的前身 Android 应用</string>
+    <string name="licences_role_glass">液态玻璃效果</string>
+    <string name="licences_role_tracker">玻璃滑块的压缩和拉伸动效</string>
+    <string name="licences_role_toolkit">界面工具包</string>
+    <string name="licences_role_bridge">连接应用与文档引擎</string>
+    <string name="licences_role_ui_font">界面字体</string>
+    <string name="licences_role_titles">桌面标题字体</string>
+    <string name="licences_role_lists">清单标题字体</string>
+    <string name="licences_role_signatures">键盘输入签名时使用的字体</string>
+    <string name="licences_role_doc_fonts">系统缺少原字体时，用来显示文档的字体</string>
+    <string name="licences_role_slide_font">幻灯片的备用字体</string>
+    <string name="licences_role_icons">图标</string>
+    <string name="licences_role_mascots">吉祥物</string>
+    <string name="licences_role_pdf_fonts">PDF 未嵌入字体时使用的备用字体</string>
+    <string name="licences_role_cmaps">PDF 中的中日韩文文本</string>
+    <string name="licences_role_rust">文档引擎使用的编程语言与程序库</string>
+
+    <!-- The desk (home): chips, titles, cards -->
+    <string name="desk_filter_all">全部</string>
+    <string name="desk_filter_notes">笔记</string>
+    <string name="desk_filter_todo">待办</string>
+    <string name="desk_filter_pdfs">PDF</string>
+    <string name="desk_filter_images">图片</string>
+    <string name="desk_filter_audio">音频</string>
+    <string name="desk_title_all">我的桌面</string>
+    <string name="desk_title_notes">我的笔记</string>
+    <string name="desk_title_todo">待办清单</string>
+    <string name="desk_title_pdfs">我的 PDF</string>
+    <string name="desk_title_images">我的图片</string>
+    <string name="desk_title_audio">语音笔记</string>
+    <string name="desk_title_folders">我的文件夹</string>
+    <!-- One word, set large in a serif on a card: keep it short -->
+    <string name="desk_word_files">Files</string>
+    <string name="desk_word_pdf">PDF</string>
+    <string name="desk_recent">最近</string>
+    <string name="desk_chip_pdfs">PDF</string>
+
+    <!-- Empty desk pages -->
+    <string name="empty_notes_title">还没有笔记</string>
+    <string name="empty_notes_body">想到什么就记下来，点子、计划都可以。</string>
+    <string name="empty_lists_title">还没有清单</string>
+    <string name="empty_lists_body">购物、打包或今天的任务，都可以列个清单，做完一项就在卡片上勾掉。</string>
+    <string name="empty_pdfs_title">还没有 PDF</string>
+    <string name="empty_pdfs_body">打开一份 PDF，也可以用相机扫描，或把照片转成 PDF。</string>
+    <string name="empty_images_title">还没有图片</string>
+    <string name="empty_images_body">给笔记加几张照片，就能在这里一起看。</string>
+    <string name="empty_audio_title">录下想说的话</string>
+    <string name="empty_audio_body">轻点麦克风就能开录。录好的语音笔记只保存在手机里。</string>
+    <string name="empty_folders_title">还没有文件夹</string>
+    <string name="empty_folders_body">将相关的笔记和文档放在同一个文件夹中。</string>
+
+    <!-- Making things (the + capsule) -->
+    <string name="create_note">新建笔记</string>
+    <string name="create_list">新建待办清单</string>
+    <string name="create_photo_note">照片笔记</string>
+    <string name="create_voice">录制语音笔记</string>
+    <string name="voice_saved">已保存语音笔记</string>
+    <string name="audio_playback_failed">无法播放此音频文件</string>
+    <string name="audio_enable_loop">重复播放此曲目</string>
+    <string name="audio_disable_loop">关闭重复播放</string>
+    <string name="voice_import">导入音频</string>
+    <string name="mindmap_title">思维导图</string>
+    <string name="mindmap_empty">把想法一行一行写下来。属于同一主题的想法可以缩进，应用会按这个层级画出导图。</string>
+    <string name="mindmap_save_image">保存为图片</string>
+    <string name="mindmap_save_pdf">保存为 PDF</string>
+    <string name="mindmap_save_opml">导出为 OPML</string>
+    <string name="mindmap_root_hint">中心主题</string>
+    <string name="mindmap_node_hint">新想法</string>
+    <string name="mindmap_child">子节点</string>
+    <string name="mindmap_sibling">同级节点</string>
+    <string name="mindmap_edit">编辑</string>
+    <string name="mindmap_colour">颜色</string>
+    <string name="mindmap_branch_colour">分支颜色</string>
+    <string name="mindmap_fold">折叠</string>
+    <string name="mindmap_unfold">展开</string>
+    <string name="mindmap_add_idea">添加想法</string>
+    <string name="mindmap_fit">适应屏幕</string>
+    <string name="mindmap_one_side">分支在右侧</string>
+    <string name="mindmap_both_sides">分支在两侧</string>
+    <string name="mindmap_make">生成思维导图</string>
+    <string name="mindmap_hint">轻点选中节点，再点一下就能编辑。节点可以拖动，拖到另一节点上就会归到它下面。</string>
+    <string name="create_mindmap">思维导图</string>
+    <string name="voice_imported">音频已添加到桌面</string>
+    <string name="voice_export">保存到下载文件夹</string>
+    <string name="voice_export_name">语音笔记</string>
+    <string name="voice_too_short">录音太短了，长按稍久一点再试。</string>
+
+    <!-- Notes -->
+    <string name="notes_untitled_note">未命名笔记</string>
+    <string name="notes_untitled_list">待办清单</string>
+    <string name="notes_list_empty">还没有待办事项</string>
+    <plurals name="notes_more_items">
+        <item quantity="one">还有 %1$d 项</item>
+        <item quantity="other">还有 %1$d 项</item>
+    </plurals>
+    <string name="notes_pin">置顶</string>
+    <string name="notes_unpin">取消置顶</string>
+    <string name="notes_open">打开</string>
+    <string name="notes_rename">重命名</string>
+    <string name="voice_note">语音笔记</string>
+    <string name="voice_name_title">给这条语音笔记起个名字</string>
+    <string name="voice_name_hint">名称</string>
+    <string name="voice_name_it">命名</string>
+    <string name="notes_title_hint">标题</string>
+    <string name="notes_list_title_hint">清单名称</string>
+    <string name="notes_body_hint">轻点这里继续写…</string>
+    <string name="notes_add_item">添加事项</string>
+    <string name="notes_clear_done">移除已完成事项</string>
+    <string name="notes_bold">加粗</string>
+    <string name="notes_heading">标题</string>
+    <string name="notes_take_photo">拍照</string>
+    <string name="notes_add_photo">添加照片</string>
+    <string name="notes_remove_picture">移除图片</string>
+
+    <!-- What a fresh desk starts with -->
+    <string name="seed_list_title">入门指南</string>
+    <string name="seed_list_1">选择主题</string>
+    <string name="seed_list_2">自定义工具栏</string>
+    <string name="seed_list_3">试试快速预览</string>
+    <string name="seed_note_title">每日一思</string>
+    <string name="seed_note_body">每天都是个新开始。带上**一点勇气和期待**，把今天过好，说不定还能**比昨天多走一步**。</string>
+
+    <!-- The welcome pages -->
+    <string name="welcome_skip">跳过</string>
+    <string name="welcome_next">继续</string>
+    <string name="welcome_start">开始使用</string>
+    <string name="welcome_hello_eyebrow">欢迎使用</string>
+    <string name="welcome_hello_title">你好，</string>
+    <string name="welcome_card_highlights">照片精选</string>
+    <string name="welcome_card_overview">今日概览</string>
+    <string name="welcome_note_body">每天都是个新开始。带上勇气和期待，过好今天。</string>
+    <string name="welcome_desk_eyebrow">一个桌面</string>
+    <string name="welcome_desk_title">文件和笔记</string>
+    <string name="welcome_desk_accent">都在这里</string>
+    <string name="welcome_desk_body">把 PDF、笔记、待办清单、照片和录音放在同一个桌面。想找什么，直接点卡片。</string>
+    <string name="welcome_tools_eyebrow">PDF 工具</string>
+    <string name="welcome_tools_title">阅读和编辑</string>
+    <string name="welcome_tools_accent">填表与签名</string>
+    <string name="welcome_tools_body">在手机上就能划重点、加批注、编辑文字、填写表单和签名。也可以扫描纸质文档，识别其中的文字。</string>
+    <string name="welcome_promise_eyebrow">我们的承诺</string>
+    <string name="welcome_promise_title">你的文件</string>
+    <string name="welcome_promise_accent">由你掌握</string>
+    <string name="welcome_promise_body">Artefact 免费开源，人人都能使用。</string>
+    <string name="welcome_promise_1">始终无广告</string>
+    <string name="welcome_promise_2">无需注册账号</string>
+    <string name="welcome_promise_3">文件始终留在本机</string>
+    <string name="settings_show_welcome">再次查看欢迎页</string>
+
+    <!-- Quick Preview: a file another app opens, shown in a floating card over that app -->
+    <string name="preview_title">快速预览</string>
+    <string name="preview_close">关闭</string>
+    <string name="preview_expand">在 Artefact 中打开</string>
+    <string name="preview_open_in_app">在 Artefact 中打开</string>
+    <string name="preview_open">打开</string>
+    <string name="preview_edit">编辑</string>
+    <string name="preview_edit_picture">编辑图片</string>
+    <string name="preview_save_downloads">保存到下载文件夹</string>
+    <string name="preview_saved_downloads">已保存到下载文件夹</string>
+    <string name="preview_locked_body">这个 PDF 上了锁，输入密码就能预览。</string>
+    <string name="preview_unlock">解锁</string>
+    <string name="preview_failed_title">这个文件打不开</string>
+    <plurals name="preview_pages">
+        <item quantity="one">%1$d 页</item>
+        <item quantity="other">%1$d 页</item>
+    </plurals>
+    <string name="settings_quick_preview">快速预览</string>
+    <string name="settings_quick_preview_body">从其他应用打开文件时，先用浮动卡片预览。</string>
+    <string name="thought_title">每日一思</string>
+    <string-array name="thought_quotes">
+        <item>好好享受眼前这一刻。</item>
+        <item>每走一小步，都算在往前走。</item>
+        <item>就从眼前做得到的事开始。</item>
+        <item>今天对自己温柔一点。</item>
+        <item>好奇也是一种勇气。</item>
+        <item>选一件一直拖着的事，今天就做。</item>
+        <item>安静一会儿，点子就来了。</item>
+        <item>改主意也没关系。</item>
+        <item>一句暖心的话，可以让人记很久。</item>
+        <item>实在担不起的事，可以先放下。</item>
+        <item>今天是一张空白页。</item>
+        <item>专注是一种自由。</item>
+        <item>给快乐留一点空间。</item>
+        <item>按自己的节奏来就好。</item>
+        <item>犯错说明你正在尝试。</item>
+        <item>多听，少说。</item>
+        <item>心里有感激，日子就会丰盈一点。</item>
+        <item>趁想法溜走前，把它写下来。</item>
+        <item>害怕的时候，也可以迈出下一步。</item>
+        <item>给成长一点耐心。</item>
+        <item>每天进步一点就好。</item>
+        <item>登上高处，才看得到远方。</item>
+        <item>抬头歇一会儿。</item>
+        <item>再难的日子，你也走过来了。</item>
+        <item>把你知道的分享出去。</item>
+        <item>把时间留给值得长久投入的事。</item>
+        <item>还没准备好，也可以开始。</item>
+        <item>让今天简单一点。</item>
+        <item>大家都忙乱时，先让自己静下来。</item>
+        <item>动手做点什么，再小也好。</item>
+    </string-array>
+    <string-array name="thought_reflections">
+        <item>每天都是个新开始。带上**一点勇气和期待**，把今天过好，说不定还能**比昨天多走一步**。</item>
+        <item>路可以慢慢走。迈出**第一小步**，再走一步，**进步**就是这么攒起来的。</item>
+        <item>很少有万事俱备的时候。**从手边能做的开始**，其他的**边做边想办法**。</item>
+        <item>休息也是做事的一部分。**慢慢呼吸**，喝点水，今天**到这儿就好**。</item>
+        <item>把一直没敢问的那句话问出来吧。**好奇心**常能让人看到原来没想到的办法。</item>
+        <item>有些事一直惦记着，比动手做还累。做完一件，就能**松口气**了。</item>
+        <item>离开喧闹几分钟。放松下来，**好点子**反倒容易冒出来。</item>
+        <item>人会慢慢变化，**原来的计划**也会不再合适。**换条路也没关系**，继续往前就好。</item>
+        <item>一句暖心的话，可能是**别人这周最开心的事**。说出口吧，说不定这份善意也会**回到你身边**。</item>
+        <item>有些事想了半天也帮不上忙。把精力**留给**眼下**最重要的事**。</item>
+        <item>昨天已经过去，明天还没写下。今天留一行给**能让自己觉得做得不错的事**，哪怕只是个小进步。</item>
+        <item>挑**一件事**专心做。其他的先放一放，眼前这件就能**做得更好**。</item>
+        <item>灯光正好，聊得开心，或碰巧听到一首喜欢的歌。遇到这种**小欢喜**，就**多享受一会儿**。</item>
+        <item>总看别人走了多远，容易忘了看看自己。按**自己的节奏**走，慢慢就会**到想去的地方**。</item>
+        <item>跌一跤也能学到顺风时学不到的东西。**记住学到的**，然后**再试一次**。</item>
+        <item>想理解别人，得先**认真听**。问一句，等对方把话说完。</item>
+        <item>想三件现在值得**感谢**的事。想完再看看，今天是不是有了点**不一样的感觉**。</item>
+        <item>想法写下来，就能随时**翻回来看看**。现在先记一笔，**改天再细想**。</item>
+        <item>心里发怵，往往因为**这件事值得在意**。**紧张也没关系**，先迈出下一步。</item>
+        <item>种子有自己的时节。继续**照料你在意的事**，也**给它一点时间**。</item>
+        <item>先把手里的事做完。**交出第一版**，有了底稿，再一点点改好。</item>
+        <item>眼下这段路很费劲，也在帮你**攒下以后的力气**。抬起头，**看看再往前有什么**。</item>
+        <item>房间、窗户和天空，**都还在那里**。让眼睛和思绪**好好歇一会儿**。</item>
+        <item>以前那些难熬的日子，你也走过来了。你**比自己想的更能扛事**，而且**明天**还有新的机会。</item>
+        <item>你摸索出来的办法，能让别人**少走弯路**。讲一讲，哪怕只是**分享一下**，对大家都有帮助。</item>
+        <item>注意力是很**宝贵的东西**。把它留给那些**明年依然值得在意的人和事**。</item>
+        <item>常常是**做起来了**，才发现自己准备好了。不妨**先动手**，信心会慢慢来。</item>
+        <item>今天挑**几件事认真做完**就够了。给自己留点空，这也是**挺好的一天**。</item>
+        <item>浪来了，先稳住呼吸。你可以**选择怎么应对**，这份从容也会**传给身边的人**。</item>
+        <item>写一句话、画张草图，或收拾好一格书架。**亲手做成一点什么**，就能**让身边变好一点**。</item>
+    </string-array>
+    <string name="files_kind_mindmaps">思维导图</string>
+    <string name="msg_not_opml">这个文件不是 OPML 格式的思维导图大纲。</string>
+    <plurals name="preview_ideas">
+        <item quantity="one">%d 个想法</item>
+        <item quantity="other">%d 个想法</item>
+    </plurals>
+    <string name="sheet_stats">总和 %1$s · 平均值 %2$s · 计数 %3$d</string>
+    <string name="sheet_stats_count">计数 %1$d</string>
+    <string name="kind_short_pdf">PDF</string>
+    <string name="kind_short_word">文档</string>
+    <string name="kind_short_slides">幻灯片</string>
+    <string name="kind_short_sheets">表格</string>
+    <string name="kind_short_text">文本</string>
+    <string name="kind_short_images">照片</string>
+    <string name="kind_short_maps">导图</string>
+    <string name="widget_starred_name">收藏</string>
+    <string name="widget_starred_description">在主屏幕就能找到收藏的文档，轻点即可打开最近收藏的一份。</string>
+    <string name="widget_starred_empty">收藏文件后就会显示在这里</string>
+    <string name="widget_next_list">下一份清单</string>
+    <string name="widget_next_note">下一条笔记</string>
+    <string name="info_about">关于</string>
+    <string name="info_tagged_short">无障碍</string>
+    <string name="viewer_bold_not_found">无法在此处加粗这些文字</string>
+    <string name="desk_highlights">照片精选</string>
+    <string name="desk_snapshots">扫描件</string>
+    <string name="desk_text">文本</string>
+    <string name="thoughts_create_new">新建</string>
+    <string name="thoughts_empty">这里还是空的，可以从下方新建。</string>
+    <string name="today_title">今日</string>
+    <string name="today_morning">早上好</string>
+    <string name="today_afternoon">下午好</string>
+    <string name="today_evening">晚上好</string>
+    <string name="today_night">晚安</string>
+    <string name="today_overview">今日概览</string>
+    <string name="today_all_done">今天没有待办了</string>
+    <plurals name="today_todos_left">
+        <item quantity="one">还有 %d 项待办</item>
+        <item quantity="other">还有 %d 项待办</item>
+    </plurals>
+    <plurals name="today_left">
+        <item quantity="one">还有 %d 项待办</item>
+        <item quantity="other">还有 %d 项待办</item>
+    </plurals>
+    <plurals name="today_notes">
+        <item quantity="one">今日笔记 %d 条</item>
+        <item quantity="other">今日笔记 %d 条</item>
+    </plurals>
+    <string name="settings_your_name">称呼</string>
+    <string name="settings_your_name_hint">显示在“今日”页的问候语上方</string>
+    <string name="thoughts_audios">音频</string>
+    <string name="settings_reduce_transparency">降低透明度</string>
+    <string name="settings_reduce_transparency_detail">玻璃与浮动栏变为不透明，不透出任何内容</string>
+    <!-- The fixed sections of a PDF's More list -->
+    <string name="tool_group_edit">编辑与标记</string>
+    <string name="tool_group_pages">页面</string>
+    <string name="tool_group_convert">转换与分享</string>
+    <string name="tool_group_security">安全</string>
+    <!-- The dock's round button: the tools the dock has no room for -->
+    <string name="common_tool_more">更多</string>
+    <!-- The dock's editor in Settings, and the tools it does not hold -->
+    <string name="settings_home_shortcut">主页快捷方式</string>
+    <string name="home_scan_qr">扫描二维码</string>
+    <string name="settings_customize_dock">自定义程序坞</string>
+    <string name="settings_off_the_dock">不在程序坞中</string>
+    <string name="toolbar_tool_off_dock">%1$s，不在程序坞中</string>
+    <string name="mindmap_style">样式</string>
+    <string name="mindmap_search">在导图中搜索</string>
+    <string name="mindmap_search_hint">在此导图中查找</string>
+    <string name="mindmap_search_close">关闭搜索</string>
+    <string name="mindmap_matches">第 %1$d 个，共 %2$d 个</string>
+    <string name="mindmap_no_matches">无匹配</string>
+    <string name="mindmap_outline">大纲视图</string>
+    <string name="mindmap_map_view">导图视图</string>
+    <string name="mindmap_indent">增加缩进</string>
+    <string name="mindmap_outdent">减少缩进</string>
+    <string name="mindmap_layout">布局</string>
+    <string name="mindmap_layout_balanced">平衡导图</string>
+    <string name="mindmap_layout_logic">逻辑图</string>
+    <string name="mindmap_layout_org">组织结构图</string>
+    <string name="mindmap_layout_tree">树形图</string>
+    <string name="mindmap_layout_timeline">时间线</string>
+    <string name="mindmap_layout_radial">放射导图</string>
+    <string name="mindmap_direction">方向</string>
+    <string name="mindmap_dir_auto">自动</string>
+    <string name="mindmap_dir_ltr">从左到右</string>
+    <string name="mindmap_dir_rtl">从右到左</string>
+    <string name="mindmap_bold">粗体</string>
+    <string name="mindmap_italic">斜体</string>
+    <string name="mindmap_underline">下划线</string>
+    <string name="mindmap_strike">删除线</string>
+    <string name="mindmap_smaller">缩小</string>
+    <string name="mindmap_larger">放大</string>
+    <string name="mindmap_align">对齐</string>
+    <string name="mindmap_text_colour">文字颜色</string>
+    <string name="mindmap_highlight">无高亮</string>
+    <string name="files_none_all">没有文件</string>
+    <string name="files_none_pdf">没有 PDF</string>
+    <string name="files_none_word">没有 Word 文档</string>
+    <string name="files_none_slides">没有演示文稿</string>
+    <string name="files_none_sheets">没有电子表格</string>
+    <string name="files_none_text">没有文本文件</string>
+    <string name="files_none_images">没有图片</string>
+    <string name="files_none_maps">没有思维导图</string>
+    <string name="files_none_kind_recent">最近的文件中没有这种类型。</string>
+    <string name="files_none_kind_starred">已加星标的文件中没有这种类型。</string>
+    <string name="files_none_kind_device">你添加的文件夹中没有这种类型的文件。</string>
+    <string name="files_show_all_types">显示所有类型</string>
+    <string name="files_none_device_title">你的文件夹中没有文件</string>
+    <string name="files_none_device_body">你添加的文件夹中的 PDF、文档、演示文稿、表格和图片会显示在这里。</string>
+    <string name="files_looking">正在查找文件…</string>
+    <string name="files_device_body">选择要列出文件的文件夹，例如 Documents 或 Download 中的某个文件夹（Android 不允许应用列出整个 Download 文件夹）。Artefact 只能看到你选择的文件夹，从任何地方打开的文件都会保留在“最近”中。</string>
+    <string name="tool_split">拆分</string>
+    <string name="home_about_split">将一个 PDF 拆成多个文件</string>
+    <string name="tools_split_action">拆分</string>
+    <string name="tools_split_how">拆分方式</string>
+    <string name="tools_split_pages">每页一个文件</string>
+    <string name="tools_split_every">每 %1$d 页</string>
+    <string name="tools_split_fewer">更少页</string>
+    <string name="tools_split_more">更多页</string>
+    <string name="tools_split_bookmarks">按书签</string>
+    <string name="tools_split_bookmarks_desc">每个顶级书签一个文件，以书签命名</string>
+    <string name="tools_split_then">然后</string>
+    <string name="tools_split_save">保存到下载</string>
+    <string name="tools_split_one_page">此 PDF 只有一页。</string>
+    <string name="msg_busy_splitting">正在拆分…</string>
+    <string name="msg_split_pdf_only">拆分仅适用于 PDF</string>
+    <plurals name="tools_split_files">
+        <item quantity="one">%d 个文件</item>
+        <item quantity="other">%d 个文件</item>
+    </plurals>
+    <plurals name="msg_split_saved">
+        <item quantity="one">%d 个文件已保存到下载</item>
+        <item quantity="other">%d 个文件已保存到下载</item>
+    </plurals>
+    <string name="msg_not_map">此文件不是思维导图（OPML 或 Excalidraw）。</string>
+    <string name="measure_tool">测量</string>
+    <string name="measure_distance">距离</string>
+    <string name="measure_perimeter">周长</string>
+    <string name="measure_area">面积</string>
+    <string name="measure_scale">比例</string>
+    <string name="measure_undo_point">撤销点</string>
+    <string name="measure_finish">完成</string>
+    <string name="measure_hint">点按页面上的点进行测量。先设定比例以得到实际单位。</string>
+    <string name="measure_scale_title">设定比例</string>
+    <string name="measure_scale_body">这两点的实际距离是多少？</string>
+    <string name="measure_scale_distance">距离</string>
+    <string name="measure_scale_set">已为此页设定比例</string>
+    <string name="app_style_clean">简洁</string>
+    <string name="app_style_clean_detail">实色表面</string>
+    <string name="app_style_glass">液态玻璃</string>
+    <string name="app_style_glass_detail">默认 · 半透明表面</string>
+    <string name="qr_scan_prompt">将相机对准二维码</string>
+    <string name="qr_scanner">二维码扫描</string>
+    <string name="settings_app_appearance">应用外观</string>
+    <string name="msg_page_moved">第 %1$d 页已移至第 %2$d 页</string>
+    <string name="common_move">移动</string>
+    <string name="common_rotate">旋转</string>
+    <string name="confirm_move_title">将第 %1$d 页移到第 %2$d 位？</string>
+    <string name="confirm_rotate_page">旋转此页？</string>
+    <string name="confirm_delete_page">删除此页？</string>
+    <string name="confirm_delete_text">删除这段文字？</string>
+    <string name="confirm_delete_image">删除此图？</string>
+    <string name="confirm_crop_page">裁剪此页？</string>
+    <string name="confirm_crop_all">裁剪所有页面？</string>
+    <string name="msg_page_added">已添加页面</string>
+    <string name="photo_discard_title">放弃更改？</string>
+    <string name="photo_discard_body">对此照片的更改将会丢失。</string>
+    <string name="photo_keep_editing">继续编辑</string>
+    <plurals name="confirm_rotate_pages">
+        <item quantity="other">旋转 %d 页？</item>
+    </plurals>
+    <plurals name="confirm_delete_pages">
+        <item quantity="other">删除 %d 页？</item>
+    </plurals>
+    <plurals name="msg_pages_deleted">
+        <item quantity="other">已删除 %d 页</item>
+    </plurals>
+    <string name="settings_system_font">系统字体</string>
+    <string name="settings_system_font_body">使用手机自带字体代替 Outfit</string>
+    <string name="files_menu_sort">排序</string>
+    <string name="files_menu_reverse">倒序</string>
+    <string name="files_menu_type">文件类型</string>
+    <string name="files_menu_folders">文件夹</string>
+    <string name="fill_pen_ink">仿钢笔笔迹</string>
+    <string name="fill_tab_photo">拍照</string>
+    <string name="scan_from_gallery">从图库添加</string>
+    <string name="lock_app">应用锁</string>
+    <string name="lock_app_body">打开 Artefact 时验证指纹、面容或手机 PIN 码</string>
+    <string name="lock_locked">Artefact 已锁定</string>
+    <string name="lock_unlock">解锁</string>
+    <string name="lock_unlock_title">解锁 Artefact</string>
+    <string name="lock_note_open">打开已锁定的笔记</string>
+    <string name="lock_note_lock">锁定笔记</string>
+    <string name="lock_note_unlock">解锁笔记</string>
+    <string name="lock_note_locked">已锁定</string>
+    <string name="lock_needs_screen_lock">请先在 Android 设置中设置屏幕锁</string>
+    <string name="settings_keep_copies">保留已打开文件的副本</string>
+    <string name="settings_keep_copies_body">“最近”可重新打开其他应用分享的任何文件。关闭后仅保留最新的文件，最多 200 MB</string>
+    <string name="home_open_in_new_window">在新窗口中打开</string>
+    <string name="msg_open_in_other_window">此文件已在另一个窗口中打开</string>
+    <string name="settings_open_button">文档中的“打开”按钮</string>
+    <string name="settings_open_button_body">在文档中，“分享”按钮变为“打开”，用于打开其他文件。长按即可分享。</string>
+    <string name="settings_pdf_recents_cards">在 Android 最近任务中为 PDF 显示独立卡片</string>
+    <string name="settings_pdf_recents_cards_body">在 Android 最近任务界面中，每个 PDF 都有自己的卡片。</string>
+    <string name="viewer_open_another">打开其他文件</string>
+    <string name="md_italic">斜体</string>
+    <string name="md_code">代码</string>
+    <string name="md_add_paragraph">添加段落</string>
+    <string name="md_add_task">添加任务</string>
+    <string name="md_open_as_pages">以页面打开</string>
+    <string name="md_write_hint">在此书写…</string>
+    <string name="licences_role_markdown">以笔记打开 Markdown 文件</string>
+    <string name="folder_new">新建文件夹</string>
+    <string name="folder_new_more">新建文件夹…</string>
+    <string name="folder_name_hint">文件夹名称</string>
+    <string name="folder_move">移到文件夹</string>
+    <string name="folder_add">添加到文件夹</string>
+    <string name="folder_take_out">移出文件夹</string>
+    <string name="folder_moved">已移到“%1$s”</string>
+    <string name="folder_added">已添加到“%1$s”</string>
+    <string name="folder_change_icon">更换图标</string>
+    <string name="folder_icon_title">文件夹图标</string>
+    <string name="folder_icon_picture">选择图片</string>
+    <string name="folder_delete">删除文件夹</string>
+    <string name="folder_delete_title">删除此文件夹？</string>
+    <string name="folder_delete_body">“%1$s”里的内容会回到桌面，不会删除任何笔记或文件。</string>
+    <string name="folder_empty_title">这里还是空的</string>
+    <string name="folder_empty_body">在桌面上长按一条笔记，选择“移到文件夹”；或在文件的菜单中选择“添加到文件夹”。</string>
+    <plurals name="folder_items">
+        <item quantity="one">%1$d 项</item>
+        <item quantity="other">%1$d 项</item>
+    </plurals>
+    <!-- Quick to-do (#206) -->
+    <string name="quick_todo_name">快速待办</string>
+    <string name="quick_todo_long">快速待办清单</string>
+    <string name="quick_todo_tile">待办</string>
+    <string name="quick_todo_new_list">新建清单</string>
+    <string name="quick_todo_bucket_list">愿望清单</string>
+    <string name="quick_todo_delete_item">删除事项</string>
+    <string name="whatsnew_row">新功能</string>
+    <string name="whatsnew_hello_eyebrow">新功能</string>
+    <string name="whatsnew_hello_title">满满的</string>
+    <string name="whatsnew_hello_accent">新内容</string>
+    <string name="whatsnew_hello_body">可自定义的二维码、PDF 标签页、键入签名、最近删除等众多新功能。以下是 %1$s 的更新内容。</string>
+    <string name="whatsnew_new_eyebrow">新功能</string>
+    <string name="whatsnew_new_title">全新</string>
+    <string name="whatsnew_new_accent">功能</string>
+    <string name="whatsnew_new_body">点按“试试看”直接进入，或在这里直接打开开关。</string>
+    <string name="whatsnew_better_eyebrow">改进</string>
+    <string name="whatsnew_better_title">处处</string>
+    <string name="whatsnew_better_accent">更好</string>
+    <string name="whatsnew_better_body">主页、文件、笔记和阅读器，都变得更好了一点。</string>
+    <string name="whatsnew_fixed_eyebrow">问题修复</string>
+    <string name="whatsnew_fixed_title">已修复的</string>
+    <string name="whatsnew_fixed_accent">问题</string>
+    <string name="whatsnew_fixed_body">感谢所有反馈问题的朋友。</string>
+    <string name="whatsnew_done_eyebrow">一切就绪</string>
+    <string name="whatsnew_done_title">尽情享受</string>
+    <string name="whatsnew_done_accent">Artefact</string>
+    <string name="whatsnew_done_body">感谢 Kzyube、Suryakarthik-1、the-abhishekroy、Behdad-kanaani、HiccupHaddock30 和 FeiLiuEM 提交的代码，也感谢所有报告问题和参与测试的人。</string>
+    <string name="whatsnew_done">开始吧</string>
+    <string name="whatsnew_try">试试看</string>
+    <string name="whatsnew_f_qr">二维码</string>
+    <string name="whatsnew_f_qr_body">在工具中制作和美化二维码，收藏常用的，导出为 PNG 或 PDF，从 CSV 批量生成，还能从图片中扫描。</string>
+    <string name="whatsnew_f_tabs">PDF 标签页</string>
+    <string name="whatsnew_f_tabs_body">在打开的 PDF 之间切换，每个都停在你离开的位置。</string>
+    <string name="whatsnew_f_typed_sign">键入签名</string>
+    <string name="whatsnew_f_typed_sign_body">在填写与签名中输入姓名，无需手写。</string>
+    <string name="whatsnew_f_highlights">导出标注</string>
+    <string name="whatsnew_f_highlights_body">将 PDF 的高亮和下划线保存为文本或 Markdown。</string>
+    <string name="whatsnew_f_links">PDF 中的链接</string>
+    <string name="whatsnew_f_links_body">在 PDF 编辑器中添加网页链接和跳转到其他页面的链接。</string>
+    <string name="whatsnew_f_deleted">最近删除</string>
+    <string name="whatsnew_f_deleted_body">删除的文件会先在这里保留一段时间，另存副本也会保留原文件。</string>
+    <string name="whatsnew_f_saved_links">链接预览</string>
+    <string name="whatsnew_f_saved_links_body">预览笔记和 PDF 中的链接，并保存到已保存链接。</string>
+    <string name="whatsnew_f_archive">待办归档</string>
+    <string name="whatsnew_f_archive_body">清除的任务会保存在每个列表的归档中。</string>
+    <string name="whatsnew_f_eraser">绘图橡皮擦</string>
+    <string name="whatsnew_f_eraser_body">擦除整条笔画或其中一部分，一次撤销即可全部恢复。</string>
+    <string name="whatsnew_f_library">导出资料库</string>
+    <string name="whatsnew_f_library_body">在设置中将笔记、文件夹及其媒体保存为 ZIP。</string>
+    <string name="whatsnew_f_audio">音乐不中断</string>
+    <string name="whatsnew_f_audio_body">阅读时以及 Artefact 在后台时，音频都会继续播放。</string>
+    <string name="whatsnew_e_home">随心定制主页</string>
+    <string name="whatsnew_e_home_body">文件夹筛选、在分类间滑动切换，并可选择 + 旁边的快捷方式。</string>
+    <string name="whatsnew_e_files">更快的文件</string>
+    <string name="whatsnew_e_files_body">搜索下方的文件类型标签、复制文件名，以及从应用图标打开最近文件。</string>
+    <string name="whatsnew_e_reader">更安心的阅读</string>
+    <string name="whatsnew_e_reader_body">锁定亮度、隐藏工具栏，并可复制为图片。</string>
+    <string name="whatsnew_e_notes">更生动的笔记</string>
+    <string name="whatsnew_e_notes_body">输入时即显示 Markdown，列表自动延续，链接可点击，一键复制文本。</string>
+    <string name="whatsnew_e_sheets">调整表格列宽</string>
+    <string name="whatsnew_e_sheets_body">拖动行或列的表头即可调整大小。</string>
+    <string name="whatsnew_e_preview">快速预览中的应用</string>
+    <string name="whatsnew_e_preview_body">选择快速预览中“打开”提供哪些应用。</string>
+    <string name="whatsnew_e_photo">照片编辑器可缩放</string>
+    <string name="whatsnew_e_photo_body">编辑时双指缩放预览，查看细节。</string>
+    <string name="whatsnew_e_ocr">塞尔维亚语文字识别</string>
+    <string name="whatsnew_e_ocr_body">支持西里尔字母和拉丁字母扫描，离线可用。</string>
+    <string name="whatsnew_e_smooth">更流畅的主页</string>
+    <string name="whatsnew_e_smooth_body">滚动时卡片菜单不再卡顿。</string>
+    <string name="whatsnew_e_languages">土耳其语</string>
+    <string name="whatsnew_e_languages_body">Artefact 现已支持土耳其语，所有语言均已补全。</string>
+    <string name="whatsnew_x_crop">裁剪 PDF 的所有页面恢复正常。</string>
+    <string name="whatsnew_x_rotate">横屏后 PDF 文字依然清晰。</string>
+    <string name="whatsnew_x_retyped">重新输入的 PDF 文字不再消失。</string>
+    <string name="whatsnew_x_chinese">文本框中的中文按原样显示，不再显示为问号。</string>
+    <string name="whatsnew_x_recent">从其他应用分享的文件可再次从最近中打开。</string>
+    <string name="whatsnew_x_tabs">较长的工作表名称不再超出标签页。</string>
+    <string name="whatsnew_x_hidden">隐藏的阅读器按钮不再响应点击。</string>
+    <string name="whatsnew_x_photo_save">保存失败时会保留照片编辑。</string>
+    <string name="whatsnew_x_wallpaper">自定义壁纸上的文字清晰可读。</string>
+    <string name="whatsnew_x_quick_todo">快速待办在主屏幕上打开，不再闪黑。</string>
+    <string name="crash_last_time">Artefact 上次意外关闭了</string>
+    <string name="crash_share">分享报告</string>
+    <string name="quick_todo_add_tile">快捷设置中的待办图块</string>
+    <string name="quick_todo_tile_added">已添加待办图块。下拉即可在任意界面上打开你的清单</string>
+    <string name="quick_todo_tile_already">待办图块已在快捷设置中</string>
+    <string name="pages_copy_image">复制图片</string>
+    <string name="copy_as_image">复制为图片</string>
+    <string name="select_multiple_pages">多选</string>
+    <string name="copy_images_count">复制 %1$d 张图片</string>
+    <string name="settings_export_library">导出资料库</string>
+    <string name="settings_export_library_scope">将笔记、文件夹及其媒体保存为 ZIP 文件。不包含已锁定的笔记、链接的文档和设置。</string>
+    <string name="settings_export_library_failed">无法导出资料库。</string>
+    <string name="pdf_tabs">已打开的 PDF</string>
+    <string name="pdf_open_tab">打开另一个 PDF</string>
+    <string name="pdf_tab_requires_pdf">请选择 PDF 文件。</string>
+    <string name="ocr_language">文字识别语言</string>
+    <string name="ocr_import_model">导入语言文件</string>
+    <string name="ocr_remove_model">移除%1$s</string>
+    <string name="ocr_import_hint">请选择 Tesseract 官方 tessdata_fast 模型库中的 srp.traineddata 或 srp_latn.traineddata。</string>
+    <string name="saved_links">已保存的链接</string>
+    <string name="saved_links_empty">此处还没有链接。点按“添加链接”保存链接。</string>
+    <string name="saved_links_title_hint">标题（可选）</string>
+    <string name="saved_links_invalid">请输入以 http:// 或 https:// 开头的有效网址。</string>
+    <string name="saved_links_edit">编辑链接</string>
+    <string name="saved_links_no_folder">无文件夹</string>
+    <string name="saved_links_delete">删除此链接？</string>
+    <string name="saved_links_delete_folder_body">此文件夹中的链接将移回“已保存的链接”。</string>
+    <string name="saved_links_load_error">无法加载已保存的链接。</string>
+    <string name="saved_links_save_error">无法保存对链接的更改。</string>
+    <string name="saved_links_retry">重试</string>
+    <string name="reader_show_dock">显示阅读器程序坞</string>
+    <string name="trash_title">最近删除</string>
+    <string name="trash_move">移至最近删除</string>
+    <string name="trash_body">您可以在 30 天内恢复 %1$s。</string>
+    <string name="trash_moved">已将 %1$s 移至最近删除</string>
+    <string name="trash_restored">已恢复 %1$s</string>
+    <string name="trash_restore">恢复</string>
+    <string name="trash_empty">没有最近删除的文件</string>
+    <string name="trash_close_first">请先关闭此文件，再将其移至最近删除。</string>
+    <string name="trash_erase">永久删除</string>
+    <string name="trash_expires">可恢复至 %1$s</string>
+    <string name="trash_title_count">最近删除（%1$d）</string>
+    <string name="copy_choose_different_file">请选择其他文件来保存副本。</string>
+</resources>

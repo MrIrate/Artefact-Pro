@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quick to-do's launcher shortcut icon: the desk list card's sage behind the ticked lines. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/shortcut_todo_background" />
+    <foreground android:drawable="@drawable/ic_shortcut_todo_glyph" />
+    <monochrome android:drawable="@drawable/ic_shortcut_todo_glyph" />
+</adaptive-icon>
