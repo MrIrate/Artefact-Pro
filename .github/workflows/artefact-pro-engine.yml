@@ -3,6 +3,8 @@ name: Artefact Pro Rust Engine
 on:
   push:
     branches: [pro-offline]
+    paths:
+      - 'engine/**'
   workflow_dispatch:
 
 env:

@@ -40,9 +40,11 @@ jobs:
           unzip -q "$zip" -d "$RUNNER_TEMP"
           echo "$RUNNER_TEMP/gradle-$version/bin" >>"$GITHUB_PATH"
 
-      - name: Install Rust
+      - name: Install Rust & Android target
         working-directory: engine
-        run: rustup toolchain install
+        run: |
+          rustup toolchain install
+          rustup target add aarch64-linux-android
 
       - uses: Swatinem/rust-cache@v2
         with:
@@ -53,6 +55,12 @@ jobs:
         run: |
           cargo install cargo-ndk --version 4.1.2 --locked
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;29.0.14206865" >/dev/null
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/29.0.14206865" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_ROOT=$ANDROID_HOME/ndk/29.0.14206865" >> "$GITHUB_ENV"
+
+      - name: Sync Cargo.lock for toolkit dependencies
+        working-directory: engine
+        run: cargo metadata --format-version 1 > /dev/null
 
       - name: Fetch Gradle plugins
         working-directory: android
