@@ -110,7 +110,10 @@ object ToolCatalog {
     // Text to PDF is a way of Create PDF, and finding a form's fields a part of Fill & Sign: neither
     // is a tile of its own
     val Codes = ToolDef("codes", LucideIcons.QrCodeScanner, R.string.code_title, R.string.code_about, Candy.Sky, setOf("Create", "Read")) { it.toolScreen = com.chethan616.clearpdf.ui.ToolScreen.Codes }
-    val All = listOf(Edit, FillSign, Codes, Scan, Combine, Split, Comment, ReadAloud, Organize, Compress, Export, Crop, Protect, Create, EditPhoto)
+    val ProConvert = ToolDef("pro_convert", LucideIcons.FileOutput, R.string.pro_tool_convert, R.string.pro_tool_convert_about, Candy.Mint, setOf("Convert")) { it.toolScreen = com.chethan616.clearpdf.ui.ToolScreen.ProConvert }
+    val ProZip = ToolDef("pro_zip", LucideIcons.FileArchive, R.string.pro_tool_zip, R.string.pro_tool_zip_about, Candy.Tangerine, setOf("Create", "Convert")) { it.toolScreen = com.chethan616.clearpdf.ui.ToolScreen.ProZip }
+    val ProQrFile = ToolDef("pro_qr_file", LucideIcons.QrCodeScanner, R.string.pro_tool_qr_file, R.string.pro_tool_qr_file_about, Candy.Grape, setOf("Create", "Convert", "Read")) { it.toolScreen = com.chethan616.clearpdf.ui.ToolScreen.ProQrFile }
+    val All = listOf(ProConvert, ProZip, ProQrFile, Edit, FillSign, Codes, Scan, Combine, Split, Comment, ReadAloud, Organize, Compress, Export, Crop, Protect, Create, EditPhoto)
 }
 
 /**

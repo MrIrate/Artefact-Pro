@@ -559,6 +559,9 @@ fun ToolScreenHost(vm: AppViewModel, screen: ToolScreen) {
         ToolScreen.Codes -> GlassToolBackground { com.chethan616.clearpdf.ui.qr.CodeToolkit(vm) }
         ToolScreen.Scan -> ScanScreen(vm)
         ToolScreen.Create -> CreateSourcesScreen(vm)
+        ToolScreen.ProConvert -> com.chethan616.clearpdf.ui.pro.ProConvertScreen(vm)
+        ToolScreen.ProZip -> com.chethan616.clearpdf.ui.pro.ProZipScreen(vm)
+        ToolScreen.ProQrFile -> com.chethan616.clearpdf.ui.pro.ProQrFileScreen(vm)
     }
 }
 

@@ -11,4 +11,7 @@ sealed class ToolScreen {
     class Split(val doc: OpenDocument) : ToolScreen()
     data object Codes : ToolScreen()
     data object Scan : ToolScreen()
+    data object ProConvert : ToolScreen()
+    data object ProZip : ToolScreen()
+    data object ProQrFile : ToolScreen()
 }

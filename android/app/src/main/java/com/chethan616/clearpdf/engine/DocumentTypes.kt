@@ -18,6 +18,7 @@ object DocumentTypes {
         "application/vnd.oasis.opendocument.text",
         "application/rtf",
         "text/rtf",
+        "text/html",
     )
 
     /** Presentations. */
@@ -63,7 +64,7 @@ object DocumentTypes {
     /** Everything the app opens. */
     val OPENABLE = arrayOf(PDF) + WORD + SLIDES + SHEETS + TEXT + IMAGES + MIND_MAPS
 
-    private val WORD_EXTENSIONS = setOf("docx", "docm", "dotx", "dotm", "doc", "dot", "odt", "ott", "rtf")
+    private val WORD_EXTENSIONS = setOf("docx", "docm", "dotx", "dotm", "doc", "dot", "odt", "ott", "rtf", "html", "htm")
     private val SLIDE_EXTENSIONS = setOf("pptx", "pptm", "ppsx", "ppsm", "potx", "potm", "ppt", "pps", "pot")
     private val SHEET_EXTENSIONS = setOf("xlsx", "xlsm", "xltx", "xltm", "xlsb", "xls", "xlt", "ods", "csv", "tsv")
     private val TEXT_EXTENSIONS = setOf("txt", "md", "markdown")
@@ -137,6 +138,8 @@ object DocumentTypes {
         "xlsm", "xltm" -> SHEETS[2]
         "xlsb" -> SHEETS[3]
         "ods" -> SHEETS[4]
+        "html", "htm" -> "text/html"
+        "zip" -> "application/zip"
         "csv" -> "text/csv"
         "tsv" -> "text/tab-separated-values"
         "txt" -> "text/plain"

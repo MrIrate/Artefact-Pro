@@ -1,0 +1,85 @@
+name: Build Artefact Pro APK
+
+on:
+  push:
+    branches: [pro-offline]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: artefact-pro-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+
+jobs:
+  build-apk:
+    name: Build Artefact Pro arm64 APK
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Install Gradle
+        run: |
+          props=android/gradle/wrapper/gradle-wrapper.properties
+          version="$(sed -n 's/^distributionUrl=.*gradle-\([0-9.]*\)-bin\.zip$/\1/p' "$props")"
+          sum="$(sed -n 's/^distributionSha256Sum=//p' "$props")"
+          zip="$RUNNER_TEMP/gradle-$version-bin.zip"
+          curl -fsSL --retry 4 -o "$zip" "https://github.com/gradle/gradle-distributions/releases/download/v$version/gradle-$version-bin.zip" \
+            || curl -fsSL --retry 4 -o "$zip" "https://services.gradle.org/distributions/gradle-$version-bin.zip"
+          echo "$sum  $zip" | sha256sum -c -
+          unzip -q "$zip" -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/gradle-$version/bin" >>"$GITHUB_PATH"
+
+      - name: Install Rust
+        working-directory: engine
+        run: rustup toolchain install
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: artefact-pro-android
+          workspaces: engine -> target
+
+      - name: Install cargo-ndk and Android NDK
+        run: |
+          cargo install cargo-ndk --version 4.1.2 --locked
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;29.0.14206865" >/dev/null
+
+      - name: Fetch Gradle plugins
+        working-directory: android
+        run: |
+          for i in 1 2 3 4; do
+            gradle help --no-daemon --no-configuration-cache -q && exit 0
+            sleep $((i * 15))
+          done
+          exit 1
+
+      - name: Build arm64-v8a APK
+        working-directory: android
+        run: gradle assembleDebug -Partefact.abis=arm64-v8a --no-daemon --no-configuration-cache
+
+      - name: Verify 100% Offline Permissions
+        run: |
+          aapt2="$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -n 1)aapt2"
+          perms="$("$aapt2" dump permissions android/app/build/outputs/apk/debug/*.apk)"
+          echo "$perms"
+          if grep -E "INTERNET|NETWORK_STATE|WIFI_STATE|READ_PHONE_STATE|EXTERNAL_STORAGE" <<<"$perms"; then
+            echo "::error::Network or forbidden permission detected!"
+            exit 1
+          fi
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: artefact-pro-apk
+          path: android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 7

@@ -54,6 +54,12 @@
             android:theme="@style/zxing_CaptureTheme" />
 
         <activity
+            android:name=".ui.pro.ProMultiQrScannerActivity"
+            android:exported="false"
+            android:screenOrientation="fullSensor"
+            android:theme="@style/zxing_CaptureTheme" />
+
+        <activity
             android:name=".widget.WidgetPickActivity"
             android:exported="true"
             android:excludeFromRecents="true"
@@ -157,6 +163,7 @@
                 <data android:mimeType="application/vnd.ms-powerpoint" />
                 <data android:mimeType="application/vnd.ms-excel" />
                 <data android:mimeType="text/markdown" />
+                <data android:mimeType="text/html" />
             </intent-filter>
         </activity>
 
@@ -247,6 +254,7 @@
                 <data android:mimeType="application/vnd.ms-powerpoint" />
                 <data android:mimeType="application/vnd.ms-excel" />
                 <data android:mimeType="text/markdown" />
+                <data android:mimeType="text/html" />
             </intent-filter>
         </activity>
 

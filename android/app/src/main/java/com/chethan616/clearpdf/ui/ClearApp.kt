@@ -131,7 +131,7 @@ fun ClearApp(vm: AppViewModel, onBrowse: () -> Unit, onPickSignatureImage: () ->
                 // Adaptive luminance: one sampler of the window for every screen's glass
                 com.chethan616.clearpdf.ui.glass.ProvideScreenInk(enabled = com.chethan616.clearpdf.ui.glass.GlassSettings.adaptive) {
                     CompositionLocalProvider(LocalGlassOverlayHost provides overlays, LocalHomeVm provides vm) {
-                        Shell(vm, onBrowse, onPickSignatureImage)
+                        com.chethan616.clearpdf.ui.pro.ProUnlockGate { Shell(vm, onBrowse, onPickSignatureImage) }
                         if (vm.locked) LockCover(vm)
                     }
                 }

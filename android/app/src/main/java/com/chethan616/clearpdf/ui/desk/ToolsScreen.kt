@@ -96,6 +96,9 @@ private fun toneOf(t: ToolDef): Tone = when (t.key) {
     "photo" -> Tone.Lavender
     "text2pdf" -> Tone.Sky
     "fields" -> Tone.Peach
+    "pro_convert" -> Tone.Sage
+    "pro_zip" -> Tone.Peach
+    "pro_qr_file" -> Tone.Lavender
     else -> Tone.Paper
 }
 

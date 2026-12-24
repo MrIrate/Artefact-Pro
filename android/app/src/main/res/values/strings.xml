@@ -2067,4 +2067,10 @@
     <string name="trash_expires">Recoverable until %1$s</string>
     <string name="trash_title_count">Recently Deleted (%1$d)</string>
     <string name="copy_choose_different_file">Choose a different file to save the copy.</string>
+    <string name="pro_tool_convert">Convert Any</string>
+    <string name="pro_tool_convert_about">Offline PDF, DOCX, XLSX, RTF, HTML &amp; Image converter</string>
+    <string name="pro_tool_zip">ZIP Studio</string>
+    <string name="pro_tool_zip_about">Create, inspect &amp; safely extract ZIP archives offline</string>
+    <string name="pro_tool_qr_file">File to QR</string>
+    <string name="pro_tool_qr_file_about">Pack or scan offline Image, PDF, DOCX &amp; Excel QR codes</string>
 </resources>
