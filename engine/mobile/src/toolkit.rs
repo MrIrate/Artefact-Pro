@@ -286,18 +286,19 @@ pub fn qr_pack_file(input_path: String) -> Result<QrPackResult, MobileError> {
     let mut image_optimized = false;
 
     let mut compressed = zlib_compress(&payload_bytes)?;
-    if compressed.len() > QR_MAX_COMPRESSED_BYTES && is_image_ext(&ext) {
-        if let Some(shrunk) = shrink_image_for_qr(&payload_bytes, QR_MAX_COMPRESSED_BYTES)? {
-            payload_bytes = shrunk;
-            let stem = Path::new(&file_name)
-                .file_stem()
-                .map(|s| s.to_string_lossy().into_owned())
-                .filter(|s| !s.is_empty())
-                .unwrap_or_else(|| "image".to_string());
-            final_name = format!("{stem}.jpg");
-            compressed = zlib_compress(&payload_bytes)?;
-            image_optimized = true;
-        }
+    if compressed.len() > QR_MAX_COMPRESSED_BYTES
+        && is_image_ext(&ext)
+        && let Some(shrunk) = shrink_image_for_qr(&payload_bytes, QR_MAX_COMPRESSED_BYTES)?
+    {
+        payload_bytes = shrunk;
+        let stem = Path::new(&file_name)
+            .file_stem()
+            .map(|s| s.to_string_lossy().into_owned())
+            .filter(|s| !s.is_empty())
+            .unwrap_or_else(|| "image".to_string());
+        final_name = format!("{stem}.jpg");
+        compressed = zlib_compress(&payload_bytes)?;
+        image_optimized = true;
     }
 
     if compressed.len() > QR_MAX_COMPRESSED_BYTES {
